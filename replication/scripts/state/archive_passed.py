@@ -691,6 +691,131 @@ def oregon(want):
     return out
 
 
+# ---------------------------------------------------------------------------------------------- downloaded status pages
+def fetched(state):
+    """passage_cache/<state>/<session>_<bill>.html saved by passage_fetch.py -> {bill_id: plain text}; empty = no page."""
+    out = {}
+    for f in glob.glob(f"passage_cache/{state}/*.html"):
+        sess, num = os.path.basename(f)[:-5].split("_", 1)
+        out[f"{state}-{sess}-{num}"] = plain(f) if os.path.getsize(f) else ""
+    return out
+
+
+def from_pages(want, state, decide):
+    out = {}
+    for bid, s in fetched(state).items():
+        if bid in want:
+            out[bid] = decide(bid, s) if s else ("Unknown", "site has no page for this bill")
+    return out
+
+
+def ny_decide(bid, s):
+    a = s[s.find("Actions:"):] if "Actions:" in s else ""
+    if not re.search(r"\d\d/\d\d/\d{4}", a):
+        return "Unknown", "no actions on the Assembly page"
+    if re.search(r"SIGNED CHAP", a):
+        return "Yes", "signed (chapter)"
+    return "No", "vetoed" if "VETOED" in a else "not signed"
+
+
+def va_decide(bid, s):
+    h = s[s.find("HISTORY"):] if "HISTORY" in s else ""
+    if not h:
+        return "Unknown", "no history on the LIS page"
+    ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
+    if re.search(r"Approved by Governor|Acts of Assembly Chapter|Governor: Acts of Assembly|Chapter \d+|veto overridden|"
+                 r"[Oo]verr(ode|idden)", h) and not re.search(r"Vetoed by Governor(?!.{0,200}overr)", h):
+        return "Yes", "approved by the Governor / chapter"
+    if ty in ("HR", "SR") and re.search(r"agreed to by (House|Senate)", h):
+        return "Yes", "resolution agreed to"
+    if ty in ("HJ", "SJ") and re.search(r"agreed to by House", h) and re.search(r"agreed to by Senate", h):
+        return "Yes", "joint resolution agreed to by both houses"
+    return "No", "vetoed" if "Vetoed by Governor" in h else "not enacted"
+
+
+def mi_decide(bid, s):
+    h = s[s.find("Date Journal Action"):s.find("Acceptable Use Policy")] if "Date Journal Action" in s else ""
+    if not re.search(r"\d+/\d+/\d{4}", h):
+        return "Unknown", "no history on the site (sessions before 1997)"
+    if re.search(r"(?i)approved by the governor|assigned PA \d+|filed with (the )?secretary of state|veto overridden", h):
+        return "Yes", "approved by the Governor / Public Act"
+    ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
+    if ty in ("HR", "SR") and re.search(r"(?i)\badopted\b", h):
+        return "Yes", "resolution adopted"
+    return "No", "vetoed" if re.search(r"(?i)vetoed", h) else "not enacted"
+
+
+def nc_decide(bid, s):
+    m = re.search(r"Last Action:\s*(.{0,80})", s)
+    if not m:
+        return "Unknown", "no last action on the page"
+    la = m.group(1)
+    if re.search(r"(?i)ratified|Ch\.\s*SL|chaptered|became law|veto overridden", la):
+        return "Yes", f"last action: {la[:40]}"
+    return "No", f"last action: {la[:40]}"
+
+
+def wi_decide(bid, s):
+    if "Important Actions" not in s and "History" not in s:
+        return "Unknown", "no actions on the page"
+    ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
+    if re.search(r"\bAct \d+|Published \d", s) and not re.search(r"(?i)failed to pass pursuant", s):
+        return "Yes", "Act / published"
+    if ty in ("AR", "SR") and re.search(r"(?i)\badopted\b", s):
+        return "Yes", "resolution adopted"
+    if ty in ("AJR", "SJR") and re.search(r"\bEnrolled\b|(?i)concurred in", s):
+        return "Yes", "joint resolution adopted by both houses"
+    return "No", "failed to pass / vetoed" if re.search(r"(?i)failed to pass|vetoed", s) else "not enacted"
+
+
+def ia_decide(bid, s):
+    if not re.search(r"\d+/\d+/\d{4}|[A-Z][a-z]+ \d+, \d{4}", s):
+        return "Unknown", "no history on the page"
+    ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
+    if re.search(r"Signed by Governor|Chapter \d+|veto overridden|Filed with Secretary of State", s, re.I):
+        return "Yes", "signed / chapter"
+    if ty in ("HR", "SR") and re.search(r"(?i)\badopted\b", s):
+        return "Yes", "resolution adopted"
+    return "No", "vetoed" if re.search(r"(?i)vetoed", s) else "not enacted"
+
+
+def hawaii(want):
+    """Bills: data.capitol.hawaii.gov lists every Act of each session (passage_cache/HI/<year>_Acts_index.html, files named
+    Act<n>_<bill>.htm). A bill introduced in an odd year carries over to the next year's session, so its Acts lists of
+    both years are checked; no Act = not passed. Resolutions: daily action sheets (passage_cache/HI/sheets/) record
+    adoptions; resolutions not found adopted there stay Unknown unless the sheets for that year were all read."""
+    acts = collections.defaultdict(set)
+    for f in glob.glob("passage_cache/HI/*_Acts_index.html"):
+        y = os.path.basename(f)[:4]
+        raw = open(f, errors="replace").read()
+        found = {b.upper() for b in re.findall(r"Act\d+[A-Za-z]?_([a-z]+\d+)", raw, re.I)}          # Acts/ directory
+        found |= {f"{m.group(1)}{m.group(2)}" for m in re.finditer(r"\b(HB|SB)(\d+)\b", re.sub(r"<[^>]+>", " ", raw))
+                  if "acts_list" in raw or "Act No" in raw or "RELATING TO" in raw}                       # acts_list_bybill
+        if found:                                     # an empty or missing listing says nothing about that year
+            acts[y] |= found
+    out = {}
+    for bid in want:
+        y, num = bid.split("-")[1], bid.split("-")[2]
+        if re.match(r"(HB|SB)", num):
+            years = [y, str(int(y) + 1)] if int(y) % 2 == 1 else [y]
+            if any(x not in acts for x in years) and not any(num in acts.get(x, set()) for x in years):
+                continue                              # a needed year's Acts list is missing: leave Unknown
+            out[bid] = ("Yes", "in the session's Acts") if any(num in acts.get(x, set()) for x in years) else ("No", "no Act")
+        elif re.match(r"(HR|SR|HCR|SCR)\d", num):
+            pages = [f"passage_cache/HI/status/{yy}_{num}.html" for yy in ([int(y), int(y) + 1] if int(y) % 2 == 1 else [int(y)])]
+            texts = [plain(p) for p in pages if os.path.exists(p) and os.path.getsize(p)]
+            if not texts:
+                continue
+            s = " ".join(texts)
+            if num.startswith(("HR", "SR")):
+                ok = re.search(r"\b[HS] Adopted\b|Adopted in final form|Resolution adopted", s)
+            else:                                     # concurrent: adopted by both houses
+                ok = re.search(r"\bH (Adopted|Report and Resolution adopted)", s) and re.search(r"\bS (Adopted|Report and Resolution adopted)", s) \
+                    or re.search(r"(?i)adopted in final form", s)
+            out[bid] = ("Yes", "resolution adopted") if ok else ("No", "measure history: not adopted")
+    return out
+
+
 def by_version(want, versions_yes, versions_no, note):
     """Sources whose single saved text is the bill's final state (New Hampshire's archived files are 'FINAL VERSION' when
     the bill passed, the introduced or amended text when it died; Colorado's Session Laws hold only enacted acts)."""
@@ -721,6 +846,11 @@ def main():
     for st, fn in EXTRACTORS:
         got = fn({b for b in want if t4[b][0] == st})
         res.update({b: v + (t4[b][1],) for b, v in got.items()})
+    for st, fn in (("NY", ny_decide), ("VA", va_decide), ("MI", mi_decide), ("NC", nc_decide), ("WI", wi_decide), ("IA", ia_decide)):
+        got = from_pages({b for b in want if t4[b][0] == st}, st, fn)
+        res.update({b: v + (t4[b][1],) for b, v in got.items()})
+    got = hawaii({b for b in want if t4[b][0] == "HI"})
+    res.update({b: v + (t4[b][1],) for b, v in got.items()})
     nh = {b: t4[b][2] for b in want if t4[b][0] == "NH"}
     co = {b: t4[b][2] for b in want if t4[b][1] == "Colorado General Assembly (Internet Archive)"}
     for got in (by_version(nh, {"Enrolled"}, {"Introduced", "Amended"}, "final archived file: enrolled (passed) or not"),

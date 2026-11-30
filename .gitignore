@@ -126,3 +126,5 @@ datasets/*/table5_federal_bill_text.*
 /ct_ps_cache
 /co_sessionlaws_cache
 /topics_data
+/passage_cache
+/passage_fetch.log
