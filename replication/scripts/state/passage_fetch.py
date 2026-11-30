@@ -5,13 +5,16 @@ archive_passed.py leaves Unknown because the original crawls saved no outcome. P
 archive_passed.py; nothing is parsed here.
 
   NY  nyassembly.gov/leg/?bn=<A05091>&term=<1999>&Summary=Y&Actions=Y              1 s between requests
-  VA  legacylis.virginia.gov/cgi-bin/legp604.exe?<001>+sum+<SB186>  (bill history)  3 s
-  MI  www.legislature.mi.gov/Bills/Bill?ObjectName=<2009>-<HB>-<4728>  (history)    2 s (site policy: at most 1/s)
+  VA  legacylis.virginia.gov/cgi-bin/legp604.exe?<001>+sum+<SB186>  (bill history; 'Continued to <yr>' bills: the next
+      session's page too)  3 s
+  MI  www.legislature.mi.gov/Bills/Bill?ObjectName=<2009>-<SB>-<0028>  (history; 4-digit numbers); before 1997 the
+      enrolled bill PDF linked from the page (printed as the act)                      2 s (site policy: at most 1/s)
   NC  www.ncleg.gov/BillLookUp/<1995>/<H1012>  (last action)                        2 s (robots Crawl-delay 2)
   WI  docs.legis.wisconsin.gov/<1995>/proposals/<ab121>  (actions)                   2 s
   IA  www.legis.iowa.gov/legislation/billTracking/billHistory?billName=<SF123>&ga=<76>   2 s
-  HI  data.capitol.hawaii.gov/sessions/session<yr>/Acts/ (1999-2001) or Lists/acts_list_bybill.htm (2002-2007): every Act;
-      Status/<HR12>.asp: each resolution's measure history (1999-2007)                                  2 s
+  HI  data.capitol.hawaii.gov/sessions/session<yr>/Acts/ (1999-2001), Lists/acts_list_bybill.htm (2002-2007) or
+      slh/Years/SLH2008/SLH2008_Act<n>.pdf (2008): every Act; Status/<HR12>{_his_.htm,.asp,.htm}: each resolution's
+      end-of-session measure history (1999-2007; own year only)                                                         2 s
 Each site runs in its own thread, so one site's pace never slows another. Already-saved pages are skipped (resumable).
 
 Cache: passage_cache/<state>/... (symlink to the T9 drive). Log: passage_fetch.log.
@@ -23,6 +26,7 @@ USAGE (from the repo root, after archive_passed.py):
 """
 
 import csv
+import glob
 import os
 import re
 import sys
@@ -91,7 +95,7 @@ def jobs_for(state, bills):
             out.append((f"https://legacylis.virginia.gov/cgi-bin/legp604.exe?{sess}+sum+{num}", f"{CACHE}/VA/{sess}_{num}.html"))
         elif st == "MI":
             m = re.match(r"([A-Z]+)(\d+)$", num)
-            out.append((f"https://www.legislature.mi.gov/Bills/Bill?ObjectName={sess}-{m.group(1)}-{m.group(2)}",
+            out.append((f"https://www.legislature.mi.gov/Bills/Bill?ObjectName={sess}-{m.group(1)}-{int(m.group(2)):04d}",
                         f"{CACHE}/MI/{sess}_{num}.html"))
         elif st == "NC":
             out.append((f"https://www.ncleg.gov/BillLookUp/{sess}/{num}", f"{CACHE}/NC/{sess}_{num}.html"))
@@ -103,20 +107,65 @@ def jobs_for(state, bills):
     return out
 
 
+def mi_enrolled_jobs():
+    """Michigan before 1997: bill pages carry no history, but the Library of Michigan documents on them include the enrolled
+    bill if it passed, printed as the act ('Act No. 159 / Public Acts of 1991 / Approved by the Governor'). Saved as
+    passage_cache/MI/enrolled/<file>.pdf (1989-1996 pages; 1995-96 also have histories, a check on the rule)."""
+    jobs = []
+    for f in glob.glob(f"{CACHE}/MI/19[89]*.html"):
+        if os.path.basename(f)[:4] > "1996" or not os.path.getsize(f):
+            continue
+        for u in sorted(set(re.findall(r'/documents/[^"<>]*billenrolled/[^"<>]*\.pdf', open(f, errors="replace").read()))):
+            jobs.append((f"https://www.legislature.mi.gov{u}", f"{CACHE}/MI/enrolled/{os.path.basename(u)}"))
+    return jobs
+
+
+def va_continued_jobs():
+    """Virginia bills 'Continued to <year>' carry over (same number) to the next regular session, whose LIS page holds the
+    whole history: passage_cache/VA/continued/<next session code>_<bill>.html. Follows chains (continued again)."""
+    jobs, seen = [], set()
+    todo = glob.glob(f"{CACHE}/VA/*.html")
+    while todo:
+        f = todo.pop()
+        if not os.path.getsize(f):
+            continue
+        m = re.search(r"Continued to (\d{4})", open(f, errors="replace").read())
+        if not m:
+            continue
+        num = os.path.basename(f)[:-5].split("_", 1)[1]
+        code = f"{int(m.group(1)) % 100:02d}1"
+        path = f"{CACHE}/VA/continued/{code}_{num}.html"
+        if path in seen:
+            continue
+        seen.add(path)
+        jobs.append((f"https://legacylis.virginia.gov/cgi-bin/legp604.exe?{code}+sum+{num}", path))
+        if os.path.exists(path):
+            todo.append(path)
+    return jobs
+
+
 def hawaii_jobs(bills):
-    """Every Act of each session: the Acts/ directory listing (1999-2001; files Act<n>_<bill>.htm) or Lists/acts_list_bybill.htm
-    (2002-2007). 2008 has neither (its status search page errors). Resolutions: the session's measure-status page
-    Status/<HR12>.asp (1999-2007), and for odd-year resolutions also the next year's page (carried over)."""
+    """Every Act of each session: the Acts/ directory listing (1999-2001; files Act<n>_<bill>.htm), Lists/acts_list_bybill.htm
+    (2002-2007), or for 2008 (no lists, no status pages) the Session Laws of Hawaii PDFs, one per Act, whose first page names
+    the bill (slh/Years/SLH2008/SLH2008_Act<n>.pdf). Resolutions: the session's end-of-session measure history,
+    Status/<HR12>_his_.htm (1999-2000), Status/<HR12>.asp (2001-2006) or Status/<HR12>.htm (2007); resolution
+    numbers restart each year, so only the resolution's own year."""
     jobs = [(f"https://data.capitol.hawaii.gov/sessions/session{y}/Acts/", f"{CACHE}/HI/{y}_Acts_index.html") for y in (1999, 2000, 2001)]
     jobs += [(f"https://data.capitol.hawaii.gov/sessions/session{y}/Lists/acts_list_bybill.htm", f"{CACHE}/HI/{y}_Acts_index.html")
              for y in range(2002, 2008)]
+    idx = f"{CACHE}/HI/slh2008_index.html"
+    get("https://data.capitol.hawaii.gov/slh/Years/SLH2008/", idx, DELAY["HI"])
+    for name in sorted(set(re.findall(r"SLH2008_Act\w+\.pdf", open(idx, errors="replace").read()))):
+        jobs.append((f"https://data.capitol.hawaii.gov/slh/Years/SLH2008/{name}", f"{CACHE}/HI/slh2008/{name}"))
+    suffix = {1999: "_his_.htm", 2000: "_his_.htm", 2007: ".htm"}
     for b in bills:
         st, y, num = b.split("-", 2)
         if st != "HI" or not re.match(r"(HR|SR|HCR|SCR)\d", num):
             continue
-        for yy in ([int(y), int(y) + 1] if int(y) % 2 == 1 else [int(y)]):
-            if yy <= 2007:
-                jobs.append((f"https://data.capitol.hawaii.gov/sessions/session{yy}/Status/{num}.asp", f"{CACHE}/HI/status/{yy}_{num}.html"))
+        yy = int(y)                                   # resolution numbers restart each year: own year only
+        if yy <= 2007:
+            jobs.append((f"https://data.capitol.hawaii.gov/sessions/session{yy}/Status/{num}{suffix.get(yy, '.asp')}",
+                         f"{CACHE}/HI/status/{yy}_{num}.html"))
     return jobs
 
 
@@ -141,6 +190,10 @@ def main():
     for st in states:
         if True:
             jobs = hawaii_jobs(bills) if st == "HI" else jobs_for(st, bills)
+            if st == "VA":
+                jobs += va_continued_jobs()
+            if st == "MI":
+                jobs += mi_enrolled_jobs()
             todo = sum(1 for _, p in jobs if not os.path.exists(p))
             print(f"{st}: {len(jobs)} pages ({todo} to fetch, ~{todo * (DELAY[st] + 1.5) / 3600:.1f} h)")
             if dry:

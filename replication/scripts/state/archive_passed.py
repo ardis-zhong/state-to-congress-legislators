@@ -713,12 +713,12 @@ def ny_decide(bid, s):
     a = s[s.find("Actions:"):] if "Actions:" in s else ""
     if not re.search(r"\d\d/\d\d/\d{4}", a):
         return "Unknown", "no actions on the Assembly page"
-    if re.search(r"SIGNED CHAP", a):
+    if re.search(r"(?i)signed chap", a):                # the site prints actions in upper or lower case
         return "Yes", "signed (chapter)"
-    return "No", "vetoed" if "VETOED" in a else "not signed"
+    return "No", "vetoed" if re.search(r"(?i)vetoed|pocket veto", a) else "not signed"
 
 
-def va_decide(bid, s):
+def va_decide(bid, s, after=0):
     h = s[s.find("HISTORY"):] if "HISTORY" in s else ""
     if not h:
         return "Unknown", "no history on the LIS page"
@@ -726,17 +726,48 @@ def va_decide(bid, s):
     if re.search(r"Approved by Governor|Acts of Assembly Chapter|Governor: Acts of Assembly|Chapter \d+|veto overridden|"
                  r"[Oo]verr(ode|idden)", h) and not re.search(r"Vetoed by Governor(?!.{0,200}overr)", h):
         return "Yes", "approved by the Governor / chapter"
-    if ty in ("HR", "SR") and re.search(r"agreed to by (House|Senate)", h):
+    own = r":\s*Agreed to by "                          # the chamber's own vote, not 'Senate amendment agreed to by House'
+    if ty in ("HR", "SR") and re.search(own + r"(House|Senate)", h, re.I):
         return "Yes", "resolution agreed to"
-    if ty in ("HJ", "SJ") and re.search(r"agreed to by House", h) and re.search(r"agreed to by Senate", h):
+    if ty in ("HJ", "SJ") and re.search(own + "House", h, re.I) and re.search(own + "Senate", h, re.I):
         return "Yes", "joint resolution agreed to by both houses"
+    yr = max(map(int, re.findall(r"Continued to (\d{4})", h)), default=0)
+    if yr > after and "Vetoed by Governor" not in h:   # carried over: the next session's page repeats the whole history
+        nxt = f"passage_cache/VA/continued/{yr % 100:02d}1_{bid.split('-')[2]}.html"
+        if os.path.exists(nxt) and os.path.getsize(nxt):
+            p, ev = va_decide(bid, plain(nxt), yr)
+            return p, f"continued to {yr}: {ev}"
+        return "Unknown", f"continued to {yr}; next session's page not saved"
     return "No", "vetoed" if "Vetoed by Governor" in h else "not enacted"
+
+
+def mi_enrolled(bid, s):
+    """Pages before 1997 have no history; their documents include the enrolled bill if it passed, printed as the act
+    ('Act No. 159 / Public Acts of 1991 / Approved by the Governor'). No enrolled bill = did not pass both houses."""
+    import pdfplumber
+    page = f"passage_cache/MI/{bid.split('-')[1]}_{bid.split('-')[2]}.html"
+    links = sorted(set(re.findall(r'/documents/[^"<>]*billenrolled/[^"<>]*\.pdf', open(page, errors="replace").read())))
+    if not links:                                     # file named by the year enacted (1996-HNB-5569 for a 1995-96 bill)
+        n = int(re.search(r"\d+", bid.split("-")[2]).group(0))
+        if re.search(rf"-(?:SFA|HLA)-{n:04d}-E\.", open(page, errors="replace").read()):
+            return "Unknown", "analysis of the enrolled bill, but no enrolled copy on the site"   # 1995 SB 707 passed so
+        return "No", "no enrolled bill among the Library of Michigan documents (sessions before 1997)"
+    f = f"passage_cache/MI/enrolled/{os.path.basename(links[0])}"
+    if not os.path.exists(f):
+        return "Unknown", "enrolled bill not downloaded"
+    if not os.path.getsize(f):
+        return "Unknown", "enrolled bill listed but not on the site"
+    with pdfplumber.open(f) as pdf:
+        t = (pdf.pages[0].extract_text() or "") if pdf.pages else ""
+    if re.search(r"Act\s*No\.\s*\d+", t) and re.search(r"(?i)approved by the governor|public acts? of|filed (?:with|by) the secretary of state", t):
+        return "Yes", "enrolled copy printed as a Public Act"
+    return "Unknown", "enrolled bill without an Act number (vetoed?)"
 
 
 def mi_decide(bid, s):
     h = s[s.find("Date Journal Action"):s.find("Acceptable Use Policy")] if "Date Journal Action" in s else ""
-    if not re.search(r"\d+/\d+/\d{4}", h):
-        return "Unknown", "no history on the site (sessions before 1997)"
+    if not re.search(r"\d+/\d+/\d{4}", h):           # before 1997: the Library of Michigan's enrolled copy is the act
+        return mi_enrolled(bid, s)
     if re.search(r"(?i)approved by the governor|assigned PA \d+|filed with (the )?secretary of state|veto overridden", h):
         return "Yes", "approved by the Governor / Public Act"
     ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
@@ -750,22 +781,28 @@ def nc_decide(bid, s):
     if not m:
         return "Unknown", "no last action on the page"
     la = m.group(1)
-    if re.search(r"(?i)ratified|Ch\.\s*SL|chaptered|became law|veto overridden", la):
+    if re.search(r"(?i)ratified|Ch\.\s*(SL|Res)\b|chaptered|became law|veto overridden", la):
+        return "Yes", f"last action: {la[:40]}"
+    if re.search(r"(?:House|Senate) Resolution \d", s) and re.match(r"(?i)adopted on", la):   # simple resolution
         return "Yes", f"last action: {la[:40]}"
     return "No", f"last action: {la[:40]}"
 
 
 def wi_decide(bid, s):
+    """History lines read 'Asm. Adopted', 'Sen. Concurred in', 'Asm. Report approved by the Governor ...'; the menu on every
+    page also says 'Enrolled Bills' and 'Veto Messages', so only history-line wording counts."""
     if "Important Actions" not in s and "History" not in s:
         return "Unknown", "no actions on the page"
     ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
-    if re.search(r"\bAct \d+|Published \d", s) and not re.search(r"(?i)failed to pass pursuant", s):
-        return "Yes", "Act / published"
-    if ty in ("AR", "SR") and re.search(r"(?i)\badopted\b", s):
+    if re.search(r"\d{4} Wisconsin Act \d+|Report approved by the Governor|(?i:objections of the governor overridden|"
+                 r"passed notwithstanding the objections)", s):
+        return "Yes", "Wisconsin Act / approved by the Governor"
+    line = r"\b(?:Asm|Sen)\. (?:Adopted|Concurred in)\b"
+    if ty in ("AR", "SR") and re.search(line, s):
         return "Yes", "resolution adopted"
-    if ty in ("AJR", "SJR") and re.search(r"\bEnrolled\b|(?i)concurred in", s):
+    if ty in ("AJR", "SJR") and re.search(r"\bAsm\. (?:Adopted|Concurred in)\b", s) and re.search(r"\bSen\. (?:Adopted|Concurred in)\b", s):
         return "Yes", "joint resolution adopted by both houses"
-    return "No", "failed to pass / vetoed" if re.search(r"(?i)failed to pass|vetoed", s) else "not enacted"
+    return "No", "vetoed" if re.search(r"Report vetoed by the Governor|Veto Sustained", s) else "not enacted"
 
 
 def ia_decide(bid, s):
@@ -774,16 +811,17 @@ def ia_decide(bid, s):
     ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
     if re.search(r"Signed by Governor|Chapter \d+|veto overridden|Filed with Secretary of State", s, re.I):
         return "Yes", "signed / chapter"
-    if ty in ("HR", "SR") and re.search(r"(?i)\badopted\b", s):
+    if ty in ("HR", "SR") and re.search(r"(?i)resolution adopted", s):     # not 'Amendment S-3200 adopted'
         return "Yes", "resolution adopted"
     return "No", "vetoed" if re.search(r"(?i)vetoed", s) else "not enacted"
 
 
 def hawaii(want):
     """Bills: data.capitol.hawaii.gov lists every Act of each session (passage_cache/HI/<year>_Acts_index.html, files named
-    Act<n>_<bill>.htm). A bill introduced in an odd year carries over to the next year's session, so its Acts lists of
-    both years are checked; no Act = not passed. Resolutions: daily action sheets (passage_cache/HI/sheets/) record
-    adoptions; resolutions not found adopted there stay Unknown unless the sheets for that year were all read."""
+    Act<n>_<bill>.htm, or the acts_list_bybill table; 2008: the Session Laws PDFs in passage_cache/HI/slh2008/). A bill
+    introduced in an odd year carries over to the next year's session, so its Acts lists of both years are checked; no Act =
+    not passed. Resolutions: the end-of-session measure history of their own year (passage_cache/HI/status/<year>_<measure>.html;
+    resolution numbers restart each year, so the next year's HCR28 is a different measure)."""
     acts = collections.defaultdict(set)
     for f in glob.glob("passage_cache/HI/*_Acts_index.html"):
         y = os.path.basename(f)[:4]
@@ -793,6 +831,20 @@ def hawaii(want):
                   if "acts_list" in raw or "Act No" in raw or "RELATING TO" in raw}                       # acts_list_bybill
         if found:                                     # an empty or missing listing says nothing about that year
             acts[y] |= found
+    slh = sorted(glob.glob("passage_cache/HI/slh2008/SLH2008_Act*.pdf"))
+    if slh:                                           # 2008: Session Laws PDFs, first page 'ACT 10 S.B. NO. 45'
+        import pdfplumber
+        unread = []
+        for f in slh:
+            with pdfplumber.open(f) as pdf:
+                t = (pdf.pages[0].extract_text() or "") if pdf.pages else ""
+            m = re.search(r"\b([HS])\s*\.\s*B\s*\.\s*N[O0]\s*\.?\s*(\d+)", t)
+            if m:
+                acts["2008"].add(f"{m.group(1)}B{m.group(2)}")
+            else:
+                unread.append(os.path.basename(f))
+        if unread:
+            print(f"  HI 2008: no bill number on {len(unread)} Act PDFs: {' '.join(unread[:10])}")
     out = {}
     for bid in want:
         y, num = bid.split("-")[1], bid.split("-")[2]
@@ -802,16 +854,24 @@ def hawaii(want):
                 continue                              # a needed year's Acts list is missing: leave Unknown
             out[bid] = ("Yes", "in the session's Acts") if any(num in acts.get(x, set()) for x in years) else ("No", "no Act")
         elif re.match(r"(HR|SR|HCR|SCR)\d", num):
-            pages = [f"passage_cache/HI/status/{yy}_{num}.html" for yy in ([int(y), int(y) + 1] if int(y) % 2 == 1 else [int(y)])]
+            pages = [f"passage_cache/HI/status/{y}_{num}.html"]     # resolution numbers restart each year: no carry-over
             texts = [plain(p) for p in pages if os.path.exists(p) and os.path.getsize(p)]
             if not texts:
                 continue
             s = " ".join(texts)
+            # a chamber's adoption: 'H Adopted ...', 'H Offered and adopted', 'S Report and Resolution Adopted', 'S Resolution
+            # Adopted'; a committee's 'H Report adopted; referred ...' does not count
+            chambers = {m.group(1).upper() for m in re.finditer(
+                r"\b([HS])\s+(?:Offered and adopted|(?:Report and )?Resolution adopted|Adopted)\b", s, re.I)}
+            if re.search(r"(?i)received notice of adoption \(Senate\)", s):
+                chambers.add("S")
+            if re.search(r"(?i)received notice of adoption \(House\)", s):
+                chambers.add("H")
+            final = re.search(r"(?i)adopted in final form", s)
             if num.startswith(("HR", "SR")):
-                ok = re.search(r"\b[HS] Adopted\b|Adopted in final form|Resolution adopted", s)
+                ok = num[0] in chambers or final
             else:                                     # concurrent: adopted by both houses
-                ok = re.search(r"\bH (Adopted|Report and Resolution adopted)", s) and re.search(r"\bS (Adopted|Report and Resolution adopted)", s) \
-                    or re.search(r"(?i)adopted in final form", s)
+                ok = {"H", "S"} <= chambers or final
             out[bid] = ("Yes", "resolution adopted") if ok else ("No", "measure history: not adopted")
     return out
 
@@ -825,17 +885,13 @@ def by_version(want, versions_yes, versions_no, note):
 EXTRACTORS = [("CA", california), ("PA", pennsylvania), ("NJ", new_jersey), ("FL", florida), ("TX", texas), ("LA", louisiana), ("MS", mississippi), ("MD", maryland), ("WV", west_virginia),
               ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina), ("GA", georgia), ("OR", oregon)]
 
-NOT_AVAILABLE = {      # sources whose saved files hold no outcome (would need new downloads)
-    "New York": "Assembly bill pages were saved with Summary and Text only, not Actions",
-    "Virginia": "chief-patron lists and texts only (no LIS bill summaries)",
-    "Michigan": "sponsor search lists and texts only (bill pages saved for a few bills)",
-    "North Carolina": "full-text search pages and texts only",
-    "Hawaii 1999-2008": "introduction lists and texts only",
+NOT_AVAILABLE = {      # sources with no saved or downloaded outcome (Unknown); NY, VA, MI, NC, WI, IA, HI: passage_fetch.py pages
     "Tennessee, Arizona, Massachusetts, Oklahoma (Internet Archive)": "bill texts only",
     "Georgia 2001-2008 and non-final 1995-2000 copies": "texts only / archived copy taken before the session ended",
-    "Wisconsin, Nebraska, Rhode Island, Wyoming, Iowa, Arkansas, North Dakota, South Dakota, Missouri, Nevada": "sponsor lists, versions and texts only",
+    "Nebraska, Rhode Island, Wyoming, Arkansas, North Dakota, South Dakota, Missouri, Nevada": "sponsor lists, versions and texts only",
     "Connecticut 1993-2000": "texts only",
     "Florida 1995-1996 (part)": "246 bill pages were not saved by the first version of the scan",
+    "Michigan before 1997 (a few)": "enrolled-bill analysis but no enrolled copy, or an enrolled copy without an Act number",
 }
 
 

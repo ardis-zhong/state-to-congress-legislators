@@ -640,8 +640,47 @@ def build_table5():
     return rows
 
 
+STATE_PASSED = ("legiscan_bill_passed.csv", "archive_bill_passed.csv")   # legiscan_passed.py, archive_passed.py
+# Topic labels: the final model (topic_runs.csv run size_all_s1, all federal bills from the 101st Congress) applied to every
+# state bill by replication/scripts/topics/finetune_topics.py (decisions log 47-55)
+STATE_TOPICS = os.path.join("topic_runs_out", "size_all_s1", "state_predictions.csv.gz")
+
+
+def state_passed():
+    """{Table 4 bill_id: 'Yes' | 'No' | 'Unknown'} (decisions log 56): became law, or adopted by every chamber needed for
+    measures that do not go to the governor; Unknown where no saved or downloadable record gives the outcome."""
+    out = {}
+    for f in STATE_PASSED:
+        if not os.path.exists(f):
+            raise Pending(f"{f} missing; run legiscan_passed.py and archive_passed.py (replication/README.md step 3)")
+        with open(f, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                out[r["BillId"]] = r["Passed"]
+    return out
+
+
 def build_table6():
-    raise Pending("method for mapping state bills to Congress.gov topics not designed yet")
+    import gzip
+    if not os.path.exists(STATE_TOPICS):
+        raise Pending(f"{STATE_TOPICS} missing: topic labels come from the fine-tuning runs (replication/README.md step 3b)")
+    passed = state_passed()
+    with gzip.open(STATE_TOPICS, "rt", newline="", encoding="utf-8") as fh:
+        topic = {r["bill_id"]: r["pred"] for r in csv.DictReader(fh)}
+    t4 = os.path.join(DATASETS_DIR, "csv", TABLES[4][0] + ".csv")
+    if not os.path.exists(t4):
+        raise Pending("Table 4 not built yet")
+    csv.field_size_limit(sys.maxsize)
+    rows, missing = [], collections.Counter()
+    with open(t4, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            b = r["bill_id"]
+            missing["passed"] += b not in passed
+            missing["topic"] += b not in topic
+            rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], r["state_session"], r["congress"],
+                         int(r["year"]) if r["year"] else None, topic.get(b, ""), passed.get(b, "Unknown")])
+    print(f"  passed: {collections.Counter(r[8] for r in rows)}; rows without a passage record {missing['passed']:,}, "
+          f"without a topic {missing['topic']:,}")
+    return rows
 
 
 FEDERAL_STATUS = "sponsored_legislation_full_status.csv"  # local; see replication/README.md step 2
