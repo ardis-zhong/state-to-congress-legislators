@@ -624,6 +624,73 @@ def south_carolina(want):
     return out
 
 
+def georgia(want):
+    """1995-2000 bill pages kept by the Internet Archive (ga_wayback_cache/pages/<session>/leg_fulltext_<bill>.htm) show a
+    'Status Summary' with the last action ('LA: 05/01/00 Signed by Governor'). An archived copy may predate the end of the
+    session, so only final outcomes are read: 'Signed by Governor' / an Act number = law, 'Passed/Adopted' on a simple
+    resolution = adopted, a veto = not passed; any other last action = Unknown. 2001-2008 pages hold only the text."""
+    out = {}
+    for f in glob.glob("ga_wayback_cache/pages/*/leg_fulltext_*.htm"):
+        sess = f.split("/")[-2][:4]
+        m0 = re.match(r"leg_fulltext_([a-z]+)(\d+)\.htm$", os.path.basename(f))
+        bid = f"GA-{sess}-{m0.group(1).upper()}{m0.group(2)}" if m0 else ""
+        if bid not in want:
+            continue
+        m = re.search(r"\bLA:\s*(?:\d\d/\d\d/\d\d)?\s*(.{0,40}?)\s+(?:First Reader|Summary|Page Numbers)", plain(f))
+        la = (m.group(1) if m else "").strip()
+        if re.search(r"Signed by Governor|Act \d+|Effective", la):
+            out[bid] = ("Yes", f"last action: {la}")
+        elif m0.group(1) in ("hr", "sr") and "Passed/Adopted" in la:
+            out[bid] = ("Yes", "resolution adopted")
+        elif re.search(r"(?i)veto", la):
+            out[bid] = ("No", f"last action: {la}")
+        else:
+            out[bid] = ("Unknown", f"archived copy's last action is not final: {la[:30]}")
+    return out
+
+
+def oregon(want):
+    """1997-2005: the session-end Measure Histories (or_wayback_cache/histories/<yy>reg_<hsemh|senmh>*.html|txt, archived
+    years after each session, so complete): 'Governor signed. Chapter 73, (2005 Laws)', 'Chapter ...', 'Filed with
+    Secretary of State' (resolutions, memorials) or 'became law without Governor's signature' = passed; simple
+    resolutions (HR, SR) 'Adopted'; 'Governor vetoed' without override or no final action = not passed. 2007-2009: the
+    Legislature's OData Measures table (or_olis_cache/odata/Measures_<session>_*.json): a ChapterNumber, or CurrentLocation
+    'Chapter Number Assigned' / 'Filed with Secretary of State' / '... Chapter Number Assignment' = passed."""
+    import json
+    out = {}
+    for f in glob.glob("or_wayback_cache/histories/*"):
+        yy = os.path.basename(f)[:2]
+        sess = ("19" if yy > "50" else "20") + yy + "R1"
+        s = plain(f)
+        heads = list(re.finditer(r"\b(HB|SB|HJR|SJR|HCR|SCR|HJM|SJM|HR|SR) (\d+) By\b", s))
+        for k, m in enumerate(heads):
+            bid = f"OR-{sess}-{m.group(1)}{m.group(2)}"
+            if bid not in want or bid in out:
+                continue
+            seg = s[m.end(): heads[k + 1].start() if k + 1 < len(heads) else len(s)]
+            if re.search(r"Governor signed|Chapter \d+,? \(\d{4} Laws\)|Filed with Secretary of State|without Governor's signature|"
+                         r"veto overridden|Governor's veto overridden", seg, re.I):
+                out[bid] = ("Yes", "measure history: signed / chapter / filed")
+            elif m.group(1) in ("HR", "SR") and re.search(r"\bAdopted\b", seg):
+                out[bid] = ("Yes", "resolution adopted")
+            else:
+                out[bid] = ("No", "measure history: " + ("vetoed" if "vetoed" in seg.lower() else "not passed"))
+    for f in glob.glob("or_olis_cache/odata/Measures_*.json"):
+        d = json.load(open(f))
+        for x in (d.get("value", d) if isinstance(d, dict) else d):
+            bid = f"OR-{x.get('SessionKey')}-{x.get('MeasurePrefix')}{x.get('MeasureNumber')}"
+            if bid not in want or bid in out:
+                continue
+            loc = x.get("CurrentLocation") or ""
+            if x.get("Vetoed"):
+                out[bid] = ("No", "vetoed")
+            elif x.get("ChapterNumber") or re.search(r"Chapter Number|Filed with Secretary of State", loc):
+                out[bid] = ("Yes", f"location: {loc[:40]}")
+            else:
+                out[bid] = ("No", f"location: {loc[:40]}")
+    return out
+
+
 def by_version(want, versions_yes, versions_no, note):
     """Sources whose single saved text is the bill's final state (New Hampshire's archived files are 'FINAL VERSION' when
     the bill passed, the introduced or amended text when it died; Colorado's Session Laws hold only enacted acts)."""
@@ -631,9 +698,20 @@ def by_version(want, versions_yes, versions_no, note):
 
 
 EXTRACTORS = [("CA", california), ("PA", pennsylvania), ("NJ", new_jersey), ("FL", florida), ("TX", texas), ("LA", louisiana), ("MS", mississippi), ("MD", maryland), ("WV", west_virginia),
-              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina)]
+              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina), ("GA", georgia), ("OR", oregon)]
 
-NOT_AVAILABLE = {}
+NOT_AVAILABLE = {      # sources whose saved files hold no outcome (would need new downloads)
+    "New York": "Assembly bill pages were saved with Summary and Text only, not Actions",
+    "Virginia": "chief-patron lists and texts only (no LIS bill summaries)",
+    "Michigan": "sponsor search lists and texts only (bill pages saved for a few bills)",
+    "North Carolina": "full-text search pages and texts only",
+    "Hawaii 1999-2008": "introduction lists and texts only",
+    "Tennessee, Arizona, Massachusetts, Oklahoma (Internet Archive)": "bill texts only",
+    "Georgia 2001-2008 and non-final 1995-2000 copies": "texts only / archived copy taken before the session ended",
+    "Wisconsin, Nebraska, Rhode Island, Wyoming, Iowa, Arkansas, North Dakota, South Dakota, Missouri, Nevada": "sponsor lists, versions and texts only",
+    "Connecticut 1993-2000": "texts only",
+    "Florida 1995-1996 (part)": "246 bill pages were not saved by the first version of the scan",
+}
 
 
 def main():
