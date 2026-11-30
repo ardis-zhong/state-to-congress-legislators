@@ -314,24 +314,41 @@ def louisiana(want):
 
 
 def mississippi(want):
-    """Author pages (ms_billstatus_cache/author_pages/<session>_<name>.htm) list each measure with its final action:
-    'Approved by Governor' (law), 'Enrolled Bill Signed' (concurrent resolution adopted by both houses), 'Adopted' /
-    'Immediate Release' (simple resolution adopted); 'Died ...', 'Vetoed', 'Veto Sustained', 'Failed' = not passed."""
+    """Author pages (ms_billstatus_cache/author_pages/<session>_<name>.htm, and from 2008 .xml with <MSRGROUP><MEASURE>
+    <ACTION>) list each measure with its last action: 'Approved by Governor' (law), 'Enrolled Bill Signed' (concurrent
+    resolution adopted by both houses), 'Adopted' / 'Immediate Release' (simple resolution adopted), 'Veto Overridden';
+    'Died ...', 'Vetoed', 'Veto Sustained', 'Failed' = not passed."""
+    def decide(ty, st):
+        if re.match(r"(Approved by Governor|Enrolled Bill Signed|Veto Overridden|Partially Vetoed)", st):   # line-item veto: rest is law
+            return "Yes", st[:50]
+        if re.match(r"(Adopted|Immediate Release)", st) and ty in ("HR", "SR"):   # concurrent: 'Enrolled Bill Signed'
+            return "Yes", f"resolution: {st[:40]}"
+        return "No", st[:50]
+    MEAS = re.compile(r"\b(HB|SB|HR|SR|HC|SC|HCR|SCR|HJR|SJR|HCA|SCA)\s?(\d{1,4})\b")
     out = {}
     for f in glob.glob("ms_billstatus_cache/author_pages/*"):
         sess = os.path.basename(f).split("_")[0]
-        s = plain(f)
-        for m in re.finditer(r"\b((?:H|S)[A-Z]*) ?(\d{1,4})\b(.*?)\b\d\d/\d\d (?:\([HS]\) )?([A-Z][A-Za-z ]{3,32}?)(?= (?:H|S)[A-Z]* ?\d{1,4}\b| KEY| End|$)", s):
-            bid = f"MS-{sess}-{m.group(1)}{int(m.group(2)):04d}"      # pages print 'SC 508'; Table 4 ids pad: SC0508
+        raw = open(f, "rb").read().decode("latin-1")
+        if "<MSRGROUP>" in raw:
+            pairs = [(m.group(1), re.search(r"<ACTION>(.*?)</ACTION>", m.group(2), re.S))
+                     for m in re.finditer(r"<MEASURE>\s*([A-Z]+\s?\d+)\s*</MEASURE>(.*?)</MSRGROUP>", raw, re.S)]
+            items = [(mm.group(1), mm.group(2), a.group(1) if a else "") for mm, a in
+                     ((MEAS.match(x), a) for x, a in pairs) if mm]
+        else:
+            s = plain(f).split(" KEY:")[0]
+            ms = list(MEAS.finditer(s))
+            items = []
+            for k, m in enumerate(ms):
+                seg = s[m.end(): ms[k + 1].start() if k + 1 < len(ms) else len(s)]
+                acts = list(re.finditer(r"\b\d\d/\d\d\s", seg))
+                items.append((m.group(1), m.group(2), seg[acts[-1].start():] if acts else ""))
+        for ty, num, act in items:
+            bid = f"MS-{sess}-{ty}{int(num):04d}"              # pages print 'SC 508'; Table 4 ids pad: SC0508
             if bid not in want or bid in out:
                 continue
-            st = m.group(4).strip()
-            if re.match(r"(Approved by Governor|Enrolled Bill Signed|Veto Overridden)", st):
-                out[bid] = ("Yes", st)
-            elif re.match(r"(Adopted|Immediate Release)", st) and m.group(1) in ("HR", "SR"):   # concurrent: 'Enrolled Bill Signed'
-                out[bid] = ("Yes", f"resolution: {st}")
-            else:
-                out[bid] = ("No", st)
+            st = re.sub(r"^\s*\d\d/\d\d\s+(?:\([HS]\)\s+)?", "", re.sub(r"\s+", " ", act)).strip()
+            if st:
+                out[bid] = decide(ty, st)
     return out
 
 
@@ -487,6 +504,126 @@ def connecticut(want):
     return out
 
 
+def illinois(want):
+    """Bill-status pages (il_ilga_cache/status/<GA>_<bill>.html for the 90th-92nd General Assemblies, .xml for the
+    93rd-96th) carry the full action history. Law: 'Public Act ...', 'Governor Approved', 'Becomes Law' / veto override.
+    Simple resolutions (HR, SR): adopted by their chamber ('Resolution Adopted', 'H ADOPTED'); joint resolutions (HJR,
+    SJR, and constitutional amendments HJRCA, SJRCA, which do not go to the Governor): adopted by both ('Adopted Both
+    Houses', or adoption recorded in each chamber). Committee recommendations ('Be Adopted') and amendment adoptions do not
+    count. Otherwise not passed."""
+    out = {}
+    for f in glob.glob("il_ilga_cache/status/*.*"):
+        m0 = re.match(r"(\d+)_([A-Z]+\d+)\.(html|xml)$", os.path.basename(f))
+        bid = f"IL-GA{m0.group(1)}-{m0.group(2)}" if m0 else ""
+        if bid not in want:
+            continue
+        s = plain(f)
+        ty = re.sub(r"\d", "", m0.group(2))
+        if re.search(r"PUBLIC ACT\s*\.|Public Act\s*\.|GOVERNOR APPROVED|Governor Approved|BECOMES LAW|Becomes Law|"
+                     r"VETO OVERRIDE|Veto Override|Override Total Veto", s):
+            out[bid] = ("Yes", "history: Public Act / Governor approved")
+            continue
+        adopted = set()
+        for m in re.finditer(r"\b(House|Senate|H|S)\s+(?:RESOLUTION |Resolution )?(ADOPTED|Adopted)\b(?!\s+(?:by|BY)\s+(?:Committee|COMMITTEE))", s):
+            prev = s[max(0, m.start() - 25): m.start()]
+            if not re.search(r"(?i)amendment|be\s*$", prev):
+                adopted.add(m.group(1)[0])
+        if ty in ("HR", "SR"):
+            out[bid] = ("Yes", "resolution adopted") if adopted else ("No", "history: not adopted")
+        elif ty in ("HJR", "SJR", "HJRCA", "SJRCA"):
+            both = re.search(r"Adopted Both Houses|ADOPTED BOTH HOUSES", s) or adopted >= {"H", "S"}
+            out[bid] = ("Yes", "joint resolution adopted by both houses") if both else ("No", "history: not adopted by both houses")
+        else:
+            out[bid] = ("No", "history: no Public Act")
+    return out
+
+
+def minnesota(want):
+    """Revisor bill-status pages (mn_revisor_cache/status/<legislature>_<bill>.html; bills only) carry the full actions:
+    'Governor's action Approval', 'Governor approval', 'Secretary of State Ch. 131' / 'Chapter number' = law; a veto
+    ('Governor's action Veto') or no Governor's action = not passed."""
+    out = {}
+    for f in glob.glob("mn_revisor_cache/status/*.html"):
+        m0 = re.match(r"(\d+)_([A-Z]+\d+)\.html$", os.path.basename(f))
+        bid = f"MN-{m0.group(1)}-{m0.group(2)}" if m0 else ""
+        if bid not in want:
+            continue
+        s = plain(f)
+        if re.search(r"Governor's action\s+Approval|Governor approval|Secretary of State,?\s+(Ch\.|Chapter|Filed)|Chapter number\s+\d|"
+                     r"veto overridden|without (the )?Governor's signature", s, re.I):
+            out[bid] = ("Yes", "Governor approval / chapter")
+        else:
+            out[bid] = ("No", "no Governor's approval")
+    return out
+
+
+def washington(want):
+    """Bills-by-sponsor reports (wa_leg_cache/reports/<biennium>_<house|senate>_<id>.html) give each measure's current
+    status: 'C 123 L 93' (chapter law, also after a partial veto) = law; resolutions 'Adopted'; joint memorials,
+    resolutions and concurrent resolutions passed by both houses are 'Filed Sec/State'. 'Gov vetoed' or a committee =
+    not passed."""
+    out = {}
+    for f in glob.glob("wa_leg_cache/reports/*.html"):
+        bien = os.path.basename(f)[:4]
+        s = open(f, "rb").read().decode("utf-8", "replace")
+        for m in re.finditer(r'data-leg-type="(\w+)"[^>]*data-bill-number="(\d+)".*?</tr>', s, re.S):
+            bid = f"WA-{bien}-{m.group(1)}{m.group(2)}"
+            if bid not in want or bid in out:
+                continue
+            cells = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x)).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", m.group(0), re.S)]
+            st = cells[5] if len(cells) > 5 else ""
+            if re.match(r"C \d+ L \d+", st):
+                out[bid] = ("Yes", f"chapter law {st}")
+            elif m.group(1) in ("HR", "SR") and "Adopted" in st:
+                out[bid] = ("Yes", "resolution adopted")
+            elif re.search(r"Filed Sec|Sec(retary)? of St", st):
+                out[bid] = ("Yes", "filed with the Secretary of State")
+            else:
+                out[bid] = ("No", f"status: {st[:30]}")
+    return out
+
+
+def south_carolina(want):
+    """Bill pages (sc_statehouse_cache/bills/<session>_<number>.htm) carry 'Type of Legislation', 'Date Bill Passed both
+    Bodies' and the full history. Bills and joint resolutions (which go to the Governor): 'Signed by Governor', 'Became law
+    without signature', 'Act No. ...' or a veto override = law; 'Vetoed' otherwise = not passed. Concurrent resolutions:
+    a 'Date Bill Passed both Bodies'. Simple resolutions: 'adopted'. The 1985-1990 rows are enacted acts (pages exist only
+    for ratified acts), so passed."""
+    out = {}
+    by_num = collections.defaultdict(list)                  # (session, number) -> ids: 'SC-109-SCR1241', 'SC-109-H3316'
+    for bid in want:
+        sess, rest = bid.split("-")[1], bid.split("-")[2]
+        by_num[(sess, re.sub(r"^[A-Z]+", "", rest))].append(bid)
+    for f in glob.glob("sc_statehouse_cache/bills/*.htm"):
+        m0 = re.match(r"(\d+)_(\d+)\.htm$", os.path.basename(f))
+        if not m0:
+            continue
+        cands = by_num.get((m0.group(1), m0.group(2)), [])
+        if not cands:
+            continue
+        s = plain(f)
+        hist = s[s.find("History"):] if "History" in s else s
+        both_date = re.search(r"Passed both Bodies:\s*(\d|[A-Z][a-z]{2} \d)", s)
+        for b in cands:
+            ty = re.match(r"[A-Z]+", b.split("-")[2]).group(0)           # type from the id: H, S, HR, SR, HCR, SCR, HJR, SJR
+            if ty in ("HCR", "SCR"):
+                res = ("Yes", "passed both bodies") if both_date else ("No", "not passed by both bodies")
+            elif ty in ("HR", "SR"):
+                res = ("Yes", "resolution adopted") if re.search(r"\badopted\b", hist, re.I) or both_date else ("No", "not adopted")
+            elif re.search(r"(?i)signed by governor|became law without|\bAct No\.?\s*\d|veto.{0,20}overridden", s) \
+                    or re.search(r"Governor's Action:\s*[A-Za-z]+ \d+, \d{4},\s*Signed", s):
+                res = ("Yes", "signed / Act number")
+            elif re.search(r"(?i)vetoed", s):
+                res = ("No", "vetoed")
+            else:
+                res = ("No", "not enacted")
+            out[b] = res
+    for b in want:
+        if b not in out and int(b.split("-")[1]) <= 108:
+            out[b] = ("Yes", "ratified act (1985-1990 pages exist only for enacted acts)")
+    return out
+
+
 def by_version(want, versions_yes, versions_no, note):
     """Sources whose single saved text is the bill's final state (New Hampshire's archived files are 'FINAL VERSION' when
     the bill passed, the introduced or amended text when it died; Colorado's Session Laws hold only enacted acts)."""
@@ -494,7 +631,7 @@ def by_version(want, versions_yes, versions_no, note):
 
 
 EXTRACTORS = [("CA", california), ("PA", pennsylvania), ("NJ", new_jersey), ("FL", florida), ("TX", texas), ("LA", louisiana), ("MS", mississippi), ("MD", maryland), ("WV", west_virginia),
-              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut)]
+              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina)]
 
 NOT_AVAILABLE = {}
 
