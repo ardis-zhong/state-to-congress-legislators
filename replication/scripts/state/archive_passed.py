@@ -220,7 +220,8 @@ def fl_decide(typ, actions):
 def florida(want):
     """1998-2012: the Senate site's session bill lists (fl_senate_cache/lists/<session>_<house|senate>_<page>.html) give
     each measure's full 'Last Action'. 1995-1997: Online Sunshine bill pages kept by the Internet Archive
-    (fl_wayback_cache/pages/<year>/<H123>.html) give the dated history. Yes = approved by the Governor, became law
+    (fl_wayback_cache/pages/<year>/<H123>.html, earliest capture; passage_cache/FL/<year>_<H123>.html, latest capture
+    for bills the earliest left Unknown) give the dated history. Yes = approved by the Governor, became law
     without signature, chapter number, or (resolutions, memorials) 'Signed by Officers and filed with Secretary of
     State'; simple resolutions (HR, SR) also when 'Adopted'. A bill laid on the table because an identical or companion
     bill passed instead did not itself pass. Clauses naming the other bill ('refer to SB 48 (Ch. 99-413)', 'See also
@@ -234,11 +235,13 @@ def florida(want):
             if bid in want and bid not in out:
                 a = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(4))).replace("&amp;", "&").replace("&#39;", "'")
                 out[bid] = fl_decide(m.group(1), a)
-    for f in glob.glob("fl_wayback_cache/pages/*/*.html"):
-        year = f.split("/")[-2]
-        m = re.match(r"([HS])(\d+)\.html$", os.path.basename(f))
+    # earliest captures (fl_wayback_bills.py), then the latest captures (passage_fetch.py) for bills still Unknown
+    pages = [(f, f.split("/")[-2], os.path.basename(f)) for f in glob.glob("fl_wayback_cache/pages/*/*.html")]
+    pages += [(f, os.path.basename(f)[:4], os.path.basename(f)[5:]) for f in sorted(glob.glob("passage_cache/FL/*.html"))]
+    for f, year, name in pages:
+        m = re.match(r"([HS])(\d+)\.html$", name)
         bid = f"FL-{year}-{m.group(1)}B{m.group(2)}" if m else ""
-        if bid not in want or bid in out:
+        if bid not in want or (bid in out and out[bid][0] != "Unknown") or not os.path.getsize(f):
             continue
         entries = []                                  # dated entries, with their wrapped continuation lines
         for l in lines_of(f):
@@ -400,6 +403,160 @@ def alaska(want):
             if bid in want and bid not in out:
                 st = m.group(4)
                 out[bid] = ("Yes", st) if re.match(r"(CHAPTER|LEGIS RESOLVE|PERMANENTLY FILED)", st) else ("No", st)
+    return out
+
+
+def south_dakota(want):
+    """Action logs from the Legislature's API (passage_cache/SD/<year>_<bill>.json, passage_fetch.py). Bills and joint
+    resolutions: 'Signed by (the) Governor' = law. Concurrent resolutions: the House's 'Concur In resolution' (passed) after
+    the Senate adopted it ('Adopt Resolution', or a log that starts in the House). Commemorations (SC) are not voted on,
+    only filed: Unknown."""
+    import json
+    out = {}
+    for f in glob.glob("passage_cache/SD/*.json"):
+        yr, num = os.path.basename(f)[:-5].split("_", 1)
+        bid = f"SD-{yr}-{num}"
+        if bid not in want:
+            continue
+        acts = sorted(json.load(open(f)), key=lambda a: a["ActionDate"])
+        body = lambda a: (a.get("ActionCommittee") or {}).get("Body")
+        text = lambda a: (a.get("StatusText") or a.get("Description") or "").strip()
+        ty = re.match(r"[A-Z]+", num).group(0)
+        if ty == "SC":
+            out[bid] = ("Unknown", "commemoration: filed, not voted on")
+        elif any(re.match(r"(?i)signed by (the )?governor", text(a)) for a in acts):
+            out[bid] = ("Yes", "signed by the Governor")
+        elif ty in ("SCR", "HCR"):
+            own, other = ty[0], "H" if ty[0] == "S" else "S"
+            adopted = any(body(a) == own and re.match(r"(?i)adopt resolution", text(a)) and a["Result"] == "P" for a in acts) \
+                or (acts and body(acts[0]) == other)
+            concur = any(body(a) == other and re.match(r"(?i)concur", text(a)) and a["Result"] == "P" for a in acts)
+            out[bid] = ("Yes", "adopted by both houses") if adopted and concur else ("No", "not adopted by both houses")
+        elif any(a["Result"] == "F" or re.search(r"(?i)deferred to (the )?\d+|tabled|killed|failed|vetoed", text(a))
+                 for a in acts):
+            out[bid] = ("No", f"last action: {text(acts[-1])[:40]}")
+        else:                                         # no final action logged (1997 special session SB 1): incomplete log
+            out[bid] = ("Unknown", "action log ends without a final action")
+    return out
+
+
+def missouri(want):
+    """Missouri bill pages with a 'Last Action' line: House 1996-1999 end-of-session pages saved by mo_house_bills.py
+    (mo_house_cache/raw/bills<yy>_bills<yy>_<bill>.htm, last updated Aug-Nov of the session year), and pages from
+    passage_fetch.py: Senate passage_cache/MO/senate/<session>_<bill>.html, House 2000-2009 passage_cache/MO/house/ (the
+    House archive's BillActions.aspx: every dated activity; enacted bills end 'Delivered to Secretary of State (G)').
+    Law: approved/signed by the Governor, became law without signature, veto overridden. Joint resolutions (constitutional
+    amendments, to the ballot) and concurrent resolutions: truly agreed to and finally passed. Simple resolutions: adopted."""
+    pages = {}
+    for f in glob.glob("mo_house_cache/raw/bills9*_bills9*_*.htm"):
+        yy, num = re.search(r"bills(\d\d)_bills\d\d_(\w+)\.htm", f).groups()
+        pages[f"MO-19{yy}-{num}"] = f
+    for f in glob.glob("passage_cache/MO/*/*.html"):
+        sess, num = os.path.basename(f)[:-5].split("_", 1)
+        pages[f"MO-{sess}-{num}"] = f
+    out = {}
+    for bid, f in pages.items():
+        if bid not in want:
+            continue
+        if not os.path.getsize(f):
+            out[bid] = ("Unknown", "site has no page for this bill")
+            continue
+        s = plain(f)
+        if "Last Action" not in s and "Actions" not in s:
+            out[bid] = ("Unknown", "no actions on the page")
+            continue
+        ty = re.match(r"[A-Z]+", bid.split("-")[2]).group(0)
+        law = re.search(r"(?i)approved by (the )?governor|signed by (the )?governor|became law without|veto overridden|"
+                        r"overrode (the )?veto", s) and not re.search(r"(?i)veto override failed", s)
+        tafp = re.search(r"(?i)truly agreed to and finally passed|truly agreed", s)
+        delivered = re.search(r"(?i)Last Action:\s*\S+\s*-\s*Delivered to Secretary of State", s)
+        if delivered and ty in ("HB", "SB"):
+            law = True                                  # the step after the Governor signs (vetoed bills stay with the House)
+        if delivered and ty in ("HJR", "SJR", "HCR", "SCR"):
+            tafp = True                                 # sent on (to the ballot) once truly agreed to and finally passed
+        if law:
+            out[bid] = ("Yes", "approved by the Governor / law")
+        elif ty in ("HJR", "SJR", "HCR", "SCR") and tafp:
+            out[bid] = ("Yes", "truly agreed to and finally passed")
+        elif ty in ("HR", "SR") and re.search(r"(?i)\badopted\b(?! (?:as amended )?by committee)", s):
+            out[bid] = ("Yes", "resolution adopted")
+        else:
+            m = re.search(r"Last Action:\s*(.{0,60})", s)
+            if not m:                                   # House BillActions pages: a dated list of activities, no label
+                acts = re.findall(r"\b\d{1,2}/\d\d/\d{4}\s+(?:[HS] \d+(?: - \d+)?\s+)?(.{0,60}?)(?=\s+\d{1,2}/\d\d/\d{4}\s|"
+                                  r"\s+The activity can be|$)", s)
+                m = re.match(r"(.*)", acts[-1]) if acts else None
+            why = f"last action: {m.group(1).strip()}" if m else "not enacted"
+            if m and re.search(r"(?i)bill combined", m.group(1)):
+                why = "combined into another bill (counted as not passed, like a companion bill)"
+            out[bid] = ("No", why)
+    return out
+
+
+def arkansas(want):
+    """Each session's Acts with their bill numbers (passage_cache/AR/<1995R>_<start>.html, the Acts 'search by range' list,
+    passage_fetch.py). A bill (HB, SB) with an Act = law; without one = not passed, if the session's list was read to its
+    end (a page listing no Acts, or one repeating the first page: past the last Act the site starts the list over).
+    Resolutions are not Acts: they stay Unknown."""
+    acts, complete, first = collections.defaultdict(set), set(), {}
+    for f in sorted(glob.glob("passage_cache/AR/*.html")):
+        sess = os.path.basename(f).split("_")[0]
+        if sess in complete:
+            continue
+        raw = open(f, errors="replace").read()
+        found = re.findall(r'aria-label="Bill Number ([A-Z]+\d+)"', raw)
+        if not found or (sess in first and found == first[sess]):
+            complete.add(sess)
+            continue
+        first.setdefault(sess, found)
+        acts[sess] |= set(found)
+    out = {}
+    for bid in want:
+        sess, num = bid.split("-")[1], bid.split("-")[2]
+        if not re.match(r"(HB|SB)\d", num):
+            continue
+        if num in acts[sess]:
+            out[bid] = ("Yes", "in the session's Acts")
+        elif sess in complete:
+            out[bid] = ("No", "no Act")
+    return out
+
+
+def nebraska(want):
+    """Slip laws, one per enacted bill (passage_cache/NE/slip/<legislature>_<LB123>.pdf, passage_fetch.py; an empty file =
+    the site has none = not enacted). Checked against the bill histories of the 100th-101st Legislatures (2007-2010,
+    passage_cache/NE/<leg>_<bill>.html): slip law <=> 'Approved by Governor' for all 135 bills."""
+    import pdfplumber
+    out = {}
+    for f in glob.glob("passage_cache/NE/slip/*.pdf"):
+        leg, num = os.path.basename(f)[:-4].split("_", 1)
+        bid = f"NE-{leg}-{num}"
+        if bid not in want:
+            continue
+        if not os.path.getsize(f):
+            out[bid] = ("No", "no slip law")
+            continue
+        with pdfplumber.open(f) as pdf:
+            t = (pdf.pages[0].extract_text() or "") if pdf.pages else ""
+        ok = re.search(r"(?i)approved by the governor|without (the )?(governor's )?signature|notwithstanding|override", t)
+        out[bid] = ("Yes", "slip law") if ok else ("Unknown", "slip law without an approval line")
+    return out
+
+
+def north_dakota(want):
+    """Bill versions pages (nd_legis_cache/versions/<assembly>/bi<n>.html) carry the measure's status label: '55th Legislative
+    Assembly (1997-99) HB 1259 Passed Measure' (all with an ENROLLMENT version) or 'Failed Measure'."""
+    years = {os.path.basename(d).split("-")[0]: os.path.basename(d) for d in glob.glob("nd_legis_cache/versions/*")}
+    out = {}
+    for bid in want:
+        a, num = bid.split("-")[1], bid.split("-")[2]
+        n = re.search(r"\d+", num).group(0)
+        f = f"nd_legis_cache/versions/{years.get(a, '')}/bi{n}.html"
+        if not os.path.exists(f):
+            continue
+        m = re.search(r"\(\d{4}-\d\d\) [A-Z]+ \d+ (\w+) Measure Icon", plain(f))
+        if m:
+            out[bid] = ("Yes" if m.group(1) == "Passed" else "No", f"status label: {m.group(1)}")
     return out
 
 
@@ -883,14 +1040,17 @@ def by_version(want, versions_yes, versions_no, note):
 
 
 EXTRACTORS = [("CA", california), ("PA", pennsylvania), ("NJ", new_jersey), ("FL", florida), ("TX", texas), ("LA", louisiana), ("MS", mississippi), ("MD", maryland), ("WV", west_virginia),
-              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina), ("GA", georgia), ("OR", oregon)]
+              ("AK", alaska), ("ID", idaho), ("KY", kentucky), ("NM", new_mexico), ("OH", ohio), ("CT", connecticut), ("IL", illinois), ("MN", minnesota), ("WA", washington), ("SC", south_carolina), ("GA", georgia), ("OR", oregon), ("ND", north_dakota), ("SD", south_dakota), ("MO", missouri), ("AR", arkansas), ("NE", nebraska)]
 
-NOT_AVAILABLE = {      # sources with no saved or downloaded outcome (Unknown); NY, VA, MI, NC, WI, IA, HI: passage_fetch.py pages
+NOT_AVAILABLE = {      # sources with no saved or downloaded outcome (Unknown); NY, VA, MI, NC, WI, IA, HI, NE, SD, MO, FL 1995-97,
+                       # AR: passage_fetch.py pages
     "Tennessee, Arizona, Massachusetts, Oklahoma (Internet Archive)": "bill texts only",
     "Georgia 2001-2008 and non-final 1995-2000 copies": "texts only / archived copy taken before the session ended",
-    "Nebraska, Rhode Island, Wyoming, Arkansas, North Dakota, South Dakota, Missouri, Nevada": "sponsor lists, versions and texts only",
+    "Rhode Island, Wyoming, Nevada": "sponsor lists, versions and texts only",
+    "Arkansas resolutions": "the Acts list covers bills only",
+    "South Dakota commemorations and an incomplete 1997 log": "commemorations are not adopted by vote; action log ends early",
     "Connecticut 1993-2000": "texts only",
-    "Florida 1995-1996 (part)": "246 bill pages were not saved by the first version of the scan",
+    "Florida 1995-1997 (a few)": "latest archived copy predates the session's end",
     "Michigan before 1997 (a few)": "enrolled-bill analysis but no enrolled copy, or an enrolled copy without an Act number",
 }
 

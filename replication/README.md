@@ -89,6 +89,9 @@ python3 replication/scripts/state/legiscan_fetch_state_bills.py replication/data
 python3 replication/scripts/state/legiscan_fetch_bill_text.py   # reads LEGISCAN_API_KEY from the environment; sponsors only by default; --all-sponsor-types adds co-sponsors
 python3 replication/scripts/state/legiscan_committees.py   # committee referrals from the LegiScan datasets
 python3 replication/scripts/state/archive_committees.py    # committee referrals from the state archives' saved files
+python3 replication/scripts/state/legiscan_passed.py       # Table 6 passed, LegiScan bills (from the cached datasets)
+python3 replication/scripts/state/passage_fetch.py         # bill-status pages for archive bills (~1 day in all; resumable; passage_cache/)
+python3 replication/scripts/state/archive_passed.py        # Table 6 passed, archive bills (saved files + passage_cache/)
 ```
 
 **3b. Table 6 topic classifier (RoBERTa; training on a GPU)**
@@ -129,5 +132,5 @@ Check each script's own header for options before running it.
 | 3. Effectiveness scores | step 1b (Center for Effective Lawmaking LES and SLES) |
 | 4. State bill text | step 3 |
 | 5. Federal bill text | step 2 (bill-text fetch) |
-| 6. State bill topics | step 3, plus a topic-mapping method (not yet designed) |
+| 6. State bill topics | step 3 (`passed`) and step 3b (`topic`, RoBERTa predictions) |
 | 7. Federal bill topics | step 2 (all federal steps except the bill-text fetch) |

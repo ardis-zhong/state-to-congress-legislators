@@ -490,8 +490,28 @@ the first is kept. Bills that did not become law have no text before 1989
 people with bills in Table 7 have no rows here.
 
 **Table 6: State bill topics**
-`bioguide_id`, `name`, `bill_id`, `bill_name`, `state_session`, `congress`,
-`year`, `topic` (Congress.gov policy area), `passed`
+One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
+`bill_id`, `bill_name`, `state_session`, `congress`, `year`, `topic`
+(Congress.gov policy area, predicted by a RoBERTa model fine-tuned on Table 7;
+not built yet), `passed`.
+
+`passed` uses Table 7's rule: `Yes` if the measure became law (signed,
+chaptered, became law without signature, veto overridden) or, for measures that
+do not go to the governor, if every chamber it needs adopted it (simple
+resolutions: its own chamber; concurrent and joint resolutions, memorials and
+constitutional amendments: both). A bill set aside because an identical,
+companion or combined bill passed instead is `No`. LegiScan bills: LegiScan's
+status and progress steps (`legiscan_passed.py`). Archive bills: each state's
+own records (session law tables, bill histories, status pages, Acts lists,
+slip laws; `archive_passed.py`); Internet Archive copies count only if taken
+after the session ended. Of 84,925 bills: Yes 23,453, No 58,506, Unknown 2,966.
+`Unknown` means no available source records the outcome: Tennessee 1,194,
+Arizona 557, Nevada 330, Rhode Island 210 and Massachusetts, Oklahoma and
+Wyoming (54) (archived bill texts or sponsor lists only); Georgia 327 (2001-08
+texts only, or archived pages taken before the session ended); Connecticut
+1993-2000, 185 (texts only); and 109 in other states (resolutions missing from
+Arkansas's Acts list, South Dakota commemorations, Michigan pre-1997 bills
+without an enrolled copy, and a few incomplete histories).
 
 **Table 7: Federal bill topics**
 One row per bill or resolution sponsored (amendments excluded: Congress.gov
