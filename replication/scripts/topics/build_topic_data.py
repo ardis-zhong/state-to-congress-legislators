@@ -22,7 +22,8 @@ committees or sponsors cut away, so the model cannot learn topics from committee
 its accuracy): the text starts at its enacting heading ('A BILL', 'AN ACT', 'JOINT RESOLUTION', 'An act to amend ...')
 when one appears near the top, any sentence saying the measure was referred to a committee is removed, line numbers
 are dropped, whitespace is collapsed, and the body is cut at BODY_CHARS characters (RoBERTa reads 512 tokens, about
-2,000-2,500 characters, so the cut never binds the model).
+2,000-2,500 characters, so the cut never binds the model). State bodies are also stripped of the headers, sponsor
+lists, clerk notes and staff summaries legislatures print before the bill itself (clean_state_body).
 
 USAGE (from the repo root, after build_tables.py):  python3 replication/scripts/topics/build_topic_data.py
 """
@@ -69,7 +70,7 @@ PAGELINE = re.compile(r"(?<!\S)\d{1,3}-\d{1,2}(?!\S)")          # Texas page-lin
 NH_COMMITTEE = re.compile(r"\bCOMMITTEE\s*:.*?(?=\s(?:AMENDED ANALYSIS|ANALYSIS|AN ACT|A RESOLUTION)\b)")  # NH header line
 
 
-def clean_body(text):
+def clean_body(text, limit=BODY_CHARS):
     text = text[:6000 + 3 * BODY_CHARS].replace("\r", "")     # only the start is kept: don't scan whole bills
     m = HEADING.search(text[:6000])
     if m:
@@ -83,7 +84,69 @@ def clean_body(text):
     if len(PAGELINE.findall(text)) >= 10:                   # only texts printed with page-line numbers
         text = PAGELINE.sub(" ", text)
     text = re.sub(r"\s+", " ", text).strip()
-    return text[:BODY_CHARS]
+    return text[:limit]
+
+
+# State texts (added 2026-12-03 after the first full run labeled many state bills 'Congress'): legislatures print
+# headers before the bill (session, 'LEGISLATIVE ASSEMBLY', sponsor lists, clerk notes, amendment legends) and staff
+# summaries ('Bill Summary ... The bill requires', 'Analysis by the Legislative Reference Bureau ... This bill'). The
+# federal training texts have neither; the only federal texts with such procedural wording are House rules resolutions,
+# labeled Congress. So state bodies start at the bill's own opening, the boilerplate below is removed, and a staff
+# summary is dropped when the bill's enacting/resolving words follow it. Federal bodies are unchanged.
+STATE_START = re.compile(
+    r"\bA BILL\b|\bA Bill\b(?!\s+\d)|\bA bill\b|\bAN ACT\b|\bAn Act\b|\bAn act\b|"
+    r"\bA\s?A\s?N\s?CT\b|\bA\sN\sA\sC\sT\b|\bA\sB\sI\sL\sL\b|\b(?:A\s)?R\sE\sS\sO\sL\sU\sT\sI\sO\sN\b|"
+    r"\bAN?\s(?:JOINT\s|CONCURRENT\s|HOUSE\s|SENATE\s|ASSEMBLY\s)*RESOLUTION\b|"
+    r"\bAN?\s(?:joint\s|concurrent\s|house\s|senate\s)*resolution\b|\bA (?:Joint |Concurrent )?Resolution\b|"
+    r"\bJoint resolution\b|\b(?:House|Senate|Assembly) (?:joint |concurrent )?resolution\b|\bConcurrent resolution\b|"
+    r"\bResolve,|\bA (?:JOINT )?MEMORIAL\b|\bA (?:joint )?memorial\b|\bLONG TITLE\b|\bWHEREAS\b|\bWhereas,|"
+    r"\bRelating to\b|\bBE IT (?:ENACTED|RESOLVED)\b|\bBe [Ii]t (?:[Ee]nacted|[Rr]esolved)\b|\bIt is enacted\b")
+
+STATE_DROP = [re.compile(p, re.S) for p in (
+    r"\(Note: This summary applies.{0,400}?\)(?:\s*\))?",                                  # CO
+    r"Shading denotes (?:HOUSE|SENATE) amendment\.",                                       # CO legend sentences
+    r"Double underlining denotes (?:HOUSE|SENATE) amendment\.",
+    r"Capital letters (?:or bold [^.]{0,40}numbers )?indicate new material [^.]{0,60}\.",
+    r"Dashes through the words indicate deletions from existing (?:statute|law)\.",
+    r"(?:Approved for introduction|Received by the (?:Clerk|Secretary)|\b[A-Z][A-Z.]{1,20}(?: [A-Z][A-Z.]{0,20}){0,3} (?:Clerk|Secretary) Presented by|Presented by (?:Senator|Representative)).{0,1500}?Printed on recycled paper",  # ME
+    r"^[−-]?\s*\d{4} LEGISLATURE\b.{0,2500}?(?:Introduced by|INTRODUCED BY).{0,2500}?(?<=[A-Za-z]{2})\.\s+(?=[A-Z])",  # WI header + sponsors
+    r"\bLONG TITLE\b",                                                                      # UT form headings
+    r"Money Appropriated in this Bill:\s*None\s*",
+    r"Other Special Clauses:\s*None\s*",
+    r"(?:SUMMARY\s+)?The following summary is not prepared.{0,400}?(?:as introduced|of the measure)\.",  # OR
+    r"Reference to the Committee on .{0,1200}?(?=Be it enacted|BE IT ENACTED|WHEREAS|Emergency preamble)",  # ME
+    r"PETITION OF:.{0,4000}?(?=In the (?:Year|One Hundred)|Be it enacted|BE IT ENACTED|Resolved|RESOLVED|WHEREAS)",  # MA
+    r"SPONSORS:.{0,1500}?(?=COMMITTEE:|AMENDED ANALYSIS|ANALYSIS|Explanation:|AN ACT)",    # NH
+    r"Patrons?(?: Prior to Engrossment)?\s*--.{0,1500}?(?=Be it enacted|BE IT ENACTED|WHEREAS|Whereas|RESOLVED|Resolved|That |§|Section 1\b|SECTION 1\b)",  # VA
+    r"Introduced By:.{0,1000}?(?=It is enacted|RESOLVED|Resolved|WHEREAS)",                # RI
+    r"\(cid:\d+\)",                                                                          # UT pdf glyphs
+    r"wen = lairetam derocsrednu eteled = \]lairetam detekcarb\[",                           # NM legend (reversed)
+    r"underscored material = new \[bracketed material\] = delete",
+    r"Stricken language would be deleted from and underlined language would be added to law as it existed prior to the [^.]{0,40}General Assembly\.",  # AR
+    r"(?:Referred|Reference) to:?\s+(?:the\s+)?(?:Committee\s+on\s+)?[A-Z][^.]{0,80}\.",       # leftover referral lines
+)]
+
+STATE_DIGEST = re.compile(r"(?:Bill Summary|General Description:|Analysis by the Legislative Reference Bureau|"
+                    r"Legislative Counsel.s Digest:?|LEGISLATIVE COUNSEL.S DIGEST|\b(?:ANALYSIS|DIGEST|SYNOPSIS|SUMMARY)\s+(?=[A-Z][a-z]))")
+STATE_ENACT = re.compile(r"Be [Ii]t [Ee]nacted|BE IT ENACTED|The people of the state of Wisconsin|THE PEOPLE OF THE STATE OF|"
+                   r"The People of the State of|It is enacted|The General Assembly of North Carolina enacts|"
+                   r"RESOLVED|Resolved|WHEREAS|Whereas|Section 1\.|SECTION 1\.")
+
+
+def clean_state_body(text):
+    t = clean_body(text, limit=None)
+    m = STATE_START.search(t)
+    if m and m.start() > 0 and len(t) - m.start() >= 200:
+        t = t[m.start():]
+    for p in STATE_DROP:
+        t = p.sub(" ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    d = STATE_DIGEST.search(t)
+    if d:
+        e = STATE_ENACT.search(t, d.end())
+        if e:
+            t = t[:d.start()] + " " + t[e.start():]
+    return re.sub(r"\s+", " ", t).strip()[:BODY_CHARS]
 
 
 def label_set(t):
@@ -171,7 +234,7 @@ def state():
             with_subj += bool(s)
             with_com += bool(r["committees"])
             w.writerow([b, r["state"], r["year"], r["text_source"], r["committees"], s, r["bill_name"],
-                        clean_body(r["bill_text"])])
+                        clean_state_body(r["bill_text"])])
     os.replace(path + ".part", path)
     print(f"Wrote {path}: {len(done)} bills; {with_com} with committees, {with_subj} with LegiScan subject terms")
 

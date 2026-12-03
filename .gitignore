@@ -128,3 +128,6 @@ datasets/*/table5_federal_bill_text.*
 /topics_data
 /passage_cache
 /passage_fetch.log
+/topic_runs_out
+/topic_runs_out_v1
+/predict_state.log
