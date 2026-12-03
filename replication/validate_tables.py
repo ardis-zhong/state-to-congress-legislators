@@ -17,6 +17,9 @@ congress-legislators term records at the repo root):
                 Table 5's bills are all in Table 7.
   Table 4, 5    the bill text names its own bill number (flags mismatched text);
                 the text is not a placeholder page.
+  Table 6       the same person-bills as Table 4 (and the same names, sessions,
+                years); topic one of the 33 policy areas; one topic and one
+                passed value per bill; passed Yes / No / Unknown.
 
 Also writes a random spot-check sample, with links to the original source
 pages, to validation_sample.tsv for checking by hand.
@@ -38,6 +41,8 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_tables import TABLES, DATASETS_DIR, PERSON_LEVEL, LEGISLATOR_FILES  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts", "topics"))
+from build_topic_data import CURRENT as POLICY_AREAS  # noqa: E402  the 33 labels the Table 6 model predicts
 
 SAMPLE_OUT = "validation_sample.tsv"
 # Rows flagged by a check, looked at by hand, and found correct (with the reason).
@@ -81,6 +86,7 @@ ALLOWED = {
         "text_version": {"Introduced", "Prefiled", "Draft", "Amended", "Reported", "Engrossed", "Adopted", "Enrolled", "Chaptered"},
         "first_named": {"Yes", "No", "Unknown"}},
     5: {"chamber": {"House", "Senate"}, "text_source": {"Congress.gov", "Statutes at Large"}},
+    6: {"passed": {"Yes", "No", "Unknown"}},
     7: {"passed": {"Yes", "No"}, "source": {"Congress.gov", "Congressional Bills Project"}},
 }
 
@@ -214,6 +220,36 @@ def main():
                     bad.append((r.bioguide_id, r.name, r.bill_id, r.year,
                                 population[r.bioguide_id]["StateLegYears"][:40]))
             report(n, "bill year within researched state-legislature years (+/-1)", len(bad), len(df), bad)
+
+        if n == 6:
+            t4 = tables.get(4)
+            if t4 is None:
+                t4, _ = load(4, text=False)
+            if t4 is None:
+                print("  [info] Table 4 not built: Table 6's row checks skipped")
+            else:
+                report(n, "one row per Table 4 row", abs(len(df) - len(t4)), len(t4))
+                k4, k6 = set(zip(t4.bioguide_id, t4.bill_id)), set(zip(df.bioguide_id, df.bill_id))
+                report(n, "every row is a Table 4 person-bill", len(k6 - k4), len(df), sorted(k6 - k4))
+                report(n, "every Table 4 person-bill is here", len(k4 - k6), len(t4), sorted(k4 - k6))
+                same = t4.merge(df, on=["bioguide_id", "bill_id"], suffixes=("_4", "_6"))
+                diff = same[(same.state_session_4 != same.state_session_6) | (same.congress_4 != same.congress_6) |
+                            (same.year_4 != same.year_6) | (same.bill_name_4 != same.bill_name_6)]
+                report(n, "bill_name, state_session, congress, year as in Table 4", len(diff), len(same),
+                       diff.bill_id.head().tolist())
+            bad = df[~df.topic.isin(POLICY_AREAS)]
+            report(n, "topic is one of the 33 Congress.gov policy areas", len(bad), len(df), bad.topic.head().tolist())
+            per_bill = df.groupby("bill_id").agg(topics=("topic", "nunique"), passed=("passed", "nunique"))
+            bad = per_bill[(per_bill.topics > 1) | (per_bill.passed > 1)]
+            report(n, "one topic and one passed value per bill", len(bad), len(per_bill), bad.index[:5].tolist())
+            t1, _ = load(1, text=False)
+            if t1 is not None:
+                bad = df[~df.bioguide_id.isin(set(t1.bioguide_id))]
+                report(n, "bioguide_id in Table 1", len(bad), len(df), bad.bioguide_id.head().tolist())
+            for r in df.sample(min(10, len(df))).itertuples():
+                sample.append([6, r.bioguide_id, r.name, r.bill_id,
+                               f"{r.state_session}; topic={r.topic}; passed={r.passed}; {r.bill_name[:60]}",
+                               "look up in Table 4 (bill_text) and the state's archive"])
 
         if n in (4, 5):
             # placeholder pages served instead of the document (e.g. Hawaii's "only the PDF

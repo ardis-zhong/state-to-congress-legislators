@@ -11,7 +11,7 @@ Per run:
             California-heading consistency of the predicted labels; agreement with the final model (size_all_s1)
             (the California heading is part of the title and digest the model reads, so that check is NOT independent:
             it is reported for reference and never used in the accuracy estimate)
-  gold      once documentation/topic_gold_sample/gold_sample_coded.xlsx exists: era-weighted accuracy against the
+  gold      once bills are coded in documentation/topic_gold_sample/gold_sample_coding.xlsx: era-weighted accuracy against the
             hand codes (strict = first choice; lenient = first or second choice), and the gold labels' own committee
             consistency (the state ceiling)
 
@@ -39,7 +39,10 @@ import numpy as np
 
 csv.field_size_limit(sys.maxsize)
 DATA = "topics_data"
-GOLD_CODED = "documentation/topic_gold_sample/gold_sample_coded.xlsx"
+# the coding sheet filled in place (CODEBOOK.md), or a copy saved under the old planned name; rows without a policy_area
+# are not coded yet and are left out
+GOLD_SHEETS = ["documentation/topic_gold_sample/gold_sample_coded.xlsx",
+               "documentation/topic_gold_sample/gold_sample_coding.xlsx"]
 GOLD_KEY = "documentation/topic_gold_sample/gold_sample_key.csv"
 RUNS = "replication/data/reference/topic_runs.csv"
 REPORT = "documentation/topic_model_report.md"
@@ -63,11 +66,12 @@ def consistency(pairs):
 
 
 def load_gold():
-    if not os.path.exists(GOLD_CODED):
+    path = next((p for p in GOLD_SHEETS if os.path.exists(p)), None)
+    if not path:
         return {}
     from openpyxl import load_workbook
     key = {r["sample_id"]: r for r in csv.DictReader(open(GOLD_KEY, newline="", encoding="utf-8"))}
-    ws = load_workbook(GOLD_CODED, read_only=True)["coding"]
+    ws = load_workbook(path, read_only=True)["coding"]
     rows = list(ws.iter_rows(values_only=True))
     head = list(rows[0])
     gold = {}
@@ -265,6 +269,9 @@ def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceilin
               + ("; the gold sample checks this." if gold else "; the gold sample, once coded, will check this."), "",
               f"Ceiling (true or hand-coded label inside its committees' areas): federal {fmt(fed_ceiling)}, "
               f"state {fmt(state_ceiling) if state_ceiling else 'not yet known (gold sample not coded; no adjustment)'}.", ""]
+    if gold:
+        L += [f"Gold sample: {len(gold)} of 400 bills coded so far (accuracy weighted by era; lenient = the model's label "
+              "is the coder's first or second choice).", ""]
     if groups:
         L += ["## Final model by era, source and state", "",
               "| Group | Value | Bills | Committee consistency (n) | Subject consistency (n) | Est. accuracy |",

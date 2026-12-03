@@ -676,10 +676,13 @@ def build_table6():
             b = r["bill_id"]
             missing["passed"] += b not in passed
             missing["topic"] += b not in topic
-            rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], r["state_session"], r["congress"],
+            rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], r["state_session"],
+                         int(r["congress"]) if r["congress"] else None,      # numeric, as in Table 4's .dta
                          int(r["year"]) if r["year"] else None, topic.get(b, ""), passed.get(b, "Unknown")])
     print(f"  passed: {collections.Counter(r[8] for r in rows)}; rows without a passage record {missing['passed']:,}, "
           f"without a topic {missing['topic']:,}")
+    if missing["topic"]:
+        raise Pending(f"{missing['topic']:,} Table 4 rows have no predicted topic in {STATE_TOPICS}: rerun the predictions")
     return rows
 
 
