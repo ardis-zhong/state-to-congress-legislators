@@ -33,7 +33,8 @@ are too large for GitHub and are published on Harvard Dataverse:
 https://doi.org/10.7910/DVN/GBGZCI
 
 **Status:** Tables 1–5 and 7 are final as of the November 18–19, 2026 data
-freeze; Table 6 (state bill topics) is pending. `datasets/README.md` describes each table.
+freeze; Table 6 (state bill topics and passage status, built December 2026 from
+the same freeze) is built, and its hand-coded accuracy check is in progress. `datasets/README.md` describes each table.
 
 ## Data coverage and limitations
 

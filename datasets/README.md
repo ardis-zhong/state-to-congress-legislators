@@ -22,7 +22,7 @@ of that date.
 | 3 | `table3_effectiveness_scores` | Built: 8,299 scores for 1,040 people |
 | 4 | `table4_state_bill_text` | Built: 86,440 rows, 509 people (2008 on; Pennsylvania from 1969, South Carolina from 1985, California, Michigan, New Hampshire and North Carolina from 1989, Arkansas and Washington from 1991, Colorado, Connecticut, Texas and West Virginia from 1993, Virginia from 1994, Florida, Georgia, Iowa, Minnesota and Wisconsin from 1995, Maryland, Missouri and New Jersey from 1996, Nevada, New Mexico, North Dakota, Ohio, Illinois, Louisiana, Oregon, Rhode Island, South Dakota and Tennessee from 1997, Idaho and Kentucky from 1998, Alaska, Hawaii, Mississippi, Nebraska, New York and the Oklahoma House from 1999, Arizona and Massachusetts from 2001, Wyoming from 2003); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
 | 5 | `table5_federal_bill_text` | Built: 119,037 bills, 1,008 people (1989 on; enacted measures from 1969); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
-| 6 | `table6_state_bill_topics` | Pending |
+| 6 | `table6_state_bill_topics` | Built: 86,440 rows, 84,925 bills, 509 people (as Table 4) |
 | 7 | `table7_federal_bill_topics` | Built: 174,058 bills and resolutions, 1,041 people (1969 on) |
 
 ## Columns
@@ -492,8 +492,24 @@ people with bills in Table 7 have no rows here.
 **Table 6: State bill topics**
 One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
 `bill_id`, `bill_name`, `state_session`, `congress`, `year`, `topic`
-(Congress.gov policy area, predicted by a RoBERTa model fine-tuned on Table 7;
-not built yet), `passed`.
+(Congress.gov policy area, predicted by a RoBERTa model fine-tuned on Table 7),
+`passed`. 86,440 rows, 84,925 bills, 509 people.
+
+`topic`: RoBERTa-base fine-tuned on 98,461 federal bills of the 101st Congress
+on (title + text, committee-referral sentences removed), then applied to every
+state bill (`replication/scripts/topics/`; run `size_all_s1`). State texts lose
+printed headers, sponsor lists, legends and staff digests before labeling.
+Federal test accuracy 92.6% (macro-F1 88.4%, 11,224 held-out bills). For state
+bills, the predicted topic falls within the policy areas of the bill's
+committees for 68.1% of the 49,513 bills with committee data (federal ceiling of
+this check: 69.7%) and within the legislature's own subject terms for 75.9% of
+8,777 bills. A hand-coded sample of 400 state bills
+(`documentation/topic_gold_sample/`) is being coded. Learning curve (1,000 to
+98,461 training bills) and drift over time (growing and fixed windows of
+Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
+cluster (NSF award 2346701), National Research Platform (NSF awards
+CNS-1730158, ACI-1540112, ACI-1541349, OAC-1826967, OAC-2112167, CNS-2100237,
+CNS-2120019).
 
 `passed` uses Table 7's rule: `Yes` if the measure became law (signed,
 chaptered, became law without signature, veto overridden) or, for measures that
