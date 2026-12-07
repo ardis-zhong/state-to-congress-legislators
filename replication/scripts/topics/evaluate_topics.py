@@ -274,11 +274,16 @@ def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceilin
               "is the coder's first or second choice).", ""]
     if groups:
         L += ["## Final model by era, source and state", "",
+              f"Est. accuracy is shown for eras and sources only. The calibration line is steep ({slope:.1f} points of accuracy "
+              "per point of committee consistency), so for single states, with fewer bills and their own committee "
+              "structures, the estimate is unreliable (it can come out at 0% or 100%); compare states by committee and "
+              "subject consistency instead. The per-state estimates stay in topics_data/topic_eval_final_by_group.csv.", "",
               "| Group | Value | Bills | Committee consistency (n) | Subject consistency (n) | Est. accuracy |",
               "|---|---|---|---|---|---|"]
         for g in groups:
+            est = "–" if g["group"] == "state" else fmt(g["accuracy_estimated"])
             L.append(f"| {g['group']} | {g['value']} | {g['bills']:,} | {fmt(g['committee_consistency'])} ({g['committee_n']:,}) | "
-                     f"{fmt(g['subject_consistency'])} ({g['subject_n']:,}) | {fmt(g['accuracy_estimated'])} |")
+                     f"{fmt(g['subject_consistency'])} ({g['subject_n']:,}) | {est} |")
     open(REPORT, "w").write("\n".join(L) + "\n")
 
 
