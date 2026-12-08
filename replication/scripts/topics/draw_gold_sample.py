@@ -8,6 +8,9 @@ Equal allocation oversamples the older, smaller eras so accuracy can be reported
 divided by bills sampled from it) gives population estimates. 80 rows (20%, random) are flagged for a second coder,
 for intercoder reliability. Fixed seed, so the draw is reproducible.
 
+2026-12-07 (Ardis): the sample was restricted to bills; replace_gold_nonbills.py swaps the non-bills this draw
+picks for bills from the same era (run it after this script).
+
 The coder sees only the bill (state, year, title, text excerpt), never the model's label or the committee/subject
 evidence.
 

@@ -3,6 +3,12 @@
 You are coding 400 state bills with the policy areas the Library of Congress assigns to federal bills on
 Congress.gov, so that the classifier's labels for state bills can be checked against a person's judgment.
 
+**All 400 rows are bills.** On 2026-12-07 the 58 sampled resolutions, memorials and constitutional amendments were
+replaced by bills drawn at random from the same era (rows G401-G458, in the replaced rows' places;
+`replication/scripts/topics/replace_gold_nonbills.py`, log in `gold_sample_replaced.csv`), so the accuracy measured here
+is accuracy on bills. Excerpts of the new rows come from the cleaned text used for labeling; the others can start with
+headers and sponsor lists, which you can skip.
+
 ## The task
 
 For each row in `gold_sample_coding.xlsx`, read the title and the text excerpt, then fill in:
@@ -40,7 +46,11 @@ available, to measure agreement. Don't look up how the model or the committees c
    person is known for (an athlete → Sports and Recreation, a police officer → Crime and Law Enforcement, an artist or
    member of the clergy → Arts, Culture, Religion). If no field is evident, use your best guess with Low confidence;
    there is no clear Congress.gov pattern for these. Always also mark `honorary_or_commemorative` = Yes.
-7. **Claims against the state** for one named person or company → **Private Legislation**.
+7. **Private Legislation is only for relief of one named person or company**: claims against the state, a pension or
+   service credit for one named person. Funding for one named institution goes to that program's area (rule 4).
+   A measure naming a building, road, bridge or other facility → **Government Operations and Politics**, as Congress.gov
+   does for post offices, courthouses and most highways (Table 7, 111th Congress on: 488 of 490 post offices, 25 of 39
+   highways); a veterans' facility → Armed Forces and National Security (12 of 13).
 8. **Unclear or unreadable text:** pick the best area from the title, set confidence Low and explain in `notes`.
 
 ## The 33 policy areas (short descriptions, in our own words)

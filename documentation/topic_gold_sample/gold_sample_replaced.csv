@@ -1,0 +1,59 @@
+old_sample_id,old_bill_id,old_measure_type,old_policy_area,old_second_choice_if_unsure,old_confidence,old_honorary_or_commemorative,old_notes,new_sample_id,new_bill_id
+G006,CA-1791-SCA10,constitutional_amendment,"Civil Rights and Liberties, Minority Issues",Health,Low,,,G401,VA-2237-HB981
+G008,HI-2006-SCR127,concurrent_resolution,,,,,,G402,CA-1999-SB1293
+G018,TX-1776-HCR5,concurrent_resolution,Private Legislation,,,,,G403,OH-1646-SB129
+G020,NY-1644-K00358,simple_resolution,Private Legislation,,,,,G404,FL-1256-H2585
+G021,PA-1987-HR198,simple_resolution,Private Legislation,,,,,G405,PA-1973-SB1008
+G024,NY-1644-J00131,simple_resolution,Private Legislation,,,,,G406,NY-1813-S03895
+G044,OH-GA127-SR49,simple_resolution,Private Legislation,,,,,G407,CA-2005-SB810
+G049,TX-75R-HCR97,concurrent_resolution,,,,,,G408,CA-1997-SB1039
+G061,CA-1995-ACR35,concurrent_resolution,,,,,,G409,CA-1997-AB901
+G062,CA-1120-ACR121,concurrent_resolution,,,,,,G410,NH-2010-SB515
+G063,HI-2002-HR106,simple_resolution,,,,,,G411,OH-GA127-HB319
+G064,PA-1987-HR37,simple_resolution,,,,,,G412,PA-1987-HB2074
+G065,NJ-2000-AR56,simple_resolution,,,,,,G413,NY-2007-A08325
+G066,OH-GA127-SCR9,concurrent_resolution,,,,,,G414,MD-2007-SB702
+G091,OH-GA130-SR375,simple_resolution,,,,,,G415,NY-1143-A03848
+G092,HI-2000-HR180,simple_resolution,,,,,,G416,RI-2001-H5371
+G110,TX-82R-HR2637,simple_resolution,,,,,,G417,WI-1023-SB397
+G118,NJ-1084-SR41,simple_resolution,,,,,,G418,WV-1168-HB2725
+G125,TX-1466-HR331,simple_resolution,,,,,,G419,HI-1405-SB244
+G134,IL-GA94-SJR85,joint_resolution,,,,,,G420,FL-2005-SB1008
+G139,NY-2188-K01256,simple_resolution,,,,,,G421,CO-2116-HB1219
+G143,OH-GA130-SR262,simple_resolution,,,,,,G422,NY-93-S05842
+G147,GA-2167-SR683,simple_resolution,,,,,,G423,CA-1624-AB1656
+G157,TX-985-HR3109,simple_resolution,,,,,,G424,OK-653-SB1453
+G159,TN-55-SR0148,simple_resolution,,,,,,G425,NJ-1202-A745
+G162,TN-105-SJR410,joint_resolution,,,,,,G426,NY-2001-A02791
+G180,TX-81R-HR593,simple_resolution,,,,,,G427,NY-2009-A00196
+G182,TX-1466-HR308,simple_resolution,,,,,,G428,IN-1631-SB0544
+G185,OH-GA126-HR263,simple_resolution,,,,,,G429,NY-2001-A02743
+G191,VA-081-HJ618,joint_resolution,,,,,,G430,PA-2005-SB128
+G196,CA-1995-AJR59,joint_resolution,,,,,,G431,NC-1993-H646
+G222,GA-33-HR579,simple_resolution,,,,,,G432,HI-63-SB1025
+G223,HI-2001-SCR76,concurrent_resolution,,,,,,G433,HI-2006-HB1920
+G224,TX-1776-HR1931,simple_resolution,,,,,,G434,NC-1645-S792
+G227,TX-985-HR160,simple_resolution,,,,,,G435,NJ-2008-S3043
+G231,NY-1813-J00519,simple_resolution,,,,,,G436,FL-1602-H0141
+G234,SC-1650-H4887,simple_resolution,,,,,,G437,OR-2034-HB2888
+G239,HI-2000-SR72,simple_resolution,,,,,,G438,AZ-481R-HB2288
+G245,PA-1997-SB957,constitutional_amendment,,,,,,G439,MN-79-HF1367
+G257,OH-1145-HR558,simple_resolution,,,,,,G440,NJ-2010-S1598
+G272,MI-1808-SR0154,simple_resolution,,,,,,G441,NY-1420-A06415
+G279,VA-081-SJ134,joint_resolution,,,,,,G442,TN-105-SB3438
+G286,VA-011-HJ905,joint_resolution,,,,,,G443,HI-2003-HB936
+G295,GA-2001-SR32,simple_resolution,,,,,,G444,NC-1999-S235
+G297,NV-69-SCR50,concurrent_resolution,,,,,,G445,MI-1995-SB870
+G304,OH-1145-SR506,simple_resolution,,,,,,G446,NJ-1084-S2104
+G312,IN-1802-SR0064,simple_resolution,,,,,,G447,TX-1466-HB222
+G318,HI-1125-SR120,simple_resolution,,,,,,G448,CA-2011-SB303
+G322,CA-2007-HR19,simple_resolution,,,,,,G449,NJ-2000-A2565
+G329,GA-2008-SR493,simple_resolution,,,,,,G450,CA-1400-AB2446
+G332,TX-73R-HR189,simple_resolution,,,,,,G451,CA-1995-AB1119
+G335,TX-793-HR546,simple_resolution,,,,,,G452,FL-2002-SB1040
+G338,IN-1000-HCR0006,concurrent_resolution,,,,,,G453,FL-2009-SB2626
+G356,PA-1973-HR55,simple_resolution,,,,,,G454,PA-1971-SB607
+G359,TX-791-HR429,simple_resolution,,,,,,G455,HI-2004-HB1908
+G370,PA-1971-HR5,simple_resolution,,,,,,G456,PA-1985-HB2169
+G375,MS-2003-SR0037,simple_resolution,,,,,,G457,HI-2003-SB202
+G391,TX-1776-HR427,simple_resolution,,,,,,G458,TX-2003-HB2432
