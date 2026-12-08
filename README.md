@@ -30,7 +30,8 @@ The repo has two parts:
 Column definitions, sources, and build status for each table are in
 [`datasets/README.md`](datasets/README.md). Tables 4 and 5 (full bill text)
 are too large for GitHub and are published on Harvard Dataverse:
-https://doi.org/10.7910/DVN/GBGZCI
+https://doi.org/10.7910/DVN/GBGZCI. Table 6 is in this repository and also
+on Dataverse with its codebook (version 2.0, December 7, 2026).
 
 **Status:** Tables 1–5 and 7 are final as of the November 18–19, 2026 data
 freeze; Table 6 (state bill topics and passage status, built December 2026 from
