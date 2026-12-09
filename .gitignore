@@ -132,3 +132,6 @@ datasets/*/table5_federal_bill_text.*
 /topic_runs_out_v1
 /predict_state.log
 /documentation/topic_gold_sample/gold_sample_coding_before_bills_only.xlsx
+
+# Excel lock files
+~$*

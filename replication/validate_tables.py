@@ -19,7 +19,8 @@ congress-legislators term records at the repo root):
                 the text is not a placeholder page.
   Table 6       the same person-bills as Table 4 (and the same names, sessions,
                 years); topic one of the 33 policy areas; one topic and one
-                passed value per bill; passed Yes / No / Unknown.
+                passed value per bill; passed Yes / No / Unknown;
+                measure_type one of six types.
 
 Also writes a random spot-check sample, with links to the original source
 pages, to validation_sample.tsv for checking by hand.
@@ -86,7 +87,9 @@ ALLOWED = {
         "text_version": {"Introduced", "Prefiled", "Draft", "Amended", "Reported", "Engrossed", "Adopted", "Enrolled", "Chaptered"},
         "first_named": {"Yes", "No", "Unknown"}},
     5: {"chamber": {"House", "Senate"}, "text_source": {"Congress.gov", "Statutes at Large"}},
-    6: {"passed": {"Yes", "No", "Unknown"}},
+    6: {"passed": {"Yes", "No", "Unknown"},
+        "measure_type": {"bill", "constitutional_amendment", "joint_resolution", "concurrent_resolution",
+                         "simple_resolution", "memorial"}},
     7: {"passed": {"Yes", "No"}, "source": {"Congress.gov", "Congressional Bills Project"}},
 }
 

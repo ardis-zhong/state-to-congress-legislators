@@ -48,7 +48,7 @@ TABLES = {
     5: ("table5_federal_bill_text",
         ["bioguide_id", "name", "bill_id", "bill_name", "congress", "year", "chamber", "text_source", "bill_text"]),
     6: ("table6_state_bill_topics",
-        ["bioguide_id", "name", "bill_id", "bill_name", "state_session", "congress", "year", "topic",
+        ["bioguide_id", "name", "bill_id", "bill_name", "measure_type", "state_session", "congress", "year", "topic",
          "passed"]),
     7: ("table7_federal_bill_topics",
         ["bioguide_id", "name", "bill_id", "bill_name", "congress", "year", "topic", "passed", "source", "committees"]),
@@ -644,6 +644,9 @@ STATE_PASSED = ("legiscan_bill_passed.csv", "archive_bill_passed.csv")   # legis
 # Topic labels: the final model (topic_runs.csv run size_all_s1, all federal bills from the 101st Congress) applied to every
 # state bill by replication/scripts/topics/finetune_topics.py (decisions log 47-55)
 STATE_TOPICS = os.path.join("topic_runs_out", "size_all_s1", "state_predictions.csv.gz")
+# bill / constitutional_amendment / joint, concurrent, simple resolution / memorial (Ardis 2026-12-07: keep every measure,
+# add a type column); replication/scripts/state/measure_type.py
+STATE_MEASURE_TYPES = os.path.join("replication", "data", "processed", "state_measure_types.csv")
 
 
 def state_passed():
@@ -664,6 +667,10 @@ def build_table6():
     if not os.path.exists(STATE_TOPICS):
         raise Pending(f"{STATE_TOPICS} missing: topic labels come from the fine-tuning runs (replication/README.md step 3b)")
     passed = state_passed()
+    if not os.path.exists(STATE_MEASURE_TYPES):
+        raise Pending(f"{STATE_MEASURE_TYPES} missing; run replication/scripts/state/measure_type.py")
+    with open(STATE_MEASURE_TYPES, newline="", encoding="utf-8") as fh:
+        mtype = {r["bill_id"]: r["measure_type"] for r in csv.DictReader(fh)}
     with gzip.open(STATE_TOPICS, "rt", newline="", encoding="utf-8") as fh:
         topic = {r["bill_id"]: r["pred"] for r in csv.DictReader(fh)}
     t4 = os.path.join(DATASETS_DIR, "csv", TABLES[4][0] + ".csv")
@@ -676,11 +683,14 @@ def build_table6():
             b = r["bill_id"]
             missing["passed"] += b not in passed
             missing["topic"] += b not in topic
-            rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], r["state_session"],
+            missing["measure_type"] += b not in mtype
+            rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], mtype.get(b, ""), r["state_session"],
                          int(r["congress"]) if r["congress"] else None,      # numeric, as in Table 4's .dta
                          int(r["year"]) if r["year"] else None, topic.get(b, ""), passed.get(b, "Unknown")])
-    print(f"  passed: {collections.Counter(r[8] for r in rows)}; rows without a passage record {missing['passed']:,}, "
+    print(f"  passed: {collections.Counter(r[9] for r in rows)}; rows without a passage record {missing['passed']:,}, "
           f"without a topic {missing['topic']:,}")
+    if missing["measure_type"]:
+        raise Pending(f"{missing['measure_type']:,} Table 4 rows have no measure type: rerun measure_type.py")
     if missing["topic"]:
         raise Pending(f"{missing['topic']:,} Table 4 rows have no predicted topic in {STATE_TOPICS}: rerun the predictions")
     return rows

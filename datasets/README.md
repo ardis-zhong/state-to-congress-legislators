@@ -492,9 +492,22 @@ people with bills in Table 7 have no rows here.
 
 **Table 6: State bill topics**
 One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
-`bill_id`, `bill_name`, `state_session`, `congress`, `year`, `topic`
-(Congress.gov policy area, predicted by a RoBERTa model fine-tuned on Table 7),
-`passed`. 86,440 rows, 84,925 bills, 509 people.
+`bill_id`, `bill_name`, `measure_type`, `state_session`, `congress`, `year`,
+`topic` (Congress.gov policy area, predicted by a RoBERTa model fine-tuned on
+Table 7), `passed`. 86,440 rows, 84,925 bills, 509 people.
+
+`measure_type`: `bill`, `simple_resolution`, `concurrent_resolution`,
+`joint_resolution`, `constitutional_amendment` (a joint or concurrent resolution
+proposing an amendment to the state constitution) or `memorial`
+(`replication/scripts/state/measure_type.py`). From LegiScan's bill type where
+the bill came from LegiScan, otherwise from the bill number's prefix (e.g. HB,
+SCR, HJR; state-specific prefixes such as New York's J and K resolutions), or,
+where a state numbers bills and resolutions in one series, from the measure's
+own title and opening text ("A BILL", "Joint Resolution", "proposing an
+amendment to the Constitution of ..."). Of 84,925 measures: bill 70,350, simple
+resolution 8,190, joint resolution 2,598, concurrent resolution 2,473,
+constitutional amendment 1,212, memorial 102. To keep bills only:
+`keep if measure_type == "bill"`.
 
 `topic`: RoBERTa-base fine-tuned on 98,461 federal bills of the 101st Congress
 on (title + text, committee-referral sentences removed), then applied to every
@@ -504,8 +517,8 @@ Federal test accuracy 92.6% (macro-F1 88.4%, 11,224 held-out bills). For state
 bills, the predicted topic falls within the policy areas of the bill's
 committees for 68.1% of the 49,513 bills with committee data (federal ceiling of
 this check: 69.7%) and within the legislature's own subject terms for 75.9% of
-8,777 bills. A hand-coded sample of 400 state bills
-(`documentation/topic_gold_sample/`) is being coded; its accuracy will be added in
+8,777 bills. A hand-coded sample of 400 state bills (`measure_type`
+`bill` only; `documentation/topic_gold_sample/`) is being coded; its accuracy will be added in
 Dataverse version 2.1. Learning curve (1,000 to
 98,461 training bills) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
