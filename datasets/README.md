@@ -519,7 +519,7 @@ committees for 68.1% of the 49,513 bills with committee data (federal ceiling of
 this check: 69.7%) and within the legislature's own subject terms for 75.9% of
 8,777 bills. A hand-coded sample of 400 state bills (`measure_type`
 `bill` only; `documentation/topic_gold_sample/`) is being coded; its accuracy will be added in
-Dataverse version 2.1. Learning curve (1,000 to
+the next Dataverse version. Learning curve (1,000 to
 98,461 training bills) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
 cluster (NSF award 2346701), National Research Platform (NSF awards
