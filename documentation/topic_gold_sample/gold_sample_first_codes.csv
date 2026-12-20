@@ -1,0 +1,401 @@
+sample_id,first_policy_area,first_second_choice,commit,changed_in_review
+G043,Crime and Law Enforcement,,b37e082,No
+G032,Education,,b37e082,No
+G010,Health,Housing and Community Development,b37e082,No
+G017,Health,,b37e082,No
+G019,Health,,b37e082,No
+G034,Native Americans,Housing and Community Development,b37e082,No
+G012,Private Legislation,,b37e082,No
+G014,Private Legislation,,b37e082,Yes
+G004,Taxation,,b37e082,No
+G031,Taxation,,b37e082,No
+G059,Taxation,,d83c75e,No
+G009,Transportation and Public Works,,b37e082,No
+G030,Transportation and Public Works,,b37e082,No
+G033,Transportation and Public Works,,b37e082,No
+G001,Transportation and Public Works,,d83c75e,No
+G002,Law,,d83c75e,No
+G003,Labor and Employment,,d83c75e,No
+G005,Law,,d83c75e,No
+G401,Crime and Law Enforcement,,d83c75e,No
+G007,Crime and Law Enforcement,,d83c75e,No
+G402,Taxation,,d83c75e,No
+G011,Government Operations and Politics,,d83c75e,No
+G013,Health,,d83c75e,No
+G015,Public Lands and Natural Resources,,d83c75e,No
+G016,Labor and Employment,,d83c75e,No
+G403,Private Legislation,,d83c75e,Yes
+G404,Private Legislation,,d83c75e,Yes
+G405,Transportation and Public Works,,d83c75e,No
+G022,Taxation,Housing and Community Development,864d0db,No
+G023,Government Operations and Politics,,864d0db,No
+G406,Crime and Law Enforcement,Transportation and Public Works,864d0db,No
+G025,Education,Labor and Employment,864d0db,No
+G026,Government Operations and Politics,,864d0db,Yes
+G027,Labor and Employment,,864d0db,Yes
+G028,Government Operations and Politics,,864d0db,Yes
+G029,Health,,864d0db,No
+G035,Economics and Public Finance,,864d0db,Yes
+G036,Housing and Community Development,,c20ed02,Yes
+G037,Law,,c20ed02,No
+G038,Crime and Law Enforcement,,c20ed02,No
+G039,Agriculture and Food,,c20ed02,No
+G040,Energy,,c20ed02,No
+G041,Crime and Law Enforcement,,c20ed02,No
+G042,Housing and Community Development,,c20ed02,No
+G407,Transportation and Public Works,,c20ed02,No
+G045,Crime and Law Enforcement,,c20ed02,Yes
+G046,Energy,,c20ed02,No
+G047,Government Operations and Politics,,c20ed02,No
+G048,Commerce,,c20ed02,Yes
+G408,Social Welfare,,c20ed02,No
+G050,Education,,47d6ac2,No
+G051,Government Operations and Politics,,47d6ac2,No
+G052,Health,,47d6ac2,No
+G053,Economics and Public Finance,,47d6ac2,No
+G054,Health,,47d6ac2,Yes
+G055,Health,,47d6ac2,No
+G056,Crime and Law Enforcement,,47d6ac2,No
+G057,Health,,47d6ac2,Yes
+G058,Environmental Protection,,47d6ac2,Yes
+G060,Health,,47d6ac2,No
+G409,Commerce,,47d6ac2,Yes
+G410,Labor and Employment,,47d6ac2,No
+G411,Taxation,,47d6ac2,No
+G412,Taxation,,47d6ac2,No
+G413,Health,,47d6ac2,No
+G414,Environmental Protection,,47d6ac2,Yes
+G067,Taxation,,47d6ac2,Yes
+G068,Crime and Law Enforcement,,ff74cf7,No
+G069,Education,,ff74cf7,No
+G070,Transportation and Public Works,,ff74cf7,Yes
+G071,Health,,ff74cf7,No
+G072,Housing and Community Development,,ff74cf7,Yes
+G073,Law,,ff74cf7,No
+G074,Water Resources Development,,ff74cf7,No
+G075,Labor and Employment,,ff74cf7,Yes
+G076,Crime and Law Enforcement,,ff74cf7,No
+G077,Housing and Community Development,,ff74cf7,No
+G078,Health,,ff74cf7,No
+G079,Agriculture and Food,,ff74cf7,No
+G080,Crime and Law Enforcement,,ff74cf7,Yes
+G081,Labor and Employment,,ff74cf7,Yes
+G082,Transportation and Public Works,,ff74cf7,No
+G083,Housing and Community Development,,ff74cf7,Yes
+G084,Crime and Law Enforcement,,ff74cf7,No
+G085,Taxation,,ff74cf7,No
+G086,Education,,ff74cf7,No
+G087,Government Operations and Politics,,ff74cf7,No
+G088,Crime and Law Enforcement,,ff74cf7,No
+G089,Education,,ff74cf7,No
+G090,Education,,ff74cf7,No
+G415,Government Operations and Politics,,ff74cf7,No
+G416,Health,,ff74cf7,No
+G093,Crime and Law Enforcement,,ff74cf7,No
+G094,Education,,ff74cf7,No
+G095,Law,,ff74cf7,No
+G096,Labor and Employment,,ff74cf7,No
+G097,Social Welfare,,ff74cf7,No
+G098,"Civil Rights and Liberties, Minority Issues",,ff74cf7,Yes
+G099,Crime and Law Enforcement,,ff74cf7,No
+G100,Crime and Law Enforcement,,ab5edd0,Yes
+G101,Health,,ab5edd0,No
+G102,Transportation and Public Works,,ab5edd0,No
+G103,Taxation,,ab5edd0,No
+G104,Commerce,,ab5edd0,Yes
+G105,Taxation,,ab5edd0,No
+G106,Social Welfare,,ab5edd0,Yes
+G107,Families,,ab5edd0,Yes
+G108,Education,,ab5edd0,No
+G109,Commerce,,ab5edd0,No
+G417,Education,,ab5edd0,Yes
+G111,Transportation and Public Works,,ab5edd0,No
+G112,Crime and Law Enforcement,,ab5edd0,No
+G113,Labor and Employment,,ab5edd0,Yes
+G114,Commerce,,ab5edd0,Yes
+G115,Housing and Community Development,,ab5edd0,No
+G116,Government Operations and Politics,,ab5edd0,No
+G117,Commerce,,ab5edd0,No
+G418,Transportation and Public Works,,ab5edd0,Yes
+G119,Education,,ab5edd0,No
+G120,Government Operations and Politics,,ab5edd0,No
+G121,Government Operations and Politics,,ab5edd0,No
+G122,Health,,ab5edd0,Yes
+G123,Health,,ab5edd0,No
+G124,Government Operations and Politics,,ab5edd0,No
+G419,Government Operations and Politics,,ab5edd0,No
+G126,Crime and Law Enforcement,,ab5edd0,No
+G127,Health,,ab5edd0,Yes
+G128,Commerce,,ab5edd0,Yes
+G129,Law,,ab5edd0,Yes
+G130,Crime and Law Enforcement,,83b49bc,No
+G131,Crime and Law Enforcement,,83b49bc,Yes
+G132,Crime and Law Enforcement,,83b49bc,No
+G133,Crime and Law Enforcement,,83b49bc,No
+G420,Crime and Law Enforcement,,83b49bc,No
+G135,Labor and Employment,,83b49bc,No
+G136,Government Operations and Politics,,83b49bc,No
+G137,Labor and Employment,,83b49bc,Yes
+G138,Government Operations and Politics,,83b49bc,No
+G421,Labor and Employment,,83b49bc,No
+G140,Education,,83b49bc,No
+G141,Crime and Law Enforcement,,83b49bc,No
+G142,Emergency Management,,83b49bc,No
+G422,Agriculture and Food,,83b49bc,Yes
+G144,Health,,83b49bc,No
+G145,Labor and Employment,,83b49bc,Yes
+G146,Education,,83b49bc,No
+G423,Health,,83b49bc,No
+G148,Law,,83b49bc,No
+G149,Native Americans,,83b49bc,No
+G150,Commerce,,83b49bc,Yes
+G151,Economics and Public Finance,,83b49bc,Yes
+G152,Public Lands and Natural Resources,,83b49bc,No
+G153,Government Operations and Politics,,83b49bc,No
+G154,Labor and Employment,,83b49bc,No
+G155,Health,,83b49bc,Yes
+G156,Health,,83b49bc,No
+G424,Crime and Law Enforcement,,83b49bc,No
+G158,Housing and Community Development,,83b49bc,Yes
+G425,Government Operations and Politics,,83b49bc,No
+G160,Social Welfare,,83b49bc,Yes
+G161,Labor and Employment,,83b49bc,Yes
+G426,Economics and Public Finance,,83b49bc,No
+G163,Transportation and Public Works,,83b49bc,Yes
+G164,"Science, Technology, Communications",Health,83b49bc,Yes
+G165,Transportation and Public Works,,83b49bc,No
+G166,Taxation,,83b49bc,No
+G167,Law,,83b49bc,Yes
+G168,Environmental Protection,,83b49bc,No
+G169,Labor and Employment,,83b49bc,Yes
+G170,Animals,,83b49bc,No
+G171,Commerce,,83b49bc,Yes
+G172,Labor and Employment,,83b49bc,Yes
+G173,Taxation,,83b49bc,No
+G174,Health,,83b49bc,No
+G175,Animals,,83b49bc,Yes
+G176,Crime and Law Enforcement,,83b49bc,Yes
+G177,Energy,,83b49bc,Yes
+G178,Taxation,,83b49bc,Yes
+G179,Housing and Community Development,,83b49bc,No
+G427,Families,,83b49bc,No
+G181,Families,,83b49bc,No
+G428,Armed Forces and National Security,,83b49bc,Yes
+G183,Labor and Employment,,83b49bc,Yes
+G184,Housing and Community Development,,83b49bc,Yes
+G429,Government Operations and Politics,,83b49bc,No
+G186,Taxation,,83b49bc,No
+G187,Public Lands and Natural Resources,,83b49bc,Yes
+G188,Commerce,,83b49bc,No
+G189,Water Resources Development,,83b49bc,No
+G190,Transportation and Public Works,,83b49bc,Yes
+G430,Education,,83b49bc,No
+G192,Government Operations and Politics,,83b49bc,No
+G193,Labor and Employment,,83b49bc,Yes
+G194,Families,,83b49bc,No
+G195,Taxation,,83b49bc,No
+G431,Health,,83b49bc,No
+G197,Government Operations and Politics,,83b49bc,No
+G198,Labor and Employment,,83b49bc,No
+G199,Taxation,,83b49bc,No
+G200,Labor and Employment,,ed81ad1,Yes
+G201,Health,,ed81ad1,No
+G202,Crime and Law Enforcement,,ed81ad1,No
+G203,Taxation,,ed81ad1,No
+G204,Education,,ed81ad1,Yes
+G205,Government Operations and Politics,,ed81ad1,No
+G206,Education,,ed81ad1,No
+G207,Transportation and Public Works,,ed81ad1,No
+G208,Education,,ed81ad1,No
+G209,Government Operations and Politics,,ed81ad1,No
+G210,Transportation and Public Works,,ed81ad1,No
+G211,Health,,ed81ad1,No
+G212,Transportation and Public Works,,ed81ad1,No
+G213,Taxation,,ed81ad1,No
+G214,Transportation and Public Works,,ed81ad1,No
+G215,Labor and Employment,,ed81ad1,Yes
+G216,Transportation and Public Works,,ed81ad1,Yes
+G217,Government Operations and Politics,,ed81ad1,No
+G218,Education,,ed81ad1,No
+G219,Environmental Protection,,ed81ad1,No
+G220,Health,,ed81ad1,No
+G221,Commerce,,ed81ad1,Yes
+G432,Government Operations and Politics,,ed81ad1,No
+G433,Education,,ed81ad1,No
+G434,Labor and Employment,,ed81ad1,No
+G225,Health,,ed81ad1,No
+G226,Taxation,,ed81ad1,No
+G435,Health,,ed81ad1,Yes
+G228,Health,,ed81ad1,No
+G229,Housing and Community Development,,ed81ad1,Yes
+G230,Crime and Law Enforcement,,ed81ad1,No
+G436,Water Resources Development,,ed81ad1,Yes
+G232,Environmental Protection,,ed81ad1,No
+G233,Crime and Law Enforcement,,ed81ad1,Yes
+G437,Labor and Employment,,ed81ad1,No
+G235,Crime and Law Enforcement,,ed81ad1,No
+G236,Transportation and Public Works,,ed81ad1,Yes
+G237,Health,,ed81ad1,No
+G238,Education,,ed81ad1,No
+G438,Commerce,,ed81ad1,No
+G240,Social Welfare,,ed81ad1,Yes
+G241,Law,,ed81ad1,No
+G242,Environmental Protection,,ed81ad1,No
+G243,Crime and Law Enforcement,,ed81ad1,No
+G244,Environmental Protection,,ed81ad1,Yes
+G439,Law,,ed81ad1,Yes
+G246,Education,,ed81ad1,No
+G247,Law,,ed81ad1,Yes
+G248,Labor and Employment,,ed81ad1,No
+G249,Animals,,ed81ad1,Yes
+G250,Water Resources Development,,ed81ad1,Yes
+G251,"Arts, Culture, Religion",,ed81ad1,No
+G252,Emergency Management,,ed81ad1,No
+G253,Labor and Employment,,ed81ad1,Yes
+G254,Labor and Employment,,ed81ad1,Yes
+G255,Transportation and Public Works,,ed81ad1,No
+G256,Transportation and Public Works,,ed81ad1,No
+G440,Crime and Law Enforcement,,ed81ad1,No
+G258,Transportation and Public Works,,ed81ad1,No
+G259,Education,,ed81ad1,No
+G260,Labor and Employment,,ed81ad1,Yes
+G261,Transportation and Public Works,,ed81ad1,Yes
+G262,Law,,ed81ad1,No
+G263,Finance and Financial Sector,,ed81ad1,No
+G264,Education,,ed81ad1,No
+G265,Crime and Law Enforcement,,ed81ad1,No
+G266,Health,,ed81ad1,No
+G267,Emergency Management,,ed81ad1,No
+G268,Education,,ed81ad1,No
+G269,Labor and Employment,,ed81ad1,No
+G270,Education,,ed81ad1,No
+G271,Health,,ed81ad1,No
+G441,Education,,ed81ad1,No
+G273,Crime and Law Enforcement,,ed81ad1,No
+G274,Government Operations and Politics,,ed81ad1,No
+G275,Finance and Financial Sector,,ed81ad1,Yes
+G276,Environmental Protection,,ed81ad1,No
+G277,Public Lands and Natural Resources,,ed81ad1,Yes
+G278,Commerce,,ed81ad1,No
+G442,Agriculture and Food,,ed81ad1,No
+G280,Crime and Law Enforcement,,ed81ad1,No
+G281,Transportation and Public Works,,ed81ad1,Yes
+G282,Crime and Law Enforcement,,ed81ad1,No
+G283,Health,,ed81ad1,No
+G284,Labor and Employment,,ed81ad1,Yes
+G285,Taxation,,ed81ad1,No
+G443,Taxation,,ed81ad1,No
+G287,Crime and Law Enforcement,,ed81ad1,No
+G288,Economics and Public Finance,,ed81ad1,No
+G289,Water Resources Development,,ed81ad1,No
+G290,Animals,,ed81ad1,Yes
+G291,Government Operations and Politics,,ed81ad1,No
+G292,Crime and Law Enforcement,,ed81ad1,No
+G293,Health,,ed81ad1,No
+G294,Transportation and Public Works,,ed81ad1,Yes
+G444,Transportation and Public Works,,ed81ad1,No
+G296,Health,,ed81ad1,No
+G445,Crime and Law Enforcement,,ed81ad1,No
+G298,Health,,ed81ad1,No
+G299,Crime and Law Enforcement,,ed81ad1,Yes
+G300,Law,,ed81ad1,No
+G301,Taxation,,ed81ad1,No
+G302,Law,,ed81ad1,Yes
+G303,Crime and Law Enforcement,,ed81ad1,Yes
+G446,Transportation and Public Works,,ed81ad1,Yes
+G305,Social Welfare,,ed81ad1,Yes
+G306,Transportation and Public Works,,ed81ad1,No
+G307,Health,,ed81ad1,No
+G308,Law,,ed81ad1,No
+G309,Housing and Community Development,,ed81ad1,No
+G310,Crime and Law Enforcement,,ed81ad1,Yes
+G311,Crime and Law Enforcement,,ed81ad1,No
+G447,Crime and Law Enforcement,,ed81ad1,Yes
+G313,Labor and Employment,,ed81ad1,Yes
+G314,Animals,,ed81ad1,Yes
+G315,Transportation and Public Works,,ed81ad1,No
+G316,Environmental Protection,,ed81ad1,Yes
+G317,Transportation and Public Works,,ed81ad1,Yes
+G448,Health,,ed81ad1,Yes
+G319,Health,,ed81ad1,No
+G320,Public Lands and Natural Resources,,ed81ad1,No
+G321,Commerce,,ed81ad1,Yes
+G449,Public Lands and Natural Resources,,ed81ad1,No
+G323,Education,,ed81ad1,No
+G324,Crime and Law Enforcement,,ed81ad1,Yes
+G325,Crime and Law Enforcement,,ed81ad1,No
+G326,Law,,ed81ad1,No
+G327,Social Welfare,,ed81ad1,Yes
+G328,Environmental Protection,,ed81ad1,Yes
+G450,Law,,ed81ad1,No
+G330,Finance and Financial Sector,,ed81ad1,No
+G331,Armed Forces and National Security,,8aab908,No
+G451,Environmental Protection,,8aab908,No
+G333,Transportation and Public Works,,8aab908,No
+G334,Environmental Protection,,8aab908,Yes
+G452,Environmental Protection,,8aab908,No
+G336,Crime and Law Enforcement,,8aab908,No
+G337,Emergency Management,,8aab908,No
+G453,"Science, Technology, Communications",,8aab908,No
+G339,Government Operations and Politics,,8aab908,Yes
+G340,Health,,8aab908,No
+G341,Law,,8aab908,Yes
+G342,Health,,8aab908,No
+G343,Animals,,8aab908,Yes
+G344,Crime and Law Enforcement,,8aab908,No
+G345,Taxation,,8aab908,No
+G346,Taxation,,8aab908,No
+G347,Crime and Law Enforcement,,8aab908,Yes
+G348,Armed Forces and National Security,,8aab908,Yes
+G349,Commerce,,8aab908,Yes
+G350,Taxation,,8aab908,No
+G351,Commerce,,8aab908,Yes
+G352,Environmental Protection,,8aab908,No
+G353,Education,,8aab908,No
+G354,Education,,8aab908,No
+G355,Energy,,8aab908,No
+G454,Taxation,,8aab908,Yes
+G357,Finance and Financial Sector,,8aab908,No
+G358,Transportation and Public Works,,8aab908,Yes
+G455,Education,,8aab908,No
+G360,Commerce,,8aab908,Yes
+G361,Families,,8aab908,No
+G362,Education,,8aab908,No
+G363,Crime and Law Enforcement,,8aab908,No
+G364,Crime and Law Enforcement,,8aab908,Yes
+G365,Commerce,,8aab908,Yes
+G366,"Science, Technology, Communications",,8aab908,No
+G367,Public Lands and Natural Resources,,8aab908,No
+G368,Labor and Employment,,8aab908,Yes
+G369,Law,,8aab908,No
+G456,Taxation,,8aab908,No
+G371,Education,,8aab908,No
+G372,Law,,8aab908,Yes
+G373,Water Resources Development,,8aab908,No
+G374,Transportation and Public Works,,8aab908,Yes
+G457,Law,,8aab908,No
+G376,"Science, Technology, Communications",,8aab908,Yes
+G377,Emergency Management,,8aab908,No
+G378,Law,,8aab908,Yes
+G379,Crime and Law Enforcement,,8aab908,No
+G380,Families,,8aab908,Yes
+G381,Crime and Law Enforcement,,8aab908,No
+G382,Government Operations and Politics,,8aab908,No
+G383,Crime and Law Enforcement,,8aab908,Yes
+G384,Education,,8aab908,Yes
+G385,Crime and Law Enforcement,,8aab908,No
+G386,Social Welfare,,8aab908,Yes
+G387,Environmental Protection,,8aab908,No
+G388,Labor and Employment,,8aab908,No
+G389,Law,,8aab908,No
+G390,Taxation,,8aab908,No
+G458,Housing and Community Development,,8aab908,Yes
+G392,Law,,8aab908,Yes
+G393,Government Operations and Politics,,8aab908,No
+G394,Law,,8aab908,No
+G395,Health,,8aab908,Yes
+G396,Transportation and Public Works,,8aab908,Yes
+G397,Health,,8aab908,No
+G398,Government Operations and Politics,,8aab908,No
+G399,Transportation and Public Works,,8aab908,Yes
+G400,Commerce,,8aab908,No

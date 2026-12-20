@@ -174,7 +174,8 @@ def crawl_lists():
             lead += 1
             t = plain(hp)
             title = re.search(r"SUMMARY:\s*(.*?)\s*LEAD SPONSOR:", t, flags=re.S)
-            link = re.search(r'href="(bills_text\.cfm\?billdoc=[^"]*intr[^"]*)"', hp, flags=re.I)
+            link = re.search(r'href="(bills_text\.cfm\?billdoc=[^"]*intr[^"]*)"', hp, flags=re.I) \
+                or re.search(r'href="(bills_text\.cfm\?billdoc=[A-Z]+\d+%20org\.htm[^"]*)"', hp, flags=re.I)  # originated in a committee
             out.append({"year": year, "session": st, "bioguide_id": n["bioguide_id"], "name": n["name"],
                         "chamber": n["chamber"], "sponsor": n["sponsor"],
                         "type": "HB" if int(num) >= 2000 else "SB", "number": int(num),

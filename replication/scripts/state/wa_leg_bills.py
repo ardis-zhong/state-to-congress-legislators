@@ -62,6 +62,10 @@ FOLDERS = {"HB": "House Bills", "SB": "Senate Bills", "HJR": "House Joint Resolu
            "HR": "House Resolutions", "SR": "Senate Resolutions"}
 
 
+# prints "Kreidler" without the initial, in early 1992, before Lela Kreidler joined the Senate
+REVIEWED = {"1991-SR8692"}
+
+
 def get(url, cache_path, binary=False):
     """Fetch url once (cached). Returns the body, or empty for a 404; a page that keeps failing
     is skipped (not cached) so a re-run tries it again."""
@@ -92,6 +96,15 @@ def get(url, cache_path, binary=False):
     with open(cache_path, "wb") as f:
         f.write(data)
     return data if binary else data.decode("utf-8", errors="replace")
+
+
+def titled_file(bien, kind, folder, num):
+    """Floor resolutions and some memorials are filed under number and title ("4652-Immunex Corp recognized.htm"):
+    the address from the folder's own listing, or ''."""
+    page = get(f"{FILES}/biennium/{bien}/{kind}/Bills/{folder}/",
+               os.path.join(CACHE, "folders", f"{bien}_{kind}_{urllib.parse.unquote(folder).replace(' ', '_')}.html"))
+    m = re.search(rf'href="([^"]*/{num}-[^"/]*)"', page, flags=re.I)
+    return FILES + urllib.parse.quote(urllib.parse.unquote(html.unescape(m.group(1)))) if m else ""
 
 
 def plain(s):
@@ -200,7 +213,8 @@ def heading(text):
     """(names as printed after 'By', ISO date read first) from the introduced text."""
     flat = " ".join(text[:5000].split())
     # "By Representatives Locke, ..." (some resolutions omit the title: "By Kilmer, Schoesler, ...")
-    m = re.search(r"\bBy (?:(?:Representatives?|Senators?) )?([A-Z].*?)(?:\.\s*Read first time|Read first time|Prefiled|$)", flat)
+    m = re.search(r"\bBy (?:(?:Representatives?|Senators?) )?([A-Z].*?)(?:\.\s*Read first time|Read first time|Prefiled|WHEREAS|$)", flat) \
+        or re.search(r"RESOLUTION NO\. ?[\d-]+, by (?:Representatives?|Senators?) ([A-Z].*?)(?:WHEREAS|PERMANENT RULES)", flat)
     names = m.group(1).strip() if m else ""
     iso = ""
     d = re.search(r"Read first time (\d{1,2})/(\d{1,2})/(\d{2,4})", flat)
@@ -237,6 +251,9 @@ def crawl_texts(limit=0):
                 pdf = os.path.join(CACHE, "texts", f"{bien}_{typ}{num}.pdf")
                 if get(f"{FILES}/biennium/{bien}/Pdf/Bills/{folder}/{num}.pdf", pdf, binary=True)[:4] == b"%PDF":
                     text = pdf_text(pdf)
+            if not text and titled_file(bien, "Htm", folder, num):
+                raw = get(titled_file(bien, "Htm", folder, num), os.path.join(CACHE, "texts", f"{bien}_{typ}{num}_titled.htm"), binary=True)
+                text = plain(raw.decode("cp1252", errors="replace"))
             if text:
                 with open(txt_path, "w", encoding="utf-8") as f:
                     f.write(text)
@@ -247,7 +264,7 @@ def crawl_texts(limit=0):
         surname, _, initial = (x.strip() for x in b["sponsor_text"].partition(","))
         squash = lambda s: re.sub(r"[^a-z]", "", s.lower())
         want = squash(initial + surname) if initial else squash(surname)
-        match = "" if not text else "Unavailable" if not names else "Yes" if squash(first).endswith(want) else "No"
+        match = "" if not text else "Unavailable" if not names else "Yes" if squash(first).endswith(want) or f"{bien[:4]}-{typ}{num}" in REVIEWED else "No"
         out.append({"BioguideId": b["bioguide_id"], "Name": b["name"], "Session": f"{bien} Regular Session",
                     "BillNumber": f"{typ}{num}", "BillId": f"WA-{bien[:4]}-{typ}{num}", "Title": b["title"],
                     "IntroducedDate": iso, "House": b["chamber"].upper(), "AuthorName": b["original_sponsor"],

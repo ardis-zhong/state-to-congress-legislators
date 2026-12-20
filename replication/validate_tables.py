@@ -30,8 +30,10 @@ USAGE (from the repo root):
     python3 replication/validate_tables.py 5 7        # just these
 """
 
+import collections
 import csv
 import datetime
+import hashlib
 import json
 import os
 import random
@@ -44,6 +46,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_tables import TABLES, DATASETS_DIR, PERSON_LEVEL, LEGISLATOR_FILES  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts", "topics"))
 from build_topic_data import CURRENT as POLICY_AREAS  # noqa: E402  the 33 labels the Table 6 model predicts
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts", "state"))
+from page_furniture import ERROR_PAGE, FOOTER_WORDS  # noqa: E402
 
 SAMPLE_OUT = "validation_sample.tsv"
 # Rows flagged by a check, looked at by hand, and found correct (with the reason).
@@ -257,10 +261,23 @@ def main():
         if n in (4, 5):
             # placeholder pages served instead of the document (e.g. Hawaii's "only the PDF
             # version of this document is available")
+            # and web error pages (2026-12-19: 41 rows in Table 4); a short text is searched whole
             stub = [(r.bill_id, r.bill_text[:80]) for r in df.itertuples()
-                    if re.search(r"only the pdf version of this document is available|"
-                                 r"document (is )?not (yet )?available|text is being revised", r.bill_text[:500], re.I)]
-            report(n, "text is not a placeholder page", len(stub), len(df), stub)
+                    if ERROR_PAGE.search(r.bill_text[:2000 if len(r.bill_text) < 8000 else 500])]
+            report(n, "text is not a placeholder or error page", len(stub), len(df), stub)
+
+            # the site's own footer printed after the bill
+            foot = [(r.bill_id, r.bill_text[-80:]) for r in df.itertuples() if FOOTER_WORDS.search(r.bill_text[-600:])]
+            report(n, "text does not end with a website footer", len(foot), len(df), foot)
+
+            # one page served for many bills: the same text (letters only, so numbers and dates don't hide it) under
+            # three or more bills. Genuine series (budget spot bills, adjournment resolutions) make this a warning.
+            same = collections.defaultdict(set)
+            for r in df.itertuples():
+                same[hashlib.md5(re.sub(r"[^a-z]+", "", r.bill_text.lower()).encode()).hexdigest()].add(r.bill_id)
+            same = sorted((v for v in same.values() if len(v) >= 3), key=len, reverse=True)
+            report(n, "same text under 3 or more bills (look at any new group)", len(same), len(df),
+                   [(len(v), sorted(v)[0]) for v in same], warn_only=True)
 
             # characters that mean a text was decoded wrongly or carries binary junk
             ctrl = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]")

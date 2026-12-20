@@ -172,8 +172,9 @@ def bill_text(page):
     lines = [ln.strip() for ln in t.split("\n")]
     start = next((i for i, ln in enumerate(lines) if ln.lower() == "print version"), None)
     lines = lines[start + 1:] if start is not None else lines
-    end = next((i for i, ln in enumerate(lines) if ln.startswith(("LIS Home", "Legislative Information System"))
-                or "Division of Legislative Automated Systems" in ln), len(lines))
+    # page footer only: bills themselves name the Division of Legislative Automated Systems (matching on that name
+    # cut 23 texts short until 2026-12-19)
+    end = next((i for i, ln in enumerate(lines) if ln.startswith(("LIS Home", "Legislative Information System"))), len(lines))
     text = "\n".join(lines[:end])
     return re.sub(r"\n{3,}", "\n\n", text).strip()
 

@@ -208,6 +208,10 @@ STATE_TEXT_MANIFEST = "bill_text_manifest.csv"       # local; written by legisca
 LEGISCAN_ROLELESS = "legiscan_roleless_first_named.csv"  # local; written by legiscan_roleless_check.py
 LEGISCAN_ROLELESS_MANIFEST = "bill_text_manifest_roleless.csv"  # local; same
 LEGISCAN_ROLELESS_NAMES = "replication/data/reference/legiscan_roleless_names.csv"
+# LegiScan documents that are web error pages: the text comes from the legislature's own page (legiscan_error_pages.py)
+LEGISCAN_ERROR_PAGES = "replication/data/reference/legiscan_error_pages.csv"
+LEGISCAN_MISSING_TEXTS = "replication/data/reference/legiscan_missing_texts.csv"
+LEGISCAN_OFFICIAL_TEXTS = os.path.join("legiscan_billtext_cache", "official")
 LEGISCAN_SPONSOR_CHECK = "replication/data/reference/legiscan_sponsor_check.csv"  # legiscan_sponsor_check.py
 # LegiScan rows credited to the wrong person (reviewed against the bill's own text; final audit 2026-11-14)
 LEGISCAN_MISATTRIBUTED = "replication/data/reference/legiscan_misattributed.csv"
@@ -311,13 +315,21 @@ def build_table4():
                     text_path[m["DocId"]] = m["TextPath"]
     people = {p["BioguideId"]: (p["Name"], p["State"]) for p in load_person_level()}
     skip = excluded_texts(4)
+    with open(LEGISCAN_ERROR_PAGES, newline="", encoding="utf-8") as f:
+        official = {r["bill_id"]: os.path.join(LEGISCAN_OFFICIAL_TEXTS, r["bill_id"] + ".txt") for r in csv.DictReader(f)}
+    with open(LEGISCAN_MISSING_TEXTS, newline="", encoding="utf-8") as f:
+        no_document = {r["bill_id"]: r["version"] for r in csv.DictReader(f)}
+    official.update({b: os.path.join(LEGISCAN_OFFICIAL_TEXTS, b + ".txt") for b in no_document})
+    missing = [p for p in official.values() if not os.path.exists(p)]
+    if missing:
+        raise Pending(f"{len(missing)} replacement texts missing ({missing[0]}); run legiscan_error_pages.py and legiscan_missing_texts.py")
     with open(LEGISCAN_PRIMARY_COUNTS, newline="", encoding="utf-8") as f:
         primaries = {(c["StateAbbr"], c["SessionId"], c["BillNumber"]): int(c["Primaries"]) for c in csv.DictReader(f)}
     out = []
     for r in state_bill_rows():
         if f"{r['StateAbbr']}-{r['SessionId']}-{r['BillNumber']}" in skip:
             continue
-        path = text_path.get(r["IntroducedDocId"])
+        path = official.get(f"{r['StateAbbr']}-{r['SessionId']}-{r['BillNumber']}") or text_path.get(r["IntroducedDocId"])
         if r["BioguideId"] not in people or not path or not os.path.exists(path):
             continue
         with open(path, encoding="utf-8", errors="replace") as tf:
@@ -330,8 +342,10 @@ def build_table4():
         out.append([r["BioguideId"], people[r["BioguideId"]][0],
                     f"{r['StateAbbr']}-{r['SessionId']}-{r['BillNumber']}", " ".join(r["Title"].split()),
                     r["SessionTitle"], str(congress), year, r["StateAbbr"], "LegiScan",
-                    r["IntroducedDocType"] or "Introduced", text, basis])
+                    no_document.get(f"{r['StateAbbr']}-{r['SessionId']}-{r['BillNumber']}") or r["IntroducedDocType"] or "Introduced",
+                    text, basis])
     out.extend(archive_rows(people, skip))
+    out = clean_pages(out)
     out = drop_carried_over(out)
     out = add_first_named(out)
     coms = state_committees()
@@ -373,6 +387,24 @@ def federal_committees():
                 name = re.sub(r"\s+Committee$", "", r["Committee"].strip())
                 out[f"{r['Congress']}-{r['Type'].upper()}-{r['Number']}"].append((min(dates) if dates else "9999", r["Chamber"], name))
     return {k: "; ".join(f"{ch}: {n}" if ch else n for _, ch, n in sorted(v)) for k, v in out.items()}
+
+
+def clean_pages(rows):
+    """Website navigation printed after the bill text (West Virginia, Minnesota, Florida 1995-1997, Idaho) and the ends
+    of HTML comments ('-->') left in Minnesota titles and South Dakota texts are removed (page_furniture.py, 2026-12-19)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts", "state"))
+    from page_furniture import cut_footer
+    cut, titles = collections.Counter(), 0
+    for r in rows:
+        text = cut_footer(r[7], r[10])
+        if text != r[10]:
+            cut[r[7]] += 1
+            r[10] = text
+        if r[3].startswith("-->"):
+            titles += 1
+            r[3] = r[3][3:].strip()
+    print(f"  website footers removed: {dict(cut)}; titles cleaned: {titles}")
+    return rows
 
 
 def add_first_named(rows):

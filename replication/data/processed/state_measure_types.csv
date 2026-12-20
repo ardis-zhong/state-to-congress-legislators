@@ -16744,6 +16744,7 @@ FL-2010-HB211,FL,HB,bill,designator
 FL-2010-HB219,FL,HB,bill,designator
 FL-2010-HB35,FL,HB,bill,designator
 FL-2010-HB363,FL,HB,bill,designator
+FL-2010-HB5001,FL,HB,bill,designator
 FL-2010-HB5003,FL,HB,bill,designator
 FL-2010-HB5401,FL,HB,bill,designator
 FL-2010-HB5703,FL,HB,bill,designator
@@ -16935,8 +16936,8 @@ FL-2012-HB895,FL,HB,bill,designator
 FL-2012-HB91,FL,HB,bill,designator
 FL-2012-HB929,FL,HB,bill,designator
 FL-2012-HB971,FL,HB,bill,designator
-FL-2012-HJR1337,FL,HJR,joint_resolution,designator
-FL-2012-HJR1421,FL,HJR,joint_resolution,designator
+FL-2012-HJR1337,FL,HJR,constitutional_amendment,designator + amendment
+FL-2012-HJR1421,FL,HJR,constitutional_amendment,designator + amendment
 FL-2012-HJR931,FL,HJR,constitutional_amendment,designator + amendment
 FL-2012-HR9029,FL,HR,simple_resolution,designator
 FL-2012-HR9031,FL,HR,simple_resolution,designator
@@ -23995,6 +23996,7 @@ HI-997-HR203,HI,HR,simple_resolution,legiscan
 HI-997-HR206,HI,HR,simple_resolution,legiscan
 HI-997-HR208,HI,HR,simple_resolution,legiscan
 HI-997-HR21,HI,HR,simple_resolution,legiscan
+HI-997-HR210,HI,HR,simple_resolution,designator
 HI-997-HR22,HI,HR,simple_resolution,legiscan
 HI-997-HR26,HI,HR,simple_resolution,legiscan
 HI-997-HR27,HI,HR,simple_resolution,legiscan
@@ -28540,6 +28542,7 @@ LA-1745-SR42,LA,SR,simple_resolution,legiscan
 LA-1745-SR53,LA,SR,simple_resolution,legiscan
 LA-1768-SB31,LA,SB,bill,legiscan
 LA-1768-SB32,LA,SB,bill,legiscan
+LA-1768-SB35,LA,SB,bill,designator
 LA-1768-SB36,LA,SB,bill,legiscan
 LA-1768-SB44,LA,SB,constitutional_amendment,legiscan B + text + amendment
 LA-1768-SB45,LA,SB,bill,legiscan
@@ -34022,6 +34025,7 @@ MN-1986-SF912,MN,SF,bill,legiscan
 MN-436-SF5,MN,SF,bill,legiscan
 MN-79-HF11,MN,HF,bill,designator
 MN-79-HF128,MN,HF,bill,designator
+MN-79-HF1308,MN,HF,bill,designator
 MN-79-HF1315,MN,HF,bill,designator
 MN-79-HF1367,MN,HF,bill,designator
 MN-79-HF1458,MN,HF,bill,designator
@@ -34032,6 +34036,7 @@ MN-79-HF1767,MN,HF,bill,designator
 MN-79-HF1822,MN,HF,bill,designator
 MN-79-HF185,MN,HF,bill,designator
 MN-79-HF2275,MN,HF,bill,designator
+MN-79-HF2276,MN,HF,bill,designator
 MN-79-HF2280,MN,HF,bill,designator
 MN-79-HF2328,MN,HF,bill,designator
 MN-79-HF2446,MN,HF,simple_resolution,text
@@ -34048,11 +34053,15 @@ MN-79-HF3135,MN,HF,bill,designator
 MN-79-HF3220,MN,HF,bill,designator
 MN-79-HF3240,MN,HF,bill,designator
 MN-79-HF3254,MN,HF,bill,designator
+MN-79-HF343,MN,HF,bill,designator
 MN-79-HF427,MN,HF,bill,designator
 MN-79-HF477,MN,HF,bill,designator
 MN-79-HF484,MN,HF,bill,designator
+MN-79-HF504,MN,HF,bill,designator
 MN-79-HF532,MN,HF,bill,designator
-MN-79-SF2875,MN,SF,bill,designator
+MN-79-HF698,MN,HF,bill,designator
+MN-79-HF747,MN,HF,bill,designator
+MN-79-SF2875,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-80-HF1135,MN,HF,bill,designator
 MN-80-HF1244,MN,HF,bill,designator
 MN-80-HF1281,MN,HF,simple_resolution,text
@@ -34271,7 +34280,7 @@ MN-82-SF1327,MN,SF,bill,designator
 MN-82-SF1342,MN,SF,bill,designator
 MN-82-SF1376,MN,SF,bill,designator
 MN-82-SF1513,MN,SF,bill,designator
-MN-82-SF1748,MN,SF,bill,designator
+MN-82-SF1748,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-82-SF1847,MN,SF,bill,designator
 MN-82-SF1848,MN,SF,bill,designator
 MN-82-SF1849,MN,SF,bill,designator
@@ -34321,7 +34330,7 @@ MN-82-SF62,MN,SF,bill,designator
 MN-82-SF63,MN,SF,bill,designator
 MN-82-SF64,MN,SF,bill,designator
 MN-82-SF687,MN,SF,bill,designator
-MN-82-SF739,MN,SF,bill,designator
+MN-82-SF739,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-82-SF808,MN,SF,bill,designator
 MN-82-SF809,MN,SF,bill,designator
 MN-82-SF895,MN,SF,bill,designator
@@ -34373,7 +34382,7 @@ MN-83-SF1011,MN,SF,bill,designator
 MN-83-SF1018,MN,SF,bill,designator
 MN-83-SF1020,MN,SF,bill,designator
 MN-83-SF1064,MN,SF,bill,designator
-MN-83-SF1073,MN,SF,bill,designator
+MN-83-SF1073,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-83-SF109,MN,SF,bill,designator
 MN-83-SF1097,MN,SF,bill,designator
 MN-83-SF1098,MN,SF,bill,designator
@@ -34413,10 +34422,10 @@ MN-83-SF2264,MN,SF,bill,designator
 MN-83-SF2283,MN,SF,bill,designator
 MN-83-SF229,MN,SF,bill,designator
 MN-83-SF2390,MN,SF,bill,designator
-MN-83-SF2450,MN,SF,bill,designator
+MN-83-SF2450,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-83-SF2471,MN,SF,bill,designator
 MN-83-SF2563,MN,SF,bill,designator
-MN-83-SF2715,MN,SF,bill,designator
+MN-83-SF2715,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-83-SF2720,MN,SF,bill,designator
 MN-83-SF2721,MN,SF,bill,designator
 MN-83-SF2788,MN,SF,bill,designator
@@ -34626,8 +34635,8 @@ MN-84-SF1107,MN,SF,simple_resolution,text
 MN-84-SF1115,MN,SF,bill,designator
 MN-84-SF1136,MN,SF,bill,designator
 MN-84-SF1137,MN,SF,bill,designator
-MN-84-SF1168,MN,SF,bill,designator
-MN-84-SF1169,MN,SF,bill,designator
+MN-84-SF1168,MN,SF,constitutional_amendment,designator + amendment (title)
+MN-84-SF1169,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-84-SF1170,MN,SF,bill,designator
 MN-84-SF1171,MN,SF,bill,designator
 MN-84-SF1172,MN,SF,bill,designator
@@ -34641,7 +34650,7 @@ MN-84-SF1515,MN,SF,bill,designator
 MN-84-SF1516,MN,SF,bill,designator
 MN-84-SF1532,MN,SF,bill,designator
 MN-84-SF167,MN,SF,bill,designator
-MN-84-SF1691,MN,SF,bill,designator
+MN-84-SF1691,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-84-SF1744,MN,SF,bill,designator
 MN-84-SF185,MN,SF,bill,designator
 MN-84-SF1910,MN,SF,bill,designator
@@ -34662,7 +34671,7 @@ MN-84-SF2184,MN,SF,bill,designator
 MN-84-SF2223,MN,SF,bill,designator
 MN-84-SF2234,MN,SF,bill,designator
 MN-84-SF2251,MN,SF,bill,designator
-MN-84-SF2301,MN,SF,bill,designator
+MN-84-SF2301,MN,SF,constitutional_amendment,designator + amendment (title)
 MN-84-SF2347,MN,SF,bill,designator
 MN-84-SF2370,MN,SF,bill,designator
 MN-84-SF2382,MN,SF,bill,designator
@@ -35412,6 +35421,15 @@ MO-1996-SB834,MO,SB,bill,designator
 MO-1996-SB855,MO,SB,bill,designator
 MO-1996-SB856,MO,SB,bill,designator
 MO-1996-SB890,MO,SB,bill,designator
+MO-1996-SB903,MO,SB,bill,designator
+MO-1996-SB938,MO,SB,bill,designator
+MO-1996-SB940,MO,SB,bill,designator
+MO-1996-SB941,MO,SB,bill,designator
+MO-1996-SB942,MO,SB,bill,designator
+MO-1996-SB943,MO,SB,bill,designator
+MO-1996-SB965,MO,SB,bill,designator
+MO-1996-SB966,MO,SB,bill,designator
+MO-1996-SB970,MO,SB,bill,designator
 MO-1997-HB189,MO,HB,bill,designator
 MO-1997-HB26,MO,HB,bill,designator
 MO-1997-HB27,MO,HB,bill,designator
@@ -38605,6 +38623,8 @@ NC-2003-H961,NC,H,bill,designator
 NC-2003-H985,NC,H,bill,designator
 NC-2003-S1039,NC,S,bill,designator
 NC-2003-S1040,NC,S,bill,designator
+NC-2003-S1072,NC,S,bill,designator
+NC-2003-S1073,NC,S,bill,designator
 NC-2003-S11,NC,S,bill,designator
 NC-2003-S1103,NC,S,bill,designator
 NC-2003-S1104,NC,S,bill,designator
@@ -38618,8 +38638,11 @@ NC-2003-S1333,NC,S,bill,designator
 NC-2003-S1334,NC,S,bill,designator
 NC-2003-S1335,NC,S,bill,designator
 NC-2003-S1386,NC,S,bill,designator
+NC-2003-S1387,NC,S,bill,designator
+NC-2003-S1391,NC,S,bill,designator
 NC-2003-S1397,NC,S,bill,designator
 NC-2003-S1398,NC,S,bill,designator
+NC-2003-S1407,NC,S,bill,designator
 NC-2003-S18,NC,S,bill,designator
 NC-2003-S262,NC,S,bill,designator
 NC-2003-S282,NC,S,bill,designator
@@ -38934,6 +38957,8 @@ NC-2007-S1365,NC,S,bill,designator
 NC-2007-S1366,NC,S,bill,designator
 NC-2007-S1524,NC,S,bill,designator
 NC-2007-S1525,NC,S,bill,designator
+NC-2007-S1595,NC,S,bill,designator
+NC-2007-S1596,NC,S,bill,designator
 NC-2007-S1721,NC,S,bill,designator
 NC-2007-S174,NC,S,bill,designator
 NC-2007-S176,NC,S,bill,designator
@@ -39549,6 +39574,24 @@ NE-1810-LR204,NE,LR,simple_resolution,legiscan
 NE-1810-LR274,NE,LR,simple_resolution,legiscan
 NE-1810-LR437,NE,LR,simple_resolution,legiscan
 NE-1810-LR62,NE,LR,simple_resolution,legiscan
+NE-69-LR286CA,NE,LR,constitutional_amendment,designator
+NE-69-LR299CA,NE,LR,constitutional_amendment,designator
+NE-69-LR304,NE,LR,simple_resolution,designator
+NE-69-LR308,NE,LR,simple_resolution,designator
+NE-69-LR311,NE,LR,simple_resolution,designator
+NE-69-LR316,NE,LR,simple_resolution,designator
+NE-69-LR337,NE,LR,simple_resolution,designator
+NE-69-LR349,NE,LR,simple_resolution,designator
+NE-69-LR353,NE,LR,simple_resolution,designator
+NE-69-LR381,NE,LR,simple_resolution,designator
+NE-69-LR425,NE,LR,simple_resolution,designator
+NE-69-LR441,NE,LR,simple_resolution,designator
+NE-69-LR442,NE,LR,simple_resolution,designator
+NE-69-LR443,NE,LR,simple_resolution,designator
+NE-69-LR479,NE,LR,simple_resolution,designator
+NE-69-LR484,NE,LR,simple_resolution,designator
+NE-69-LR516,NE,LR,simple_resolution,designator
+NE-69-LR551,NE,LR,simple_resolution,designator
 NE-91-LB1009,NE,LB,bill,legiscan
 NE-91-LB1088,NE,LB,bill,legiscan
 NE-91-LB1091,NE,LB,bill,legiscan
@@ -40339,6 +40382,7 @@ NH-546-SB286,NH,SB,bill,legiscan
 NH-546-SB287,NH,SB,bill,legiscan
 NH-546-SB341,NH,SB,bill,legiscan
 NH-546-SB4,NH,SB,bill,legiscan
+NH-546-SB407,NH,SB,bill,designator
 NH-546-SB94,NH,SB,bill,legiscan
 NH-546-SCR2,NH,SCR,concurrent_resolution,legiscan
 NH-546-SJR1,NH,SJR,joint_resolution,legiscan
@@ -42453,6 +42497,7 @@ NJ-1531-S4264,NJ,S,bill,legiscan
 NJ-1531-S4268,NJ,S,bill,legiscan
 NJ-1531-S427,NJ,S,bill,legiscan
 NJ-1531-S428,NJ,S,bill,legiscan
+NJ-1531-S4287,NJ,S,bill,designator
 NJ-1531-S429,NJ,S,bill,legiscan
 NJ-1531-S4296,NJ,S,bill,legiscan
 NJ-1531-S430,NJ,S,bill,legiscan
@@ -59883,6 +59928,7 @@ OH-1145-SR633,OH,SR,simple_resolution,legiscan
 OH-1145-SR634,OH,SR,simple_resolution,legiscan
 OH-1145-SR648,OH,SR,simple_resolution,legiscan
 OH-1145-SR651,OH,SR,simple_resolution,legiscan
+OH-1145-SR68,OH,SR,simple_resolution,designator
 OH-1145-SR690,OH,SR,simple_resolution,legiscan
 OH-1145-SR691,OH,SR,simple_resolution,legiscan
 OH-1422-HB1,OH,HB,bill,legiscan
@@ -60190,18 +60236,56 @@ OH-2033-HB51,OH,HB,bill,legiscan
 OH-2033-HB53,OH,HB,bill,legiscan
 OH-2033-HB618,OH,HB,bill,legiscan
 OH-2033-HB619,OH,HB,bill,legiscan
+OH-2033-HB673,OH,HB,bill,designator
 OH-2033-HR105,OH,HR,simple_resolution,legiscan
+OH-2033-HR120,OH,HR,simple_resolution,designator
 OH-2033-HR142,OH,HR,simple_resolution,legiscan
 OH-2033-HR195,OH,HR,simple_resolution,legiscan
 OH-2033-HR212,OH,HR,simple_resolution,legiscan
+OH-2033-HR27,OH,HR,simple_resolution,designator
 OH-2033-HR314,OH,HR,simple_resolution,legiscan
 OH-2033-HR370,OH,HR,simple_resolution,legiscan
 OH-2033-HR43,OH,HR,simple_resolution,legiscan
+OH-2033-HR438,OH,HR,simple_resolution,designator
 OH-2033-HR455,OH,HR,simple_resolution,legiscan
 OH-2033-HR493,OH,HR,simple_resolution,legiscan
 OH-2033-HR521,OH,HR,simple_resolution,legiscan
+OH-2033-HR581,OH,HR,simple_resolution,designator
+OH-2033-HR597,OH,HR,simple_resolution,designator
+OH-2033-HR599,OH,HR,simple_resolution,designator
+OH-2033-HR600,OH,HR,simple_resolution,designator
+OH-2033-HR601,OH,HR,simple_resolution,designator
 OH-2033-HR61,OH,HR,simple_resolution,legiscan
+OH-2033-HR620,OH,HR,simple_resolution,designator
+OH-2033-HR621,OH,HR,simple_resolution,designator
+OH-2033-HR624,OH,HR,simple_resolution,designator
+OH-2033-HR625,OH,HR,simple_resolution,designator
+OH-2033-HR626,OH,HR,simple_resolution,designator
+OH-2033-HR628,OH,HR,simple_resolution,designator
+OH-2033-HR629,OH,HR,simple_resolution,designator
+OH-2033-HR631,OH,HR,simple_resolution,designator
+OH-2033-HR632,OH,HR,simple_resolution,designator
+OH-2033-HR633,OH,HR,simple_resolution,designator
+OH-2033-HR634,OH,HR,simple_resolution,designator
+OH-2033-HR635,OH,HR,simple_resolution,designator
+OH-2033-HR636,OH,HR,simple_resolution,designator
+OH-2033-HR637,OH,HR,simple_resolution,designator
+OH-2033-HR638,OH,HR,simple_resolution,designator
+OH-2033-HR639,OH,HR,simple_resolution,designator
+OH-2033-HR640,OH,HR,simple_resolution,designator
+OH-2033-HR641,OH,HR,simple_resolution,designator
+OH-2033-HR642,OH,HR,simple_resolution,designator
+OH-2033-HR643,OH,HR,simple_resolution,designator
+OH-2033-HR644,OH,HR,simple_resolution,designator
+OH-2033-HR646,OH,HR,simple_resolution,designator
+OH-2033-HR647,OH,HR,simple_resolution,designator
+OH-2033-HR648,OH,HR,simple_resolution,designator
+OH-2033-HR651,OH,HR,simple_resolution,designator
+OH-2033-HR657,OH,HR,simple_resolution,designator
+OH-2033-HR658,OH,HR,simple_resolution,designator
+OH-2033-HR667,OH,HR,simple_resolution,designator
 OH-2033-HR72,OH,HR,simple_resolution,legiscan
+OH-2033-HR96,OH,HR,simple_resolution,designator
 OH-2033-SB112,OH,SB,bill,legiscan
 OH-2033-SB171,OH,SB,bill,legiscan
 OH-2033-SB223,OH,SB,bill,legiscan
@@ -60370,6 +60454,7 @@ OH-2190-HR369,OH,HR,simple_resolution,legiscan
 OH-2190-HR38,OH,HR,simple_resolution,legiscan
 OH-2190-HR445,OH,HR,simple_resolution,legiscan
 OH-2190-HR472,OH,HR,simple_resolution,legiscan
+OH-2190-HR527,OH,HR,simple_resolution,designator
 OH-2190-HR60,OH,HR,simple_resolution,legiscan
 OH-2190-HR72,OH,HR,simple_resolution,legiscan
 OH-2190-HR87,OH,HR,simple_resolution,legiscan
@@ -77011,6 +77096,7 @@ UT-1225-HB0072,UT,HB,bill,legiscan
 UT-1225-HB0136,UT,HB,bill,legiscan
 UT-1225-HB0142,UT,HB,bill,legiscan
 UT-1225-HB0153,UT,HB,bill,legiscan
+UT-125-SB0080,UT,SB,bill,designator
 UT-125-SB0095,UT,SB,bill,legiscan
 UT-125-SB0098,UT,SB,bill,legiscan
 UT-125-SB0100,UT,SB,bill,legiscan
@@ -77026,10 +77112,12 @@ UT-125-SB0170,UT,SB,bill,legiscan
 UT-125-SB0176,UT,SB,bill,legiscan
 UT-125-SB0189,UT,SB,bill,legiscan
 UT-125-SB0197,UT,SB,bill,legiscan
+UT-125-SB0207,UT,SB,bill,designator
 UT-125-SB0223,UT,SB,bill,legiscan
 UT-125-SB0250,UT,SB,bill,legiscan
 UT-125-SB0300,UT,SB,bill,legiscan
 UT-125-SB0313,UT,SB,bill,legiscan
+UT-125-SCR010,UT,SCR,concurrent_resolution,designator
 UT-1455-HB0331,UT,HB,bill,legiscan
 UT-1455-HJR007,UT,HJR,joint_resolution,legiscan
 UT-1743-SB0208,UT,SB,bill,legiscan
@@ -77072,6 +77160,7 @@ UT-781-SB0158,UT,SB,bill,legiscan
 UT-781-SB0173,UT,SB,bill,legiscan
 UT-781-SB0192,UT,SB,bill,legiscan
 UT-781-SB0211,UT,SB,bill,legiscan
+UT-781-SB0268,UT,SB,bill,designator
 UT-781-SB0272,UT,SB,bill,legiscan
 UT-781-SB0273,UT,SB,bill,legiscan
 UT-781-SB0275,UT,SB,bill,legiscan
@@ -79572,7 +79661,6 @@ VA-122-SR509,VA,SR,simple_resolution,designator
 VA-1261-HB1089,VA,HB,bill,legiscan
 VA-1261-HB1095,VA,HB,bill,legiscan
 VA-1261-HB1317,VA,HB,bill,legiscan
-VA-1261-HB1328,VA,HB,bill,legiscan
 VA-1261-HB1388,VA,HB,bill,legiscan
 VA-1261-HB1582,VA,HB,bill,legiscan
 VA-1261-HB1677,VA,HB,bill,legiscan
@@ -79595,7 +79683,6 @@ VA-1261-HB2393,VA,HB,bill,legiscan
 VA-1261-HB2395,VA,HB,bill,legiscan
 VA-1261-HB2473,VA,HB,bill,legiscan
 VA-1261-HB490,VA,HB,bill,legiscan
-VA-1261-HB838,VA,HB,bill,legiscan
 VA-1261-HB839,VA,HB,bill,legiscan
 VA-1261-HB843,VA,HB,bill,legiscan
 VA-1261-HJR948,VA,HJR,joint_resolution,legiscan
@@ -79626,9 +79713,7 @@ VA-1261-SB1494,VA,SB,bill,legiscan
 VA-1261-SB1514,VA,SB,bill,legiscan
 VA-1261-SB1519,VA,SB,bill,legiscan
 VA-1261-SB1549,VA,SB,bill,legiscan
-VA-1261-SB178,VA,SB,bill,legiscan
 VA-1261-SB271,VA,SB,bill,legiscan
-VA-1261-SB601,VA,SB,bill,legiscan
 VA-1261-SB822,VA,SB,bill,legiscan
 VA-1261-SB823,VA,SB,bill,legiscan
 VA-1261-SB824,VA,SB,bill,legiscan
@@ -79850,11 +79935,8 @@ VA-1601-SB1456,VA,SB,bill,legiscan
 VA-1601-SB1460,VA,SB,bill,legiscan
 VA-1601-SB1461,VA,SB,bill,legiscan
 VA-1601-SB1687,VA,SB,bill,legiscan
-VA-1601-SB289,VA,SB,bill,legiscan
-VA-1601-SB357,VA,SB,bill,legiscan
 VA-1601-SB431,VA,SB,bill,legiscan
 VA-1601-SB476,VA,SB,bill,legiscan
-VA-1601-SB642,VA,SB,bill,legiscan
 VA-1601-SJR269,VA,SJR,joint_resolution,legiscan
 VA-1601-SJR284,VA,SJR,joint_resolution,legiscan
 VA-1601-SJR297,VA,SJR,joint_resolution,legiscan
@@ -81686,6 +81768,7 @@ WA-1430-SB6628,WA,SB,bill,legiscan
 WA-1430-SCR8408,WA,SCR,concurrent_resolution,legiscan
 WA-1430-SJM8011,WA,SJM,memorial,legiscan
 WA-1430-SJR8200,WA,SJR,constitutional_amendment,legiscan + amendment
+WA-1430-SR8644,WA,SR,simple_resolution,designator
 WA-1430-SR8655,WA,SR,simple_resolution,legiscan
 WA-1653-SB5341,WA,SB,bill,legiscan
 WA-1653-SB5342,WA,SB,bill,legiscan
@@ -81807,6 +81890,10 @@ WA-1991-HB2884,WA,HB,bill,designator
 WA-1991-HB2922,WA,HB,bill,designator
 WA-1991-HB2932,WA,HB,bill,designator
 WA-1991-HJR4222,WA,HJR,constitutional_amendment,designator + amendment
+WA-1991-HR4619,WA,HR,simple_resolution,designator
+WA-1991-HR4652,WA,HR,simple_resolution,designator
+WA-1991-HR4747,WA,HR,simple_resolution,designator
+WA-1991-HR4779,WA,HR,simple_resolution,designator
 WA-1991-SB5003,WA,SB,bill,designator
 WA-1991-SB5011,WA,SB,bill,designator
 WA-1991-SB5014,WA,SB,bill,designator
@@ -81975,6 +82062,10 @@ WA-1991-SJM8010,WA,SJM,memorial,designator
 WA-1991-SJM8017,WA,SJM,memorial,designator
 WA-1991-SJM8018,WA,SJM,memorial,designator
 WA-1991-SJR8219,WA,SJR,constitutional_amendment,designator + amendment
+WA-1991-SR8619,WA,SR,simple_resolution,designator
+WA-1991-SR8662,WA,SR,simple_resolution,designator
+WA-1991-SR8692,WA,SR,simple_resolution,designator
+WA-1991-SR8738,WA,SR,simple_resolution,designator
 WA-1993-HB1391,WA,HB,bill,designator
 WA-1993-HB1629,WA,HB,bill,designator
 WA-1993-HB1630,WA,HB,bill,designator
@@ -81983,6 +82074,7 @@ WA-1993-HB2754,WA,HB,bill,designator
 WA-1993-HB2805,WA,HB,bill,designator
 WA-1993-HB2837,WA,HB,bill,designator
 WA-1993-HB2838,WA,HB,bill,designator
+WA-1993-HR4700,WA,HR,simple_resolution,designator
 WA-1993-SB5052,WA,SB,bill,designator
 WA-1993-SB5053,WA,SB,bill,designator
 WA-1993-SB5054,WA,SB,bill,designator
@@ -82086,6 +82178,7 @@ WA-1993-SB6579,WA,SB,bill,designator
 WA-1993-SJR8218,WA,SJR,constitutional_amendment,designator + amendment
 WA-1993-SJR8221,WA,SJR,constitutional_amendment,designator + amendment
 WA-1993-SJR8227,WA,SJR,constitutional_amendment,designator + amendment
+WA-1993-SR8668,WA,SR,simple_resolution,designator
 WA-1995-HB1104,WA,HB,bill,designator
 WA-1995-HB1135,WA,HB,bill,designator
 WA-1995-HB1178,WA,HB,bill,designator
@@ -82121,6 +82214,7 @@ WA-1995-HB2863,WA,HB,bill,designator
 WA-1995-HB2935,WA,HB,bill,designator
 WA-1995-HJM4015,WA,HJM,memorial,designator
 WA-1995-HJR4209,WA,HJR,constitutional_amendment,designator + amendment
+WA-1995-HR4710,WA,HR,simple_resolution,designator
 WA-1995-SB5002,WA,SB,bill,designator
 WA-1995-SB5025,WA,SB,bill,designator
 WA-1995-SB5026,WA,SB,bill,designator
@@ -82307,6 +82401,7 @@ WA-1997-HCR4410,WA,HCR,concurrent_resolution,designator
 WA-1997-HJM4007,WA,HJM,memorial,designator
 WA-1997-HJR4207,WA,HJR,constitutional_amendment,designator + amendment
 WA-1997-HJR4210,WA,HJR,constitutional_amendment,designator + amendment
+WA-1997-HR4626,WA,HR,simple_resolution,designator
 WA-1999-HB1032,WA,HB,bill,designator
 WA-1999-HB1055,WA,HB,bill,designator
 WA-1999-HB1144,WA,HB,bill,designator
@@ -82347,6 +82442,8 @@ WA-2001-HB2148,WA,HB,bill,designator
 WA-2001-HB2336,WA,HB,bill,designator
 WA-2001-HB2645,WA,HB,bill,designator
 WA-2001-HB2855,WA,HB,bill,designator
+WA-2001-HR4654,WA,HR,simple_resolution,designator
+WA-2001-HR4741,WA,HR,simple_resolution,designator
 WA-2003-HB1110,WA,HB,bill,designator
 WA-2003-HB1673,WA,HB,bill,designator
 WA-2003-HB1845,WA,HB,bill,designator
@@ -82365,6 +82462,8 @@ WA-2003-HB2994,WA,HB,bill,designator
 WA-2003-HB3062,WA,HB,bill,designator
 WA-2003-HB3125,WA,HB,bill,designator
 WA-2003-HB3127,WA,HB,bill,designator
+WA-2003-HR4619,WA,HR,simple_resolution,designator
+WA-2003-HR4702,WA,HR,simple_resolution,designator
 WA-2005-HB1180,WA,HB,bill,designator
 WA-2005-HB1237,WA,HB,bill,designator
 WA-2005-HB1351,WA,HB,bill,designator
@@ -82406,7 +82505,11 @@ WA-2005-HB3009,WA,HB,bill,designator
 WA-2005-HB3125,WA,HB,bill,designator
 WA-2005-HB3164,WA,HB,bill,designator
 WA-2005-HB3305,WA,HB,bill,designator
+WA-2005-HJM4020,WA,HJM,memorial,designator
 WA-2005-HJR4223,WA,HJR,constitutional_amendment,designator + amendment
+WA-2005-HR4643,WA,HR,simple_resolution,designator
+WA-2005-HR4657,WA,HR,simple_resolution,designator
+WA-2005-HR4705,WA,HR,simple_resolution,designator
 WA-2007-HB1587,WA,HB,bill,designator
 WA-2007-HB1688,WA,HB,bill,designator
 WA-2007-HB1757,WA,HB,bill,designator
@@ -82483,6 +82586,7 @@ WA-2007-SB6855,WA,SB,bill,designator
 WA-2007-SB6940,WA,SB,bill,designator
 WA-2007-SCR8412,WA,SCR,concurrent_resolution,designator
 WA-2007-SR8665,WA,SR,simple_resolution,designator
+WA-2007-SR8722,WA,SR,simple_resolution,designator
 WA-2009-HB1094,WA,HB,bill,designator
 WA-2009-HB1292,WA,HB,bill,designator
 WA-2009-HB1367,WA,HB,bill,designator
@@ -82548,6 +82652,11 @@ WA-2009-SB6738,WA,SB,bill,designator
 WA-2009-SB6808,WA,SB,bill,designator
 WA-2009-SB6819,WA,SB,bill,designator
 WA-2009-SCR8404,WA,SCR,concurrent_resolution,designator
+WA-2009-SR8635,WA,SR,simple_resolution,designator
+WA-2009-SR8650,WA,SR,simple_resolution,designator
+WA-2009-SR8674,WA,SR,simple_resolution,designator
+WA-2009-SR8707,WA,SR,simple_resolution,designator
+WA-2009-SR8708,WA,SR,simple_resolution,designator
 WA-2011-SB5022,WA,SB,bill,designator
 WA-2011-SB5034,WA,SB,bill,designator
 WA-2011-SB5126,WA,SB,bill,designator
@@ -82601,6 +82710,8 @@ WA-2011-SJR8213,WA,SJR,constitutional_amendment,designator + amendment
 WA-2011-SJR8215,WA,SJR,constitutional_amendment,designator + amendment
 WA-2011-SJR8223,WA,SJR,constitutional_amendment,designator + amendment
 WA-2011-SJR8225,WA,SJR,constitutional_amendment,designator + amendment
+WA-2011-SR8641,WA,SR,simple_resolution,designator
+WA-2011-SR8658,WA,SR,simple_resolution,designator
 WA-2037-SB5241,WA,SB,bill,legiscan
 WA-2037-SB5292,WA,SB,bill,legiscan
 WA-2037-SB5373,WA,SB,bill,legiscan
@@ -84208,6 +84319,11 @@ WI-2009-SJR36,WI,SJR,constitutional_amendment,designator + amendment
 WI-2009-SJR71,WI,SJR,joint_resolution,designator
 WI-2009-SJR81,WI,SJR,joint_resolution,designator
 WI-894-SR1,WI,SR,simple_resolution,legiscan
+WV-1-HCR59,WV,HCR,concurrent_resolution,designator
+WV-1-SCR36,WV,SCR,concurrent_resolution,designator
+WV-1-SCR43,WV,SCR,concurrent_resolution,designator
+WV-1-SCR87,WV,SCR,concurrent_resolution,designator
+WV-1-SR25,WV,SR,simple_resolution,designator
 WV-1071-HB2134,WV,HB,bill,legiscan
 WV-1071-HB2218,WV,HB,bill,legiscan
 WV-1071-HB4442,WV,HB,bill,legiscan
@@ -84448,6 +84564,7 @@ WV-1993-SB528,WV,SB,bill,designator
 WV-1993-SB530,WV,SB,bill,designator
 WV-1993-SB534,WV,SB,bill,designator
 WV-1993-SB544,WV,SB,bill,designator
+WV-1993-SB575,WV,SB,bill,designator
 WV-1993-SB82,WV,SB,bill,designator
 WV-1993-SB86,WV,SB,bill,designator
 WV-1994-HB4356,WV,HB,bill,designator
@@ -84619,6 +84736,9 @@ WV-1996-HB2817,WV,HB,bill,designator
 WV-1996-SB133,WV,SB,bill,designator
 WV-1996-SB135,WV,SB,bill,designator
 WV-1996-SB248,WV,SB,bill,designator
+WV-1996-SB303,WV,SB,bill,designator
+WV-1996-SB326,WV,SB,bill,designator
+WV-1996-SB366,WV,SB,bill,designator
 WV-1996-SB38,WV,SB,bill,designator
 WV-1996-SB39,WV,SB,bill,designator
 WV-1996-SB425,WV,SB,bill,designator
@@ -84704,6 +84824,8 @@ WV-2004-SB238,WV,SB,bill,designator
 WV-2004-SB247,WV,SB,bill,designator
 WV-2004-SB481,WV,SB,bill,designator
 WV-2004-SB497,WV,SB,bill,designator
+WV-2004-SB501,WV,SB,bill,designator
+WV-2004-SB502,WV,SB,bill,designator
 WV-2004-SB507,WV,SB,bill,designator
 WV-2004-SB528,WV,SB,bill,designator
 WV-2004-SB547,WV,SB,bill,designator
@@ -84713,6 +84835,7 @@ WV-2004-SB563,WV,SB,bill,designator
 WV-2004-SB597,WV,SB,bill,designator
 WV-2004-SB648,WV,SB,bill,designator
 WV-2004-SB653,WV,SB,bill,designator
+WV-2004-SB730,WV,SB,bill,designator
 WV-2004-SB95,WV,SB,bill,designator
 WV-2005-SB103,WV,SB,bill,designator
 WV-2005-SB135,WV,SB,bill,designator
@@ -84828,9 +84951,30 @@ WV-2009-SB558,WV,SB,bill,designator
 WV-2009-SB580,WV,SB,bill,designator
 WV-2009-SB650,WV,SB,bill,designator
 WV-2009-SB733,WV,SB,bill,designator
+WV-2009-SB761,WV,SB,bill,designator
 WV-2009-SB92,WV,SB,bill,designator
 WV-2009-SB95,WV,SB,bill,designator
+WV-22-HB4650,WV,HB,bill,designator
+WV-22-SB10,WV,SB,bill,designator
+WV-22-SB142,WV,SB,bill,designator
+WV-22-SB172,WV,SB,bill,designator
+WV-22-SB361,WV,SB,bill,designator
+WV-22-SB362,WV,SB,bill,designator
+WV-22-SB363,WV,SB,bill,designator
+WV-22-SB365,WV,SB,bill,designator
+WV-22-SB395,WV,SB,bill,designator
+WV-22-SB486,WV,SB,bill,designator
+WV-22-SB514,WV,SB,bill,designator
+WV-22-SB517,WV,SB,bill,designator
+WV-22-SB541,WV,SB,bill,designator
 WV-22-SB642,WV,SB,bill,legiscan
+WV-22-SB688,WV,SB,bill,designator
+WV-22-SB76,WV,SB,bill,designator
+WV-22-SB77,WV,SB,bill,designator
+WV-22-SB80,WV,SB,bill,designator
+WV-22-SB81,WV,SB,bill,designator
+WV-22-SB82,WV,SB,bill,designator
+WV-22-SB9,WV,SB,bill,designator
 WV-926-HB2095,WV,HB,bill,legiscan
 WV-926-HB2134,WV,HB,bill,legiscan
 WV-926-HB2357,WV,HB,bill,legiscan

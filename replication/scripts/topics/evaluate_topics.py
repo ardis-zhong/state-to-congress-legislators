@@ -17,8 +17,10 @@ Per run:
 
 Calibration: across the size-design runs, federal accuracy is regressed on federal committee consistency; the fitted
 line turns each run's state committee consistency into an estimated state accuracy. This assumes committee evidence
-relates to topic in states as it does in Congress; the gold sample tests that (state ceiling vs federal ceiling, and
-estimated vs gold accuracy).
+relates to topic in states as it does in Congress. The gold sample tested that (2026-12-19) and the estimate failed: it
+is about 10 points above the accuracy measured on the hand codes. A planned adjustment (rescaling by the ratio of the
+federal to the state ceiling) pushed it to an impossible 100% and was removed. Use the gold accuracy; the estimate is
+kept in the report only to show that check.
 
 Outputs: documentation/topic_model_report.md, documentation/topic_learning_curve.png, topics_data/topic_eval_runs.csv,
 topics_data/topic_eval_final_by_group.csv.
@@ -44,6 +46,8 @@ DATA = "topics_data"
 GOLD_SHEETS = ["documentation/topic_gold_sample/gold_sample_coded.xlsx",
                "documentation/topic_gold_sample/gold_sample_coding.xlsx"]
 GOLD_KEY = "documentation/topic_gold_sample/gold_sample_key.csv"
+# each bill's code as first entered, before codes were reviewed against CODEBOOK.md (from the sheet's git history)
+GOLD_FIRST = "documentation/topic_gold_sample/gold_sample_first_codes.csv"
 RUNS = "replication/data/reference/topic_runs.csv"
 REPORT = "documentation/topic_model_report.md"
 FIG = "documentation/topic_learning_curve.png"
@@ -81,6 +85,28 @@ def load_gold():
         if k and d.get("policy_area"):
             gold[k["bill_id"]] = (d["policy_area"], d.get("second_choice_if_unsure") or "", float(k["weight"]), k["era"])
     return gold
+
+
+def load_first_codes():
+    key = {r["sample_id"]: r for r in csv.DictReader(open(GOLD_KEY, newline="", encoding="utf-8"))}
+    with open(GOLD_FIRST, newline="", encoding="utf-8") as f:
+        return {key[r["sample_id"]]["bill_id"]: (r["first_policy_area"], r["first_second_choice"],
+                float(key[r["sample_id"]]["weight"]), key[r["sample_id"]]["era"]) for r in csv.DictReader(f)}
+
+
+def gold_accuracy(gold, pred, lenient=False):
+    """Era-weighted accuracy, its 95% margin (stratified sample), and {era: (accuracy, n)}."""
+    by = defaultdict(list)
+    for b, (lab, sec, w, era) in gold.items():
+        by[era].append((pred[b] in ((lab, sec) if lenient else (lab,)), w))
+    total = sum(w for v in by.values() for _, w in v)
+    eras, acc, var = {}, 0.0, 0.0
+    for era, v in sorted(by.items()):
+        p, share = sum(x for x, _ in v) / len(v), sum(w for _, w in v) / total
+        eras[era] = (p, len(v))
+        acc += share * p
+        var += share ** 2 * p * (1 - p) / max(len(v) - 1, 1)
+    return acc, 1.96 * var ** 0.5, eras
 
 
 def wmean(vals):
@@ -144,23 +170,20 @@ def main():
     # calibration: federal accuracy ~ federal committee consistency, across size runs
     pts = [(r["fed_committee_consistency"], r["fed_accuracy"]) for r in runs
            if r["design"] == "size" and r["label_set"] == "current" and r["fed_committee_consistency"] is not None]
-    # ceiling adjustment: committees fit topics differently in Congress (e.g. Energy and Commerce takes health bills)
-    # than in the states; the gold labels' own committee consistency is the state ceiling, and state consistency is
-    # rescaled to the federal ceiling before the federal line is applied (no adjustment until the sample is coded)
+    # the gold labels' own committee consistency is the state ceiling (committees fit topics differently in the states)
     fed_ceiling = np.mean([r["fed_committee_ceiling"] for r in runs if r["design"] == "size" and r["fed_committee_ceiling"]])
     state_ceiling = None
     if gold:
         ev = [((lab in sprox[b]["committee_areas"]), w) for b, (lab, _, w, _) in gold.items()
               if b in sprox and sprox[b]["committee_areas"]]
         state_ceiling = wmean(ev)
-    scale = fed_ceiling / state_ceiling if state_ceiling else 1.0
     slope = intercept = None
     if len(pts) >= 3:
         x, y = np.array(pts).T
         slope, intercept = np.polyfit(x, y, 1)
         for r in runs:
             if r["state_committee_consistency"] is not None:
-                r["state_accuracy_estimated"] = float(np.clip(intercept + slope * r["state_committee_consistency"] * scale, 0, 1))
+                r["state_accuracy_estimated"] = float(np.clip(intercept + slope * r["state_committee_consistency"], 0, 1))
     os.makedirs(DATA, exist_ok=True)
     cols = list(dict.fromkeys(k for r in runs for k in r))
     with open(os.path.join(DATA, "topic_eval_runs.csv"), "w", newline="", encoding="utf-8") as g:
@@ -182,16 +205,15 @@ def main():
         for (kind, val), bills in sorted(by.items()):
             c, n = consistency([(final[b], sprox[b]["committee_areas"]) for b in bills])
             s, sn = consistency([(final[b], sprox[b]["subject_areas"]) for b in bills])
-            est = float(np.clip(intercept + slope * c * scale, 0, 1)) if (c is not None and slope is not None) else None
             groups.append(dict(group=kind, value=val, bills=len(bills), committee_consistency=c, committee_n=n,
-                               subject_consistency=s, subject_n=sn, accuracy_estimated=est))
+                               subject_consistency=s, subject_n=sn))
         with open(os.path.join(DATA, "topic_eval_final_by_group.csv"), "w", newline="", encoding="utf-8") as g:
             w = csv.DictWriter(g, list(groups[0]), lineterminator="\n")
             w.writeheader()
             w.writerows(groups)
 
     plot(runs)
-    write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceiling)
+    write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceiling, final)
     print(f"Wrote {REPORT}, {FIG}, {DATA}/topic_eval_runs.csv ({len(runs)} runs)")
 
 
@@ -207,7 +229,6 @@ def plot(runs):
               ("fed_committee_consistency", "Federal committee consistency", "#2b6cb0", "--"),
               ("state_committee_consistency", "State committee consistency", "#c05621", "--"),
               ("state_subject_consistency", "State subject-term consistency", "#c05621", ":"),
-              ("state_accuracy_estimated", "State accuracy (estimated)", "#c05621", "-"),
               ("gold_accuracy", "State accuracy (gold sample)", "#276749", "-")]
     for key, lab, col, ls in series:
         by = defaultdict(list)
@@ -234,13 +255,13 @@ def fmt(v, pct=True):
     return f"{v:.1%}" if pct else f"{v:,}"
 
 
-def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceiling):
+def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceiling, final):
     L = ["# Table 6 topic classifier: evaluation", "",
          "Generated by `replication/scripts/topics/evaluate_topics.py` from the runs in `topic_runs_out/`.", ""]
     size = sorted([r for r in runs if r["design"] == "size"], key=lambda r: (r["label_set"], r["train_size"], r["seed"]))
     L += ["## How much fine-tuning (training-set size window)", "",
           "| Run | Federal bills | Federal accuracy | Federal macro-F1 | Federal committee consistency (ceiling) | "
-          "State committee consistency | State subject consistency | CA heading consistency (not independent) | Est. state accuracy | "
+          "State committee consistency | State subject consistency | CA heading consistency (not independent) | Est. state accuracy (overstated) | "
           "Gold accuracy (lenient) | Agreement with final |", "|" + "---|" * 11]
     for r in size:
         L.append(f"| {r['run_id']} | {fmt(r['train_size'], False)} | {fmt(r['fed_accuracy'])} | {fmt(r['fed_macro_f1'])} | "
@@ -265,25 +286,40 @@ def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceilin
         L += ["## Calibration", "",
               f"Across the size runs, federal accuracy ≈ {intercept:.3f} + {slope:.3f} × federal committee consistency. "
               "Applied to state committee consistency, this gives the estimated state accuracy above. It assumes "
-              "committees relate to topics in the states as they do in Congress"
-              + ("; the gold sample checks this." if gold else "; the gold sample, once coded, will check this."), "",
+              "committees relate to topics in the states as they do in Congress. The gold sample does not support that: "
+              "the estimate is well above the accuracy measured on the hand codes, so it should not be used. (An "
+              "adjustment planned before coding, rescaling by the two ceilings below, gave an impossible 100% and was "
+              "dropped.)", "",
               f"Ceiling (true or hand-coded label inside its committees' areas): federal {fmt(fed_ceiling)}, "
               f"state {fmt(state_ceiling) if state_ceiling else 'not yet known (gold sample not coded; no adjustment)'}.", ""]
-    if gold:
-        L += [f"Gold sample: {len(gold)} of 400 bills coded so far (accuracy weighted by era; lenient = the model's label "
-              "is the coder's first or second choice).", ""]
+    if gold and final:
+        firsts = load_first_codes()
+        changed = sum(firsts[b][0] != gold[b][0] for b in gold)
+        L += ["## Accuracy on the hand-coded sample (final model)", "",
+              f"{len(gold)} state bills, 80 per era, weighted by era; ± is the 95% margin. Strict = the model's topic is the "
+              "coder's first choice; lenient = first or second choice.", "",
+              "| Codes | Strict | Lenient |", "|---|---|---|"]
+        for name, g in (("Final codes", gold), ("Codes as first entered", firsts)):
+            s, sm, _ = gold_accuracy(g, final)
+            l, lm, _ = gold_accuracy(g, final, True)
+            L.append(f"| {name} | {s:.1%} ± {sm * 100:.1f} | {l:.1%} ± {lm * 100:.1f} |")
+        es, el = gold_accuracy(gold, final)[2], gold_accuracy(gold, final, True)[2]
+        L += ["", "| Era (final codes) | Bills | Strict | Lenient |", "|---|---|---|---|"]
+        L += [f"| {e} | {es[e][1]} | {es[e][0]:.1%} | {el[e][0]:.1%} |" for e in es]
+        L += ["", f"The sample has one human coder. As coding progressed, an AI assistant (Claude) checked the codes against the coding "
+              f"guide, without using the model's labels, and the coder approved its suggestions: {changed} of {len(gold)} first "
+              "choices changed. Agreement with the model is much higher after that review than before it, and a "
+              "language model's suggestions may lean toward the labels another language model gives, so both rows are "
+              "reported. Independent coding of the 80 bills set aside for a second person is needed to settle this.", ""]
     if groups:
         L += ["## Final model by era, source and state", "",
-              f"Est. accuracy is shown for eras and sources only. The calibration line is steep ({slope:.1f} points of accuracy "
-              "per point of committee consistency), so for single states, with fewer bills and their own committee "
-              "structures, the estimate is unreliable (it can come out at 0% or 100%); compare states by committee and "
-              "subject consistency instead. The per-state estimates stay in topics_data/topic_eval_final_by_group.csv.", "",
-              "| Group | Value | Bills | Committee consistency (n) | Subject consistency (n) | Est. accuracy |",
-              "|---|---|---|---|---|---|"]
+              "Consistency is the share of bills whose predicted topic is among the areas their committees or subject terms "
+              "point to; it compares groups but is not an accuracy rate.", "",
+              "| Group | Value | Bills | Committee consistency (n) | Subject consistency (n) |",
+              "|---|---|---|---|---|"]
         for g in groups:
-            est = "–" if g["group"] == "state" else fmt(g["accuracy_estimated"])
             L.append(f"| {g['group']} | {g['value']} | {g['bills']:,} | {fmt(g['committee_consistency'])} ({g['committee_n']:,}) | "
-                     f"{fmt(g['subject_consistency'])} ({g['subject_n']:,}) | {est} |")
+                     f"{fmt(g['subject_consistency'])} ({g['subject_n']:,}) |")
     open(REPORT, "w").write("\n".join(L) + "\n")
 
 

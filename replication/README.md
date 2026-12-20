@@ -87,6 +87,8 @@ python3 replication/scripts/state/legiscan_coverage_check.py   # every LegiScan 
 python3 replication/scripts/state/legiscan_match_people.py replication/data/targets/state_bill_targets_full.csv
 python3 replication/scripts/state/legiscan_fetch_state_bills.py replication/data/targets/state_bill_targets_full.csv
 python3 replication/scripts/state/legiscan_fetch_bill_text.py   # reads LEGISCAN_API_KEY from the environment; sponsors only by default; --all-sponsor-types adds co-sponsors
+python3 replication/scripts/state/legiscan_error_pages.py     # official texts where LegiScan stored a web error page
+python3 replication/scripts/state/legiscan_missing_texts.py   # official texts of bills LegiScan has no document for
 python3 replication/scripts/state/legiscan_committees.py   # committee referrals from the LegiScan datasets
 python3 replication/scripts/state/archive_committees.py    # committee referrals from the state archives' saved files
 python3 replication/scripts/state/legiscan_passed.py       # Table 6 passed, LegiScan bills (from the cached datasets)

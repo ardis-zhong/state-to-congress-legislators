@@ -209,6 +209,9 @@ def crawl_texts(limit=0):
                     text = pdf_text(os.path.join(CACHE, "intro", f"{year}_{bill}{ext}"))
                 elif ext == ".htm" and raw:
                     text = static_text(raw.decode("latin-1"))
+            elif year == 1996:  # the version page is missing for some bills; the introduced text is there
+                raw = cached(os.path.join(CACHE, "intro", f"{year}_{bill}.htm"), lambda: fetch(f"{BASE}/96info/bltext/intro/{bill}.htm"))
+                text = static_text(raw.decode("latin-1")) if raw else ""
             if text:
                 os.makedirs(os.path.dirname(txt), exist_ok=True)
                 with open(txt, "w", encoding="utf-8") as f:

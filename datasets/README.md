@@ -21,9 +21,9 @@ of that date.
 | 1 | `table1_state_to_federal` | Built: 1,043 rows |
 | 2 | `table2_demographics` | Built: 1,043 rows |
 | 3 | `table3_effectiveness_scores` | Built: 8,299 scores for 1,040 people |
-| 4 | `table4_state_bill_text` | Built: 86,440 rows, 509 people (2008 on; Pennsylvania from 1969, South Carolina from 1985, California, Michigan, New Hampshire and North Carolina from 1989, Arkansas and Washington from 1991, Colorado, Connecticut, Texas and West Virginia from 1993, Virginia from 1994, Florida, Georgia, Iowa, Minnesota and Wisconsin from 1995, Maryland, Missouri and New Jersey from 1996, Nevada, New Mexico, North Dakota, Ohio, Illinois, Louisiana, Oregon, Rhode Island, South Dakota and Tennessee from 1997, Idaho and Kentucky from 1998, Alaska, Hawaii, Mississippi, Nebraska, New York and the Oklahoma House from 1999, Arizona and Massachusetts from 2001, Wyoming from 2003); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
-| 5 | `table5_federal_bill_text` | Built: 119,037 bills, 1,008 people (1989 on; enacted measures from 1969); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
-| 6 | `table6_state_bill_topics` | Built: 86,440 rows, 84,925 bills, 509 people (as Table 4); also on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) (version 2.0) |
+| 4 | `table4_state_bill_text` | Built: 86,584 rows, 509 people (2008 on; Pennsylvania from 1969, South Carolina from 1985, California, Michigan, New Hampshire and North Carolina from 1989, Arkansas and Washington from 1991, Colorado, Connecticut, Texas and West Virginia from 1993, Virginia from 1994, Florida, Georgia, Iowa, Minnesota and Wisconsin from 1995, Maryland, Missouri and New Jersey from 1996, Nevada, New Mexico, North Dakota, Ohio, Illinois, Louisiana, Oregon, Rhode Island, South Dakota and Tennessee from 1997, Idaho and Kentucky from 1998, Alaska, Hawaii, Mississippi, Nebraska, New York and the Oklahoma House from 1999, Arizona and Massachusetts from 2001, Wyoming from 2003); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
+| 5 | `table5_federal_bill_text` | Built: 119,077 bills, 1,008 people (1989 on; enacted measures from 1969); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
+| 6 | `table6_state_bill_topics` | Built: 86,584 rows, 85,069 bills, 509 people (as Table 4); also on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) (version 2.0) |
 | 7 | `table7_federal_bill_topics` | Built: 174,058 bills and resolutions, 1,041 people (1969 on) |
 
 ## Columns
@@ -189,9 +189,9 @@ members), so its rows can include bills on which the person is listed later. `fi
 another member or a committee first, and, where the text prints no sponsor line, `Yes` if the
 source records the person as the bill's only lead sponsor, else `Unknown` (one reviewed regular
 expression per state, `replication/scripts/state/first_named.py`). Filter on `first_named == "Yes"`
-for one lead sponsor per bill, as on the federal side. Of 85,980 rows: Yes 72,223, No 11,742
-(11,132 LegiScan, 610 archive: Ohio resolutions with several primary sponsors and committee
-bills), Unknown 2,015 (mostly Hawaii, Michigan and Florida House texts, which print no sponsors).
+for one lead sponsor per bill, as on the federal side. Of 86,584 rows: Yes 72,787, No 11,783
+(11,173 LegiScan, 610 archive: Ohio resolutions with several primary sponsors and committee
+bills), Unknown 2,014 (mostly Hawaii, Michigan and Florida House texts, which print no sponsors).
 Sources: LegiScan API (CC BY 4.0), whose archive starts between 2007 and 2013
 depending on the state; and, for California before LegiScan's coverage, the
 California Legislature's own archives (public domain under Cal. Gov. Code
@@ -494,7 +494,7 @@ people with bills in Table 7 have no rows here.
 One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
 `bill_id`, `bill_name`, `measure_type`, `state_session`, `congress`, `year`,
 `topic` (Congress.gov policy area, predicted by a RoBERTa model fine-tuned on
-Table 7), `passed`. 86,440 rows, 84,925 bills, 509 people.
+Table 7), `passed`. 86,584 rows, 85,069 bills, 509 people.
 
 `measure_type`: `bill`, `simple_resolution`, `concurrent_resolution`,
 `joint_resolution`, `constitutional_amendment` (a joint or concurrent resolution
@@ -504,9 +504,9 @@ the bill came from LegiScan, otherwise from the bill number's prefix (e.g. HB,
 SCR, HJR; state-specific prefixes such as New York's J and K resolutions), or,
 where a state numbers bills and resolutions in one series, from the measure's
 own title and opening text ("A BILL", "Joint Resolution", "proposing an
-amendment to the Constitution of ..."). Of 84,925 measures: bill 70,350, simple
-resolution 8,190, joint resolution 2,598, concurrent resolution 2,473,
-constitutional amendment 1,212, memorial 102. To keep bills only:
+amendment to the Constitution of ..."). Of 85,069 measures: bill 70,391, simple
+resolution 8,275, joint resolution 2,596, concurrent resolution 2,478,
+constitutional amendment 1,226, memorial 103. To keep bills only:
 `keep if measure_type == "bill"`.
 
 `topic`: RoBERTa-base fine-tuned on 98,461 federal bills of the 101st Congress
@@ -515,11 +515,14 @@ state bill (`replication/scripts/topics/`; run `size_all_s1`). State texts lose
 printed headers, sponsor lists, legends and staff digests before labeling.
 Federal test accuracy 92.6% (macro-F1 88.4%, 11,224 held-out bills). For state
 bills, the predicted topic falls within the policy areas of the bill's
-committees for 68.1% of the 49,513 bills with committee data (federal ceiling of
+committees for 68.2% of the 49,547 bills with committee data (federal ceiling of
 this check: 69.7%) and within the legislature's own subject terms for 75.9% of
-8,777 bills. A hand-coded sample of 400 state bills (`measure_type`
-`bill` only; `documentation/topic_gold_sample/`) is being coded; its accuracy will be added in
-the next Dataverse version. Learning curve (1,000 to
+8,794 bills. On a hand-coded sample of 400 state bills (`measure_type` `bill`
+only; `documentation/topic_gold_sample/`) the topic is the coder's first choice
+for 73.9% (± 5.0) and first or second for 80.3% (± 4.5). That is one coder, with
+130 first choices changed after an AI-assisted check against the coding guide;
+against the codes as first entered it is 56.4% (± 5.6), so the figure is
+provisional until a second person codes the 80 bills set aside for that. Learning curve (1,000 to
 98,461 training bills) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
 cluster (NSF award 2346701), National Research Platform (NSF awards
@@ -535,12 +538,12 @@ companion or combined bill passed instead is `No`. LegiScan bills: LegiScan's
 status and progress steps (`legiscan_passed.py`). Archive bills: each state's
 own records (session law tables, bill histories, status pages, Acts lists,
 slip laws; `archive_passed.py`); Internet Archive copies count only if taken
-after the session ended. Of 84,925 bills: Yes 23,453, No 58,506, Unknown 2,966.
+after the session ended. Of 85,069 bills: Yes 23,536, No 58,566, Unknown 2,967.
 `Unknown` means no available source records the outcome: Tennessee 1,194,
 Arizona 557, Nevada 330, Rhode Island 210 and Massachusetts, Oklahoma and
 Wyoming (54) (archived bill texts or sponsor lists only); Georgia 327 (2001-08
 texts only, or archived pages taken before the session ended); Connecticut
-1993-2000, 185 (texts only); and 109 in other states (resolutions missing from
+1993-2000, 185 (texts only); and 110 in other states (resolutions missing from
 Arkansas's Acts list, South Dakota commemorations, Michigan pre-1997 bills
 without an enrolled copy, and a few incomplete histories).
 

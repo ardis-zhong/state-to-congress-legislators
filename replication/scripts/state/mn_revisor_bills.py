@@ -188,6 +188,17 @@ def crawl_texts(limit=0):
             if text:
                 with open(txt, "w", encoding="utf-8") as f:
                     f.write(text)
+        version = "Introduced"
+        if not text:  # the introduced version is not online: the first engrossment that is
+            saved = get(f"{base}?body={b['body']}", os.path.join(CACHE, "status", f"{leg}_{typ}{num}.html"))
+            for v in sorted({int(x) for x in re.findall(rf"/{typ}/{num}/versions/(\d+)/", saved)} - {0}):
+                page = plain(get(f"{base}/versions/{v}/", os.path.join(CACHE, "texts", f"{leg}_{typ}{num}_v{v}.html")))
+                start = min([x for x in (page.find("A bill for an act"), page.find("A resolution")) if x >= 0], default=-1)
+                if start >= 0:
+                    text, version, txt = page[start:], "Engrossed", txt.replace("_v0.txt", f"_v{v}.txt")
+                    with open(txt, "w", encoding="utf-8") as f:
+                        f.write(text)
+                    break
         m, d, y = (b["first_action_date"].split("/") + ["", "", ""])[:3]
         iso = f"{y}-{m}-{d}" if y else ""
         out.append({"BioguideId": b["bioguide_id"], "Name": b["name"], "Session": f"{leg}{dict(zip('123', ['st', 'nd', 'rd'])).get(str(leg)[-1], 'th')} Legislature "
@@ -195,7 +206,7 @@ def crawl_texts(limit=0):
                     "BillNumber": f"{typ}{num}", "BillId": f"MN-{leg}-{typ}{num}", "Title": b["title"], "IntroducedDate": iso,
                     "House": b["body"].upper(), "AuthorName": b["name"],
                     "IntroducedByMatch": ("AuthorsChanged" if changed else "Unchanged") if text else "",
-                    "TextVersion": "Introduced", "TextPath": txt if text else ""})
+                    "TextVersion": version, "TextPath": txt if text else ""})
         if i % 100 == 0:
             print(f"  ...{i}/{len(bills)}", flush=True)
     with open(TEXT_OUT, "w", newline="", encoding="utf-8") as f:

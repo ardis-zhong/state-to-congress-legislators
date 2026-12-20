@@ -182,7 +182,9 @@ def crawl_texts(limit=0):
         raw = get(f"/Session/Bill/{b['session']}/{b['number']}/BillText/Filed/HTML",
                   os.path.join(CACHE, "texts", f"{b['session']}_{b['number']}_filed.html"))
         text = filed_text(raw) if raw else ""
-        if raw.startswith("%PDF"):  # a few "HTML" links serve the PDF itself (e.g. 2011 SB 46)
+        # a few "HTML" links serve the PDF itself (e.g. 2011 SB 46), or a page saying the HTML document does not
+        # exist (2009-10 HB 5001 and 15 House measures of 2012) although the filed PDF does
+        if raw.startswith("%PDF") or "The requested document was not found for this bill" in raw:
             text = filed_pdf(b["session"], b["number"])
         by_line, match = by_check(text, r["text_must_name"] or r["filer_name"])
         text_path = ""

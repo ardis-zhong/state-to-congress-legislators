@@ -158,6 +158,12 @@ def crawl_texts(limit=0):
             if text:
                 with open(txt, "w", encoding="utf-8") as f:
                     f.write(text)
+        else:  # no Edition 1: the filed draft (edition 0) is the only text online
+            pdf0 = pdf.replace("v1.pdf", "v0.pdf")
+            if get(f"/Sessions/{s}/Bills/{folder}/PDF/{bill}v0.pdf", pdf0, binary=True)[:4] == b"%PDF":
+                text = pdf_text(pdf0)
+                with open(txt, "w", encoding="utf-8") as f:
+                    f.write(text)
         names, primary, iso = sponsors_line(text)
         primary = re.sub(r"\s*\(by request\)", "", primary, flags=re.I)  # introduced on someone's behalf
         primary = re.sub(r"\s*\(Primary Sponsors?\).*", "", primary, flags=re.I)  # 2011 on: "T. Moore (Primary Sponsor). For a ..."
