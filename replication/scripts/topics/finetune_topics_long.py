@@ -144,7 +144,7 @@ class Bills:
         mask = np.zeros((len(seqs), n), dtype=np.int64)
         for j, x in enumerate(seqs):
             ids[j, :len(x)], mask[j, :len(x)] = x, 1
-        return (torch.from_numpy(ids).to(device, non_blocking=True), torch.from_numpy(mask).to(device, non_blocking=True))
+        return torch.from_numpy(ids).to(device), torch.from_numpy(mask).to(device)
 
 
 def groups(items, lengths, budget):
@@ -159,6 +159,60 @@ def groups(items, lengths, budget):
             top = lengths[j]
         cur.append(items[j])
     return out + [cur] if cur else out
+
+
+# ---------------------------------------------------------------- number format
+
+def finite_masks(model):
+    """Keep padding from turning into NaN on a GPU. The library blocks attention with the lowest float32 value, which
+    becomes minus infinity in bfloat16. Padding more than 64 tokens past a bill's end then has nothing left to attend
+    to, and the softmax of an all-blocked row is NaN. -10,000 blocks just as fully (its weight is exactly 0) and stays
+    finite. Full-precision results are unchanged."""
+    original = model.model._update_attention_mask
+    model.model._update_attention_mask = lambda *x, **k: tuple(m.clamp(min=-1e4) for m in original(*x, **k))
+    return original
+
+
+def compare_formats(model, original, bills, train, y, device, budget):
+    """Short test only: the same bills in full precision and in bfloat16. Prints whether loss and gradients agree."""
+    pick = sorted(train, key=bills.n_tokens)
+    pick = [pick[int(q * (len(pick) - 1))] for q in (0.02, 0.2, 0.4, 0.6, 0.8, 0.9)]
+    ids, mask = bills.collate([(i, 0) for i in pick], device)
+    ids, mask = ids[:, :budget // len(pick)], mask[:, :budget // len(pick)]
+    target = torch.tensor([y[i] for i in pick], device=device)
+    fixed = model.model._update_attention_mask
+
+    def run(amp):
+        model.zero_grad()
+        for rep in range(2):                              # the second one is timed
+            if device == "cuda":
+                torch.cuda.synchronize()
+            t = time.time()
+            model.zero_grad()
+            with torch.autocast(device_type=device, dtype=torch.bfloat16, enabled=amp):
+                logits = model(input_ids=ids, attention_mask=mask).logits
+            loss = F.cross_entropy(logits.float(), target)
+            loss.backward()
+            value = loss.item()
+        return value, [p.grad.float().cpu() for p in model.parameters()], time.time() - t
+
+    model.eval()
+    print(f"Number format check (torch {torch.__version__}), bills of {mask.sum(1).tolist()} tokens:", flush=True)
+    l32, g32, t32 = run(False)
+    l16, g16, t16 = run(True)
+    model.model._update_attention_mask = original
+    l_old, g_old, _ = run(True)
+    model.model._update_attention_mask = fixed
+    model.zero_grad()
+    norm = lambda g: sum(x.pow(2).sum() for x in g).sqrt().item()
+    cos = sum((a * b).sum() for a, b in zip(g32, g16)).item() / (norm(g32) * norm(g16))
+    each = [F.cosine_similarity(a.flatten(), b.flatten(), 0).item() for a, b in zip(g32, g16)]
+    bad = lambda g: sum(not bool(x.isfinite().all()) for x in g)
+    print(f"  full precision: loss {l32:.4f}, {t32:.2f} s, bad gradients {bad(g32)}\n"
+          f"  bfloat16:       loss {l16:.4f}, {t16:.2f} s, bad gradients {bad(g16)}\n"
+          f"  bfloat16 without the padding fix: loss {l_old:.4f}, bad gradients {bad(g_old)}\n"
+          f"  gradient agreement, 1 = same: overall {cos:.3f}, median layer {np.median(each):.3f}, "
+          f"lowest {min(each):.3f}; size {norm(g16) / norm(g32):.3f}", flush=True)
 
 
 # ---------------------------------------------------------------- prediction
@@ -262,6 +316,7 @@ def main():
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--save-every", type=int, default=1000)
     ap.add_argument("--device", default="", help="cuda, mps or cpu (default: the best one there is)")
+    ap.add_argument("--precision", choices=["bf16", "fp32"], default="bf16", help="number format on an NVIDIA GPU")
     ap.add_argument("--smoke", action="store_true", help="600 federal and 300 state bills, 1 epoch")
     ap.add_argument("--time-only", action="store_true", help="150 training steps on the full data, then an estimate")
     a = ap.parse_args()
@@ -272,9 +327,10 @@ def main():
     np.random.seed(a.seed)
     torch.manual_seed(a.seed)
     device = a.device if a.device else "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
-    amp = device == "cuda"
-    if device == "cuda":
+    amp = device == "cuda" and a.precision == "bf16"
+    if amp:
         assert torch.cuda.is_bf16_supported(), "this GPU has no bfloat16 (needs A10, L40, A100, H100 or newer)"
+    if device == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
     labels, lid = CURRENT, {l: i for i, l in enumerate(CURRENT)}
 
@@ -302,13 +358,18 @@ def main():
     attn = "sdpa"                                    # needs no extra package
     model = AutoModelForSequenceClassification.from_pretrained(
         a.model, num_labels=len(labels), attn_implementation=attn, reference_compile=False).to(device)
+    original = finite_masks(model)
+    if a.smoke:
+        compare_formats(model, original, fed, parts["train"], y, device, a.tokens // 2)
+        if device != "cpu":
+            getattr(torch, device).empty_cache()
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=0.01)
     per_epoch = -(-len(parts["train"]) // a.batch)
     total = a.epochs * per_epoch
     sched = get_linear_schedule_with_warmup(opt, int(WARMUP * total), total)
 
     ck_path, best_path = os.path.join(work, "checkpoint.pt"), os.path.join(work, "best.pt")
-    settings = {k: getattr(a, k) for k in ("model", "max_len", "batch", "epochs", "lr", "seed")}
+    settings = {k: getattr(a, k) for k in ("model", "max_len", "batch", "epochs", "lr", "seed", "precision")}
     settings["n_train"] = len(parts["train"])
     st = {"ep": 1, "step": 0, "best": -1.0, "best_epoch": 0, "log": [], "seconds": 0.0, "trained": False}
     if os.path.exists(ck_path) and not a.time_only:
@@ -345,7 +406,9 @@ def main():
                 run_loss += loss.item()
             if not np.isfinite(run_loss):
                 sys.exit(f"loss is {run_loss} at epoch {ep} step {k}: stopping (last checkpoint is kept)")
-            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+            norm = torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+            if not torch.isfinite(norm):
+                sys.exit(f"gradient is {norm.item()} at epoch {ep} step {k}: stopping (last checkpoint is kept)")
             opt.step()
             sched.step()
             opt.zero_grad()
