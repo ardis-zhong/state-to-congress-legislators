@@ -130,6 +130,8 @@ datasets/*/table5_federal_bill_text.*
 /passage_fetch.log
 /topic_runs_out
 /topic_runs_out_v1
+/topic_smoke_out
+/modernbert_results.tgz
 /predict_state.log
 /documentation/topic_gold_sample/gold_sample_coding_before_bills_only.xlsx
 

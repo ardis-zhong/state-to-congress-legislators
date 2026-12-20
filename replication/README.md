@@ -108,6 +108,14 @@ bash replication/scripts/topics/run_all_topics.sh all       # every run on one G
 python3 replication/scripts/topics/evaluate_topics.py       # learning curves, calibration, estimated + gold accuracy
 ```
 
+A full-text model is being tested as a possible replacement for the final labels (Table 6 still uses RoBERTa, which reads
+the first 512 tokens of a bill; ModernBERT reads 8,192, and longer bills are read in sections):
+
+```
+python3 replication/scripts/topics/build_topic_fulltext.py  # uncut model inputs into topics_data/
+bash replication/scripts/topics/run_modernbert.sh all       # on the GPU machine (check = smoke test; time = estimate)
+```
+
 Labels are the 33 current Congress.gov policy areas (Table 7). `topic_keyword_crosswalk.csv` maps committee names and
 legislatures' subject terms to policy areas; federal bills, whose true labels are known, calibrate that check.
 
