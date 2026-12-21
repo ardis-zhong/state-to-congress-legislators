@@ -521,8 +521,8 @@ this check: 69.7%) and within the legislature's own subject terms for 75.9% of
 only; `documentation/topic_gold_sample/`) the topic is the coder's first choice
 for 73.9% (± 5.0) and first or second for 80.3% (± 4.5). That is one coder, with
 130 first choices changed after an AI-assisted check against the coding guide;
-against the codes as first entered it is 56.4% (± 5.6), so the figure is
-provisional until a second person codes the 80 bills set aside for that. Learning curve (1,000 to
+against the codes as first entered it is 56.4% (± 5.6). No second person coded
+the sample, so there is no measure of intercoder agreement; read 73.9% with that in mind. Learning curve (1,000 to
 98,461 training bills) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
 cluster (NSF award 2346701), National Research Platform (NSF awards

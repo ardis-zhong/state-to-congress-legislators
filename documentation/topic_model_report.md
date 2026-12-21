@@ -66,7 +66,7 @@ Ceiling (true or hand-coded label inside its committees' areas): federal 71.1%, 
 | 2009-2016 | 80 | 68.8% | 75.0% |
 | 2017-2026 | 80 | 81.2% | 83.8% |
 
-The sample has one human coder. As coding progressed, an AI assistant (Claude) checked the codes against the coding guide, without using the model's labels, and the coder approved its suggestions: 130 of 400 first choices changed. Agreement with the model is much higher after that review than before it, and a language model's suggestions may lean toward the labels another language model gives, so both rows are reported. Independent coding of the 80 bills set aside for a second person is needed to settle this.
+The sample has one human coder. As coding progressed, an AI assistant (Claude) checked the codes against the coding guide, without using the model's labels, and the coder approved its suggestions: 130 of 400 first choices changed. Agreement with the model is much higher after that review than before it, and a language model's suggestions may lean toward the labels another language model gives, so both rows are reported. No second person coded the sample, so there is no measure of intercoder agreement.
 
 ## Final model by era, source and state
 

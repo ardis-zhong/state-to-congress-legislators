@@ -21,8 +21,8 @@ For each row in `gold_sample_coding.xlsx`, read the title and the text excerpt, 
 | `honorary_or_commemorative` | Yes if the measure only honors, congratulates, mourns, designates a day/week/month, or names something; otherwise No |
 | `notes` | Anything odd: excerpt cut off, text unreadable, bill spans several areas |
 
-Leave `second_coder` as it is. Rows marked Yes there will also be coded independently by a second person, if one is
-available, to measure agreement. Don't look up how the model or the committees classified a bill.
+Leave `second_coder` as it is. It marks 80 rows (20%, random) that were set aside for an independent second coder;
+no second coding was done, so the sample has one coder. Don't look up how the model or the committees classified a bill.
 
 ## Rules
 

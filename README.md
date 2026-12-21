@@ -37,7 +37,7 @@ on Dataverse with its codebook (version 2.0, December 7, 2026).
 freeze; Table 6 (state bill topics and passage status, built December 2026 from
 the same freeze) is built. Bill texts were repaired and 190 missing texts added on
 December 19, 2026 (Tables 4–6). The topics were checked against 400 hand-coded state
-bills; independent second coding is still to come. `datasets/README.md` describes each table.
+bills (one coder; no second coding, so no measure of intercoder agreement). `datasets/README.md` describes each table.
 
 ## Data coverage and limitations
 

@@ -310,7 +310,7 @@ def write_report(runs, groups, slope, intercept, gold, fed_ceiling, state_ceilin
               f"guide, without using the model's labels, and the coder approved its suggestions: {changed} of {len(gold)} first "
               "choices changed. Agreement with the model is much higher after that review than before it, and a "
               "language model's suggestions may lean toward the labels another language model gives, so both rows are "
-              "reported. Independent coding of the 80 bills set aside for a second person is needed to settle this.", ""]
+              "reported. No second person coded the sample, so there is no measure of intercoder agreement.", ""]
     if groups:
         L += ["## Final model by era, source and state", "",
               "Consistency is the share of bills whose predicted topic is among the areas their committees or subject terms "
