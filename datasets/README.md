@@ -494,7 +494,8 @@ people with bills in Table 7 have no rows here.
 One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
 `bill_id`, `bill_name`, `measure_type`, `state_session`, `congress`, `year`,
 `topic` (Congress.gov policy area, predicted by a ModernBERT model fine-tuned
-on Table 7), `passed`. 86,584 rows, 85,069 bills, 509 people.
+on Table 7), `topic_prob` (the model's probability for `topic`), `topic2` (its
+second most likely area), `passed`. 86,584 rows, 85,069 bills, 509 people.
 
 `measure_type`: `bill`, `simple_resolution`, `concurrent_resolution`,
 `joint_resolution`, `constitutional_amendment` (a joint or concurrent resolution
@@ -528,7 +529,11 @@ the sample, so there is no measure of intercoder agreement; read 74.3% with
 that in mind. Until Dataverse version 3.0 the topics came from RoBERTa-base
 reading the first 512 tokens (run `size_all_s1`: federal 92.6%, hand-coded
 sample 73.9%); the two models agree on 80.9% of state bills
-(`documentation/topic_model_comparison.md`). Learning curve (1,000 to 98,461
+(`documentation/topic_model_comparison.md`). `topic_prob` is 0.90 or more for
+72.7% of bills; on the hand-coded sample the topic is right for 85.0% of those
+and 45.9% of the rest, and for 43 of the 100 bills the topic missed, `topic2` is
+the coder's first choice. The probabilities are not recalibrated: use them to
+rank or flag bills, not as exact chances of being right. Learning curve (1,000 to 98,461
 training bills, RoBERTa) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
 cluster (NSF award 2346701), National Research Platform (NSF awards

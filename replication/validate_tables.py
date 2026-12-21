@@ -18,7 +18,8 @@ congress-legislators term records at the repo root):
   Table 4, 5    the bill text names its own bill number (flags mismatched text);
                 the text is not a placeholder page.
   Table 6       the same person-bills as Table 4 (and the same names, sessions,
-                years); topic one of the 33 policy areas; one topic and one
+                years); topic and topic2 two different policy areas of the 33;
+                topic_prob between 1/33 and 1; one topic, topic_prob, topic2 and
                 passed value per bill; passed Yes / No / Unknown;
                 measure_type one of six types.
 
@@ -246,9 +247,16 @@ def main():
                        diff.bill_id.head().tolist())
             bad = df[~df.topic.isin(POLICY_AREAS)]
             report(n, "topic is one of the 33 Congress.gov policy areas", len(bad), len(df), bad.topic.head().tolist())
-            per_bill = df.groupby("bill_id").agg(topics=("topic", "nunique"), passed=("passed", "nunique"))
-            bad = per_bill[(per_bill.topics > 1) | (per_bill.passed > 1)]
-            report(n, "one topic and one passed value per bill", len(bad), len(per_bill), bad.index[:5].tolist())
+            bad = df[~df.topic2.isin(POLICY_AREAS) | (df.topic2 == df.topic)]
+            report(n, "topic2 is another of the 33 policy areas", len(bad), len(df), bad.bill_id.head().tolist())
+            prob = pd.to_numeric(df.topic_prob, errors="coerce")
+            # the top area of 33 has probability above 1/33; topic_prob is that probability, so it can't be below 1/33
+            bad = df[prob.isna() | (prob < 1 / 33) | (prob > 1)]
+            report(n, "topic_prob between 1/33 and 1", len(bad), len(df), bad.bill_id.head().tolist())
+            per_bill = df.groupby("bill_id").agg(topics=("topic", "nunique"), passed=("passed", "nunique"),
+                                                 probs=("topic_prob", "nunique"), topics2=("topic2", "nunique"))
+            bad = per_bill[(per_bill.topics > 1) | (per_bill.passed > 1) | (per_bill.probs > 1) | (per_bill.topics2 > 1)]
+            report(n, "one topic, topic_prob, topic2 and passed value per bill", len(bad), len(per_bill), bad.index[:5].tolist())
             t1, _ = load(1, text=False)
             if t1 is not None:
                 bad = df[~df.bioguide_id.isin(set(t1.bioguide_id))]

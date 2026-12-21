@@ -49,7 +49,7 @@ TABLES = {
         ["bioguide_id", "name", "bill_id", "bill_name", "congress", "year", "chamber", "text_source", "bill_text"]),
     6: ("table6_state_bill_topics",
         ["bioguide_id", "name", "bill_id", "bill_name", "measure_type", "state_session", "congress", "year", "topic",
-         "passed"]),
+         "topic_prob", "topic2", "passed"]),
     7: ("table7_federal_bill_topics",
         ["bioguide_id", "name", "bill_id", "bill_name", "congress", "year", "topic", "passed", "source", "committees"]),
 }
@@ -705,7 +705,8 @@ def build_table6():
     with open(STATE_MEASURE_TYPES, newline="", encoding="utf-8") as fh:
         mtype = {r["bill_id"]: r["measure_type"] for r in csv.DictReader(fh)}
     with gzip.open(STATE_TOPICS, "rt", newline="", encoding="utf-8") as fh:
-        topic = {r["bill_id"]: r["pred"] for r in csv.DictReader(fh)}
+        # topic, the model's probability for it, and its second most likely area (Ardis 2026-12-21: publish both)
+        topic = {r["bill_id"]: (r["pred"], float(r["prob"]), r["pred2"]) for r in csv.DictReader(fh)}
     t4 = os.path.join(DATASETS_DIR, "csv", TABLES[4][0] + ".csv")
     if not os.path.exists(t4):
         raise Pending("Table 4 not built yet")
@@ -719,8 +720,9 @@ def build_table6():
             missing["measure_type"] += b not in mtype
             rows.append([r["bioguide_id"], r["name"], b, r["bill_name"], mtype.get(b, ""), r["state_session"],
                          int(r["congress"]) if r["congress"] else None,      # numeric, as in Table 4's .dta
-                         int(r["year"]) if r["year"] else None, topic.get(b, ""), passed.get(b, "Unknown")])
-    print(f"  passed: {collections.Counter(r[9] for r in rows)}; rows without a passage record {missing['passed']:,}, "
+                         int(r["year"]) if r["year"] else None, *topic.get(b, ("", None, "")),
+                         passed.get(b, "Unknown")])
+    print(f"  passed: {collections.Counter(r[11] for r in rows)}; rows without a passage record {missing['passed']:,}, "
           f"without a topic {missing['topic']:,}")
     if missing["measure_type"]:
         raise Pending(f"{missing['measure_type']:,} Table 4 rows have no measure type: rerun measure_type.py")
