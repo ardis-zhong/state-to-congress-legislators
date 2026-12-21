@@ -493,8 +493,8 @@ people with bills in Table 7 have no rows here.
 **Table 6: State bill topics**
 One row per Table 4 row (same people and bills). `bioguide_id`, `name`,
 `bill_id`, `bill_name`, `measure_type`, `state_session`, `congress`, `year`,
-`topic` (Congress.gov policy area, predicted by a RoBERTa model fine-tuned on
-Table 7), `passed`. 86,584 rows, 85,069 bills, 509 people.
+`topic` (Congress.gov policy area, predicted by a ModernBERT model fine-tuned
+on Table 7), `passed`. 86,584 rows, 85,069 bills, 509 people.
 
 `measure_type`: `bill`, `simple_resolution`, `concurrent_resolution`,
 `joint_resolution`, `constitutional_amendment` (a joint or concurrent resolution
@@ -509,21 +509,27 @@ resolution 8,275, joint resolution 2,596, concurrent resolution 2,478,
 constitutional amendment 1,226, memorial 103. To keep bills only:
 `keep if measure_type == "bill"`.
 
-`topic`: RoBERTa-base fine-tuned on 98,461 federal bills of the 101st Congress
-on (title + text, committee-referral sentences removed), then applied to every
-state bill (`replication/scripts/topics/`; run `size_all_s1`). State texts lose
-printed headers, sponsor lists, legends and staff digests before labeling.
-Federal test accuracy 92.6% (macro-F1 88.4%, 11,224 held-out bills). For state
-bills, the predicted topic falls within the policy areas of the bill's
-committees for 68.2% of the 49,547 bills with committee data (federal ceiling of
-this check: 69.7%) and within the legislature's own subject terms for 75.9% of
-8,794 bills. On a hand-coded sample of 400 state bills (`measure_type` `bill`
-only; `documentation/topic_gold_sample/`) the topic is the coder's first choice
-for 73.9% (± 5.0) and first or second for 80.3% (± 4.5). That is one coder, with
+`topic`: ModernBERT-base fine-tuned on the whole text of 98,461 federal bills
+of the 101st Congress on (title + text, committee-referral sentences removed;
+bills over 8,192 tokens read in sections and the section probabilities
+averaged), then applied to every state bill (`replication/scripts/topics/`;
+`finetune_topics_long.py`, run `modernbert_full_s1`). State texts lose printed
+headers, sponsor lists, legends and staff digests before labeling. Federal test
+accuracy 93.5% (macro-F1 89.2%, 11,224 held-out bills). For state bills, the
+predicted topic falls within the policy areas of the bill's committees for
+68.1% of the 49,547 bills with committee data (federal ceiling of this check:
+69.7%) and within the legislature's own subject terms for 75.7% of 8,794 bills.
+On a hand-coded sample of 400 state bills (`measure_type` `bill` only;
+`documentation/topic_gold_sample/`) the topic is the coder's first choice for
+74.3% (± 5.0) and first or second for 81.5% (± 4.4). That is one coder, with
 130 first choices changed after an AI-assisted check against the coding guide;
-against the codes as first entered it is 56.4% (± 5.6). No second person coded
-the sample, so there is no measure of intercoder agreement; read 73.9% with that in mind. Learning curve (1,000 to
-98,461 training bills) and drift over time (growing and fixed windows of
+against the codes as first entered it is 55.9% (± 5.6). No second person coded
+the sample, so there is no measure of intercoder agreement; read 74.3% with
+that in mind. Until Dataverse version 3.0 the topics came from RoBERTa-base
+reading the first 512 tokens (run `size_all_s1`: federal 92.6%, hand-coded
+sample 73.9%); the two models agree on 80.9% of state bills
+(`documentation/topic_model_comparison.md`). Learning curve (1,000 to 98,461
+training bills, RoBERTa) and drift over time (growing and fixed windows of
 Congresses): `documentation/topic_model_report.md`. Model training: CSU TIDE
 cluster (NSF award 2346701), National Research Platform (NSF awards
 CNS-1730158, ACI-1540112, ACI-1541349, OAC-1826967, OAC-2112167, CNS-2100237,

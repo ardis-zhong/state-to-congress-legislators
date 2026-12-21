@@ -673,9 +673,10 @@ def build_table5():
 
 
 STATE_PASSED = ("legiscan_bill_passed.csv", "archive_bill_passed.csv")   # legiscan_passed.py, archive_passed.py
-# Topic labels: the final model (topic_runs.csv run size_all_s1, all federal bills from the 101st Congress) applied to every
-# state bill by replication/scripts/topics/finetune_topics.py (decisions log 47-55)
-STATE_TOPICS = os.path.join("topic_runs_out", "size_all_s1", "state_predictions.csv.gz")
+# Topic labels: ModernBERT-base fine-tuned on the whole text of every federal bill from the 101st Congress (run
+# modernbert_full_s1, replication/scripts/topics/finetune_topics_long.py), applied to every state bill (decisions log 70, 73, 74;
+# Ardis 2026-12-21 chose it over the 512-token RoBERTa run size_all_s1, which labeled Table 6 until then)
+STATE_TOPICS = os.path.join("topic_runs_out", "modernbert_full_s1", "state_predictions.csv.gz")
 # bill / constitutional_amendment / joint, concurrent, simple resolution / memorial (Ardis 2026-12-07: keep every measure,
 # add a type column); replication/scripts/state/measure_type.py
 STATE_MEASURE_TYPES = os.path.join("replication", "data", "processed", "state_measure_types.csv")
