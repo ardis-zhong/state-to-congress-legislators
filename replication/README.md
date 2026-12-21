@@ -96,24 +96,31 @@ python3 replication/scripts/state/passage_fetch.py         # bill-status pages f
 python3 replication/scripts/state/archive_passed.py        # Table 6 passed, archive bills (saved files + passage_cache/)
 ```
 
-**3b. Table 6 topic classifier (RoBERTa; training on a GPU)**
+**3b. Table 6 topic classifier (training on a GPU)**
 
 ```
 python3 replication/scripts/topics/build_topic_data.py      # model inputs into topics_data/ (committee references stripped)
 python3 replication/scripts/topics/topic_proxies.py         # committee / subject-term / CA-heading evidence (keyword crosswalk)
 python3 replication/scripts/topics/draw_gold_sample.py      # 400-bill hand-coding sample (documentation/topic_gold_sample/)
-python3 replication/scripts/topics/make_topic_runs.py       # the 29 runs: training-set size, time, and fixed-size time windows
 pip install -r replication/scripts/topics/requirements_topics.txt          # on the GPU machine
-bash replication/scripts/topics/run_all_topics.sh all       # every run on one GPU (check = smoke test; <run_id> = one run)
-python3 replication/scripts/topics/evaluate_topics.py       # learning curves, calibration, estimated + gold accuracy
 ```
 
-A full-text model is being tested as a possible replacement for the final labels (Table 6 still uses RoBERTa, which reads
-the first 512 tokens of a bill; ModernBERT reads 8,192, and longer bills are read in sections):
+The labels in Table 6 (from Dataverse version 3.0): ModernBERT-base reading each bill's whole text (8,192 tokens; longer
+bills in sections), run `modernbert_full_s1` (~5 h on one L40 GPU):
 
 ```
 python3 replication/scripts/topics/build_topic_fulltext.py  # uncut model inputs into topics_data/
 bash replication/scripts/topics/run_modernbert.sh all       # on the GPU machine (check = smoke test; time = estimate)
+```
+
+How much fine-tuning is needed and drift over time: 29 RoBERTa-base runs reading the first 512 tokens (run `size_all_s1`,
+all training bills, labeled Table 6 in version 2.0), then the comparison of the two models:
+
+```
+python3 replication/scripts/topics/make_topic_runs.py       # the 29 runs: training-set size, time, and fixed-size time windows
+bash replication/scripts/topics/run_all_topics.sh all       # every run on one GPU (check = smoke test; <run_id> = one run)
+python3 replication/scripts/topics/evaluate_topics.py       # learning curves, calibration, estimated + gold accuracy
+python3 replication/scripts/topics/compare_topic_models.py  # RoBERTa vs ModernBERT: federal test, state checks, gold sample
 ```
 
 Labels are the 33 current Congress.gov policy areas (Table 7). `topic_keyword_crosswalk.csv` maps committee names and
@@ -142,5 +149,5 @@ Check each script's own header for options before running it.
 | 3. Effectiveness scores | step 1b (Center for Effective Lawmaking LES and SLES) |
 | 4. State bill text | step 3 |
 | 5. Federal bill text | step 2 (bill-text fetch) |
-| 6. State bill topics | step 3 (`passed`) and step 3b (`topic`, RoBERTa predictions) |
+| 6. State bill topics | step 3 (`passed`) and step 3b (`topic`, ModernBERT predictions) |
 | 7. Federal bill topics | step 2 (all federal steps except the bill-text fetch) |

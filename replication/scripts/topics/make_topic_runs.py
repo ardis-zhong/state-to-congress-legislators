@@ -4,7 +4,8 @@ Writes replication/data/reference/topic_runs.csv: the runs of the Table 6 expand
 fine-tuning run of finetune_topics.py).
 
   size  training-set size N = 1,000, 2,000, 5,000, 10,000, 20,000 (3 seeds each), 50,000 (2 seeds) and all
-        (1 seed), from Congresses 101 on (1989, when every bill has text): how much fine-tuning the labels need. size_all_s1 is the model that labels Table 6.
+        (1 seed), from Congresses 101 on (1989, when every bill has text): how much fine-tuning the labels need. size_all_s1 labeled Table 6 through Dataverse
+        version 2.0; from 3.0 Table 6 uses ModernBERT (finetune_topics_long.py).
   time  train on Congresses 101..T (1989 on, the first Congress whose bills all have text) for T = 102, 106, 110, 114,
         116; test on Congresses T+1..T+2: does an older training window carry to later Congresses?
   time_fixed  the same five windows, each trained on a random 9,500 bills from Congresses 101..T, so that the number of

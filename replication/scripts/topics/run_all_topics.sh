@@ -26,7 +26,7 @@ finished() {
 run() {
   if finished "$1"; then echo "skip $1 (finished)"; return 0; fi
   echo "=== $1  $(date)"
-  if [ "$1" = "size_all_s1" ]; then python3 -u "$FT" --run-id "$1" --save-model    # the model that labels Table 6
+  if [ "$1" = "size_all_s1" ]; then python3 -u "$FT" --run-id "$1" --save-model    # labeled Table 6 through Dataverse 2.0 (now ModernBERT)
   else python3 -u "$FT" --run-id "$1"; fi
 }
 

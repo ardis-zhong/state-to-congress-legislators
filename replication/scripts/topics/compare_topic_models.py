@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compare the two candidate Table 6 models on the same bills:
-  A = RoBERTa-base, 512 tokens (size_all_s1, the model behind Table 6 so far)
+  A = RoBERTa-base, 512 tokens (size_all_s1, the model behind Table 6 through Dataverse version 2.0)
   B = ModernBERT-base, whole bill (modernbert_full_s1, finetune_topics_long.py)
 
   1. federal test bills (true Congress.gov labels): accuracy, macro-F1, bill-by-bill comparison, by bill length, by topic
@@ -81,8 +81,9 @@ def main():
 
     # 1 federal
     L += ["# Table 6 model comparison: RoBERTa vs ModernBERT", "",
-          f"A = {NAMES[A]}, the model behind Table 6 so far. B = {NAMES[B]}: bills longer than 8,192 tokens are read in "
-          "sections and the section probabilities averaged. Same training bills, split, labels and settings.", "",
+          f"A = {NAMES[A]}, the model behind Table 6 through Dataverse version 2.0. B = {NAMES[B]}: bills longer than 8,192 tokens are read in "
+          "sections and the section probabilities averaged; it labels Table 6 from Dataverse version 3.0 (chosen 2026-12-21). "
+          "Same training bills, split, labels and settings.", "",
           "Bill-by-bill: bills only A gets right vs only B; p = exact two-sided McNemar test (the chance of a split at "
           "least this uneven if the models were equally accurate).", "",
           f"## 1. Federal test bills (n = {len(fa):,}; true Congress.gov labels)", "",

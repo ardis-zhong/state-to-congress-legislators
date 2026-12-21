@@ -1,6 +1,6 @@
 # Table 6 model comparison: RoBERTa vs ModernBERT
 
-A = RoBERTa (512 tokens), the model behind Table 6 so far. B = ModernBERT (whole bill): bills longer than 8,192 tokens are read in sections and the section probabilities averaged. Same training bills, split, labels and settings.
+A = RoBERTa (512 tokens), the model behind Table 6 through Dataverse version 2.0. B = ModernBERT (whole bill): bills longer than 8,192 tokens are read in sections and the section probabilities averaged; it labels Table 6 from Dataverse version 3.0 (chosen 2026-12-21). Same training bills, split, labels and settings.
 
 Bill-by-bill: bills only A gets right vs only B; p = exact two-sided McNemar test (the chance of a split at least this uneven if the models were equally accurate).
 

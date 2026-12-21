@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Fine-tune ModernBERT on Congress.gov policy areas using the FULL text of each federal bill, then label every state bill
-from its full text. One run: the candidate final model for Table 6 (the size and time windows stay with RoBERTa,
+from its full text. One run: the model that labels Table 6 from Dataverse version 3.0 (chosen 2026-12-21 over the
+512-token RoBERTa run size_all_s1 after compare_topic_models.py; the size and time windows stay with RoBERTa,
 finetune_topics.py).
 
 Why another model: RoBERTa reads 512 tokens, so most bills were labeled from their opening. ModernBERT-base reads 8,192.
