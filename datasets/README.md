@@ -57,7 +57,8 @@ from the Office of the House Historian's official lists; everyone else is
 One row per score. `bioguide_id`, `name`,
 `session` (federal: Congress number, e.g. `117`; state: the two-year term as
 CEL labels it, e.g. `2019-2020`), `year` (first calendar year of the
-session), `les` (the score), `level` (`Federal` or `State`), `chamber`
+session, e.g. `2021` for the 117th Congress; CEL's own Senate file gives the
+election year, 2020), `les` (the score), `level` (`Federal` or `State`), `chamber`
 (`House`/`Senate` for federal scores, `Upper`/`Lower` for state scores).
 
 Source: Center for Effective Lawmaking (thelawmakers.org).
@@ -564,7 +565,7 @@ One row per bill or resolution sponsored (amendments excluded: Congress.gov
 gives them no title or topic). `bioguide_id`, `name`,
 `bill_id` (Congress-type-number, e.g. `117-HR-1234`), `bill_name` (title),
 `congress`, `year` (year introduced), `topic` (Congress.gov policy area; blank
-for 800 items with none and for all 1969–1972 bills; some 93rd–95th Congress
+for 828 items with none and for all 1969–1972 bills; some 93rd–95th Congress
 items use older subject terms), `passed` (`Yes` if it became law, including
 over a veto; for simple resolutions, if agreed to; for concurrent resolutions,
 if agreed to by the second chamber), `source` (`Congress.gov` or
@@ -597,7 +598,7 @@ record (its 104th Congress H. Con. Res. 19 is an enrollment correction; the
 real H. Con. Res. 19 died in subcommittee).
 
 Covers every Congress each person sponsored legislation in (91st Congress,
-1969, on). Source: Congress.gov API, fetched 2026-08 to 2026-10, from the 93rd
+1969, on). Source: Congress.gov API, fetched 2026-08 to 2026-11, from the 93rd
 Congress (1973); Congress.gov lists no sponsored legislation before that, so
 the 91st–92nd Congresses (1969–1972) come from the Congressional Bills Project
 (E. Scott Adler and John Wilkerson, distributed by the Comparative Agendas

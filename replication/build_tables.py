@@ -176,7 +176,8 @@ def build_table3():
         les = pd.read_stata(path)
         les = les[les.bioguide_id.isin(people)]
         for r in les.itertuples():
-            rows.append([r.bioguide_id, people[r.bioguide_id], str(int(r.congress)), int(r.year),
+            rows.append([r.bioguide_id, people[r.bioguide_id], str(int(r.congress)),
+                         1787 + 2 * int(r.congress),  # not CEL's year: its Senate file uses the election year
                          None if pd.isna(r.lesclassic) else round(float(r.lesclassic), 6), "Federal", chamber])
 
     sles = pd.read_stata(CEL_STATES)

@@ -186,6 +186,10 @@ def main():
             report(n, "scores are numbers >= 0", int((les.isna() | (les < 0)).sum()), len(df))
             fed = df[df.level == "Federal"]
             bad = []
+            first = 1787 + 2 * pd.to_numeric(fed.session)
+            off = fed[pd.to_numeric(fed.year) != first]
+            report(n, "federal year = first year of the Congress", len(off), len(fed),
+                   [f"{r.bioguide_id} {r.session} {r.year}" for r in off.head().itertuples()])
             for r in fed.itertuples():
                 c = int(r.session)
                 lo, hi = datetime.date(1787 + 2 * c, 1, 3), datetime.date(1789 + 2 * c, 1, 3)

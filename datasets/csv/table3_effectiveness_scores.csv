@@ -3,9 +3,9 @@ A000009,James Abdnor,93,1973,0.10957,Federal,House
 A000009,James Abdnor,94,1975,0.185728,Federal,House
 A000009,James Abdnor,95,1977,0.428128,Federal,House
 A000009,James Abdnor,96,1979,0.312718,Federal,House
-A000009,James Abdnor,97,1980,1.033744,Federal,Senate
-A000009,James Abdnor,98,1982,1.177883,Federal,Senate
-A000009,James Abdnor,99,1984,0.956926,Federal,Senate
+A000009,James Abdnor,97,1981,1.033744,Federal,Senate
+A000009,James Abdnor,98,1983,1.177883,Federal,Senate
+A000009,James Abdnor,99,1985,0.956926,Federal,Senate
 A000014,Neil Abercrombie,99,1985,0.015369,Federal,House
 A000014,Neil Abercrombie,102,1991,1.095859,Federal,House
 A000014,Neil Abercrombie,103,1993,0.098157,Federal,House
@@ -38,16 +38,16 @@ A000076,Donald Albosta,98,1983,1.208723,Federal,House
 A000109,Wayne Allard,102,1991,0.125635,Federal,House
 A000109,Wayne Allard,103,1993,0.205716,Federal,House
 A000109,Wayne Allard,104,1995,2.513904,Federal,House
-A000109,Wayne Allard,105,1996,0.605661,Federal,Senate
-A000109,Wayne Allard,106,1998,1.366474,Federal,Senate
-A000109,Wayne Allard,107,2000,0.226989,Federal,Senate
-A000109,Wayne Allard,108,2002,0.630338,Federal,Senate
-A000109,Wayne Allard,109,2004,1.449941,Federal,Senate
-A000109,Wayne Allard,110,2006,0.53358,Federal,Senate
+A000109,Wayne Allard,105,1997,0.605661,Federal,Senate
+A000109,Wayne Allard,106,1999,1.366474,Federal,Senate
+A000109,Wayne Allard,107,2001,0.226989,Federal,Senate
+A000109,Wayne Allard,108,2003,0.630338,Federal,Senate
+A000109,Wayne Allard,109,2005,1.449941,Federal,Senate
+A000109,Wayne Allard,110,2007,0.53358,Federal,Senate
 A000121,George Allen,102,1991,0.33482,Federal,House
-A000121,George Allen,107,2000,0.450303,Federal,Senate
-A000121,George Allen,108,2002,1.480131,Federal,Senate
-A000121,George Allen,109,2004,0.785195,Federal,Senate
+A000121,George Allen,107,2001,0.450303,Federal,Senate
+A000121,George Allen,108,2003,1.480131,Federal,Senate
+A000121,George Allen,109,2005,0.785195,Federal,Senate
 A000189,Glenn M. Anderson,93,1973,0.446551,Federal,House
 A000189,Glenn M. Anderson,94,1975,2.598173,Federal,House
 A000189,Glenn M. Anderson,95,1977,5.253133,Federal,House
@@ -94,12 +94,12 @@ A000215,Bill Archer,106,1999,5.744656,Federal,House
 A000219,William L. Armstrong,93,1973,0.137054,Federal,House
 A000219,William L. Armstrong,94,1975,0.111208,Federal,House
 A000219,William L. Armstrong,95,1977,0.100875,Federal,House
-A000219,William L. Armstrong,96,1978,0.355242,Federal,Senate
-A000219,William L. Armstrong,97,1980,0.387931,Federal,Senate
-A000219,William L. Armstrong,98,1982,0.808252,Federal,Senate
-A000219,William L. Armstrong,99,1984,0.474444,Federal,Senate
-A000219,William L. Armstrong,100,1986,0.629305,Federal,Senate
-A000219,William L. Armstrong,101,1988,0.555083,Federal,Senate
+A000219,William L. Armstrong,96,1979,0.355242,Federal,Senate
+A000219,William L. Armstrong,97,1981,0.387931,Federal,Senate
+A000219,William L. Armstrong,98,1983,0.808252,Federal,Senate
+A000219,William L. Armstrong,99,1985,0.474444,Federal,Senate
+A000219,William L. Armstrong,100,1987,0.629305,Federal,Senate
+A000219,William L. Armstrong,101,1989,0.555083,Federal,Senate
 A000221,John Ashbrook,93,1973,0.171591,Federal,House
 A000221,John Ashbrook,94,1975,0.294643,Federal,House
 A000221,John Ashbrook,95,1977,0.316496,Federal,House
@@ -299,32 +299,32 @@ B000229,Herbert H. Bateman,105,1997,0.322221,Federal,House
 B000229,Herbert H. Bateman,106,1999,1.403882,Federal,House
 B000243,Max Baucus,94,1975,0.281203,Federal,House
 B000243,Max Baucus,95,1977,0.522698,Federal,House
-B000243,Max Baucus,96,1978,0.403794,Federal,Senate
-B000243,Max Baucus,97,1980,0.760185,Federal,Senate
-B000243,Max Baucus,98,1982,0.205866,Federal,Senate
-B000243,Max Baucus,99,1984,0.446586,Federal,Senate
-B000243,Max Baucus,100,1986,0.663185,Federal,Senate
-B000243,Max Baucus,101,1988,1.011611,Federal,Senate
-B000243,Max Baucus,102,1990,0.808659,Federal,Senate
-B000243,Max Baucus,103,1992,2.204755,Federal,Senate
-B000243,Max Baucus,104,1994,0.465605,Federal,Senate
-B000243,Max Baucus,105,1996,0.465295,Federal,Senate
-B000243,Max Baucus,106,1998,0.337695,Federal,Senate
-B000243,Max Baucus,107,2000,0.779185,Federal,Senate
-B000243,Max Baucus,108,2002,0.311847,Federal,Senate
-B000243,Max Baucus,109,2004,0.355611,Federal,Senate
-B000243,Max Baucus,110,2006,2.849026,Federal,Senate
-B000243,Max Baucus,111,2008,1.773775,Federal,Senate
-B000243,Max Baucus,112,2010,1.828916,Federal,Senate
-B000243,Max Baucus,113,2012,0.798858,Federal,Senate
+B000243,Max Baucus,96,1979,0.403794,Federal,Senate
+B000243,Max Baucus,97,1981,0.760185,Federal,Senate
+B000243,Max Baucus,98,1983,0.205866,Federal,Senate
+B000243,Max Baucus,99,1985,0.446586,Federal,Senate
+B000243,Max Baucus,100,1987,0.663185,Federal,Senate
+B000243,Max Baucus,101,1989,1.011611,Federal,Senate
+B000243,Max Baucus,102,1991,0.808659,Federal,Senate
+B000243,Max Baucus,103,1993,2.204755,Federal,Senate
+B000243,Max Baucus,104,1995,0.465605,Federal,Senate
+B000243,Max Baucus,105,1997,0.465295,Federal,Senate
+B000243,Max Baucus,106,1999,0.337695,Federal,Senate
+B000243,Max Baucus,107,2001,0.779185,Federal,Senate
+B000243,Max Baucus,108,2003,0.311847,Federal,Senate
+B000243,Max Baucus,109,2005,0.355611,Federal,Senate
+B000243,Max Baucus,110,2007,2.849026,Federal,Senate
+B000243,Max Baucus,111,2009,1.773775,Federal,Senate
+B000243,Max Baucus,112,2011,1.828916,Federal,Senate
+B000243,Max Baucus,113,2013,0.798858,Federal,Senate
 B000244,Robert Bauman,93,1973,0.062021,Federal,House
 B000244,Robert Bauman,94,1975,0.080253,Federal,House
 B000244,Robert Bauman,95,1977,0.683935,Federal,House
 B000244,Robert Bauman,96,1979,0.750523,Federal,House
-B000254,Birch Bayh,93,1972,1.120358,Federal,Senate
-B000254,Birch Bayh,94,1974,0.265788,Federal,Senate
-B000254,Birch Bayh,95,1976,1.460152,Federal,Senate
-B000254,Birch Bayh,96,1978,3.87507,Federal,Senate
+B000254,Birch Bayh,93,1973,1.120358,Federal,Senate
+B000254,Birch Bayh,94,1975,0.265788,Federal,Senate
+B000254,Birch Bayh,95,1977,1.460152,Federal,Senate
+B000254,Birch Bayh,96,1979,3.87507,Federal,Senate
 B000279,Edward Beard,94,1975,0.258273,Federal,House
 B000279,Edward Beard,95,1977,1.191877,Federal,House
 B000279,Edward Beard,96,1979,0.353997,Federal,House
@@ -350,10 +350,10 @@ B000318,Anthony Beilenson,101,1989,1.609693,Federal,House
 B000318,Anthony Beilenson,102,1991,0.081495,Federal,House
 B000318,Anthony Beilenson,103,1993,0.141015,Federal,House
 B000318,Anthony Beilenson,104,1995,0.076523,Federal,House
-B000351,Henry Bellmon,93,1972,0.960335,Federal,Senate
-B000351,Henry Bellmon,94,1974,0.35606,Federal,Senate
-B000351,Henry Bellmon,95,1976,0.702611,Federal,Senate
-B000351,Henry Bellmon,96,1978,0.263653,Federal,Senate
+B000351,Henry Bellmon,93,1973,0.960335,Federal,Senate
+B000351,Henry Bellmon,94,1975,0.35606,Federal,Senate
+B000351,Henry Bellmon,95,1977,0.702611,Federal,Senate
+B000351,Henry Bellmon,96,1979,0.263653,Federal,Senate
 B000363,Adam Benjamin Jr.,95,1977,0.152788,Federal,House
 B000363,Adam Benjamin Jr.,96,1979,1.252026,Federal,House
 B000363,Adam Benjamin Jr.,97,1981,2.744725,Federal,House
@@ -489,14 +489,14 @@ B000619,David Bonior,104,1995,0.019131,Federal,House
 B000619,David Bonior,105,1997,0.054242,Federal,House
 B000619,David Bonior,106,1999,0.270534,Federal,House
 B000619,David Bonior,107,2001,0.13422,Federal,House
-B000639,David Boren,96,1978,0.131177,Federal,Senate
-B000639,David Boren,97,1980,0.378168,Federal,Senate
-B000639,David Boren,98,1982,0.436929,Federal,Senate
-B000639,David Boren,99,1984,0.345282,Federal,Senate
-B000639,David Boren,100,1986,1.081442,Federal,Senate
-B000639,David Boren,101,1988,0.793061,Federal,Senate
-B000639,David Boren,102,1990,0.782511,Federal,Senate
-B000639,David Boren,103,1992,0.969631,Federal,Senate
+B000639,David Boren,96,1979,0.131177,Federal,Senate
+B000639,David Boren,97,1981,0.378168,Federal,Senate
+B000639,David Boren,98,1983,0.436929,Federal,Senate
+B000639,David Boren,99,1985,0.345282,Federal,Senate
+B000639,David Boren,100,1987,1.081442,Federal,Senate
+B000639,David Boren,101,1989,0.793061,Federal,Senate
+B000639,David Boren,102,1991,0.782511,Federal,Senate
+B000639,David Boren,103,1993,0.969631,Federal,Senate
 B000644,Robert Borski,98,1983,0.030015,Federal,House
 B000644,Robert Borski,99,1985,0.033812,Federal,House
 B000644,Robert Borski,100,1987,0.101008,Federal,House
@@ -639,9 +639,9 @@ B000919,Hank Brown,98,1983,0.87616,Federal,House
 B000919,Hank Brown,99,1985,0.409497,Federal,House
 B000919,Hank Brown,100,1987,0.313629,Federal,House
 B000919,Hank Brown,101,1989,0.638123,Federal,House
-B000919,Hank Brown,102,1990,0.702014,Federal,Senate
-B000919,Hank Brown,103,1992,0.271251,Federal,Senate
-B000919,Hank Brown,104,1994,1.250353,Federal,Senate
+B000919,Hank Brown,102,1991,0.702014,Federal,Senate
+B000919,Hank Brown,103,1993,0.271251,Federal,Senate
+B000919,Hank Brown,104,1995,1.250353,Federal,Senate
 B000944,Sherrod Brown,103,1993,0.09401,Federal,House
 B000944,Sherrod Brown,104,1995,0.133915,Federal,House
 B000944,Sherrod Brown,105,1997,0.054242,Federal,House
@@ -649,25 +649,25 @@ B000944,Sherrod Brown,106,1999,0.761371,Federal,House
 B000944,Sherrod Brown,107,2001,1.714937,Federal,House
 B000944,Sherrod Brown,108,2003,0.59447,Federal,House
 B000944,Sherrod Brown,109,2005,0.266324,Federal,House
-B000944,Sherrod Brown,110,2006,0.973583,Federal,Senate
-B000944,Sherrod Brown,111,2008,1.055833,Federal,Senate
-B000944,Sherrod Brown,112,2010,1.672391,Federal,Senate
-B000944,Sherrod Brown,113,2012,1.729419,Federal,Senate
-B000944,Sherrod Brown,114,2014,0.554288,Federal,Senate
-B000944,Sherrod Brown,115,2016,0.537379,Federal,Senate
-B000944,Sherrod Brown,116,2018,0.909487,Federal,Senate
-B000944,Sherrod Brown,117,2020,1.389374,Federal,Senate
-B000944,Sherrod Brown,118,2022,1.107719,Federal,Senate
+B000944,Sherrod Brown,110,2007,0.973583,Federal,Senate
+B000944,Sherrod Brown,111,2009,1.055833,Federal,Senate
+B000944,Sherrod Brown,112,2011,1.672391,Federal,Senate
+B000944,Sherrod Brown,113,2013,1.729419,Federal,Senate
+B000944,Sherrod Brown,114,2015,0.554288,Federal,Senate
+B000944,Sherrod Brown,115,2017,0.537379,Federal,Senate
+B000944,Sherrod Brown,116,2019,0.909487,Federal,Senate
+B000944,Sherrod Brown,117,2021,1.389374,Federal,Senate
+B000944,Sherrod Brown,118,2023,1.107719,Federal,Senate
 B000971,Terry L. Bruce,99,1985,0.148482,Federal,House
 B000971,Terry L. Bruce,100,1987,0.623004,Federal,House
 B000971,Terry L. Bruce,101,1989,2.255333,Federal,House
 B000971,Terry L. Bruce,102,1991,0.20713,Federal,House
-B000993,Richard Bryan,101,1988,1.18682,Federal,Senate
-B000993,Richard Bryan,102,1990,0.909169,Federal,Senate
-B000993,Richard Bryan,103,1992,0.863001,Federal,Senate
-B000993,Richard Bryan,104,1994,0.168392,Federal,Senate
-B000993,Richard Bryan,105,1996,0.127834,Federal,Senate
-B000993,Richard Bryan,106,1998,0.487523,Federal,Senate
+B000993,Richard Bryan,101,1989,1.18682,Federal,Senate
+B000993,Richard Bryan,102,1991,0.909169,Federal,Senate
+B000993,Richard Bryan,103,1993,0.863001,Federal,Senate
+B000993,Richard Bryan,104,1995,0.168392,Federal,Senate
+B000993,Richard Bryan,105,1997,0.127834,Federal,Senate
+B000993,Richard Bryan,106,1999,0.487523,Federal,Senate
 B000997,John Bryant,98,1983,1.080416,Federal,House
 B000997,John Bryant,99,1985,2.121096,Federal,House
 B000997,John Bryant,100,1987,1.236747,Federal,House
@@ -685,12 +685,12 @@ B001066,Jim Bunning,102,1991,0.528381,Federal,House
 B001066,Jim Bunning,103,1993,0.395763,Federal,House
 B001066,Jim Bunning,104,1995,2.792368,Federal,House
 B001066,Jim Bunning,105,1997,1.324146,Federal,House
-B001066,Jim Bunning,106,1998,0.078179,Federal,Senate
-B001066,Jim Bunning,107,2000,0.081467,Federal,Senate
-B001066,Jim Bunning,108,2002,1.18812,Federal,Senate
-B001066,Jim Bunning,109,2004,0.163588,Federal,Senate
-B001066,Jim Bunning,110,2006,0.22786,Federal,Senate
-B001066,Jim Bunning,111,2008,0.167085,Federal,Senate
+B001066,Jim Bunning,106,1999,0.078179,Federal,Senate
+B001066,Jim Bunning,107,2001,0.081467,Federal,Senate
+B001066,Jim Bunning,108,2003,1.18812,Federal,Senate
+B001066,Jim Bunning,109,2005,0.163588,Federal,Senate
+B001066,Jim Bunning,110,2007,0.22786,Federal,Senate
+B001066,Jim Bunning,111,2009,0.167085,Federal,Senate
 B001080,Clair Burgener,93,1973,0.137054,Federal,House
 B001080,Clair Burgener,94,1975,0.264323,Federal,House
 B001080,Clair Burgener,95,1977,0.218357,Federal,House
@@ -733,30 +733,30 @@ B001182,M. Caldwell Butler,94,1975,0.018344,Federal,House
 B001182,M. Caldwell Butler,95,1977,0.156571,Federal,House
 B001182,M. Caldwell Butler,96,1979,0.07339,Federal,House
 B001182,M. Caldwell Butler,97,1981,0.518858,Federal,House
-B001209,Harry F. Byrd Jr.,93,1972,0.169563,Federal,Senate
-B001209,Harry F. Byrd Jr.,94,1974,0.49538,Federal,Senate
-B001209,Harry F. Byrd Jr.,95,1976,0.022255,Federal,Senate
-B001209,Harry F. Byrd Jr.,96,1978,0.116458,Federal,Senate
-B001209,Harry F. Byrd Jr.,97,1980,0.079431,Federal,Senate
-B001210,Robert Byrd,93,1972,0.822795,Federal,Senate
-B001210,Robert Byrd,94,1974,0.262931,Federal,Senate
-B001210,Robert Byrd,95,1976,0.967581,Federal,Senate
-B001210,Robert Byrd,96,1978,0.183284,Federal,Senate
-B001210,Robert Byrd,97,1980,0.526952,Federal,Senate
-B001210,Robert Byrd,98,1982,0.387268,Federal,Senate
-B001210,Robert Byrd,99,1984,0.247107,Federal,Senate
-B001210,Robert Byrd,100,1986,0.64767,Federal,Senate
-B001210,Robert Byrd,101,1988,0.389966,Federal,Senate
-B001210,Robert Byrd,102,1990,0.270293,Federal,Senate
-B001210,Robert Byrd,103,1992,0.179983,Federal,Senate
-B001210,Robert Byrd,104,1994,0.153976,Federal,Senate
-B001210,Robert Byrd,105,1996,0.050714,Federal,Senate
-B001210,Robert Byrd,106,1998,0.227166,Federal,Senate
-B001210,Robert Byrd,107,2000,0.625242,Federal,Senate
-B001210,Robert Byrd,108,2002,0.357085,Federal,Senate
-B001210,Robert Byrd,109,2004,0.169792,Federal,Senate
-B001210,Robert Byrd,110,2006,0.365758,Federal,Senate
-B001210,Robert Byrd,111,2008,0.181883,Federal,Senate
+B001209,Harry F. Byrd Jr.,93,1973,0.169563,Federal,Senate
+B001209,Harry F. Byrd Jr.,94,1975,0.49538,Federal,Senate
+B001209,Harry F. Byrd Jr.,95,1977,0.022255,Federal,Senate
+B001209,Harry F. Byrd Jr.,96,1979,0.116458,Federal,Senate
+B001209,Harry F. Byrd Jr.,97,1981,0.079431,Federal,Senate
+B001210,Robert Byrd,93,1973,0.822795,Federal,Senate
+B001210,Robert Byrd,94,1975,0.262931,Federal,Senate
+B001210,Robert Byrd,95,1977,0.967581,Federal,Senate
+B001210,Robert Byrd,96,1979,0.183284,Federal,Senate
+B001210,Robert Byrd,97,1981,0.526952,Federal,Senate
+B001210,Robert Byrd,98,1983,0.387268,Federal,Senate
+B001210,Robert Byrd,99,1985,0.247107,Federal,Senate
+B001210,Robert Byrd,100,1987,0.64767,Federal,Senate
+B001210,Robert Byrd,101,1989,0.389966,Federal,Senate
+B001210,Robert Byrd,102,1991,0.270293,Federal,Senate
+B001210,Robert Byrd,103,1993,0.179983,Federal,Senate
+B001210,Robert Byrd,104,1995,0.153976,Federal,Senate
+B001210,Robert Byrd,105,1997,0.050714,Federal,Senate
+B001210,Robert Byrd,106,1999,0.227166,Federal,Senate
+B001210,Robert Byrd,107,2001,0.625242,Federal,Senate
+B001210,Robert Byrd,108,2003,0.357085,Federal,Senate
+B001210,Robert Byrd,109,2005,0.169792,Federal,Senate
+B001210,Robert Byrd,110,2007,0.365758,Federal,Senate
+B001210,Robert Byrd,111,2009,0.181883,Federal,Senate
 B001213,Leslie Byrne,103,1993,0.509997,Federal,House
 B001213,Leslie Byrne,2000-2001,2000,0.508607,State,Upper
 B001213,Leslie Byrne,2002-2003,2002,0.524302,State,Upper
@@ -775,12 +775,12 @@ B001230,Tammy Baldwin,109,2005,0.400732,Federal,House
 B001230,Tammy Baldwin,110,2007,2.216988,Federal,House
 B001230,Tammy Baldwin,111,2009,2.08669,Federal,House
 B001230,Tammy Baldwin,112,2011,0.60586,Federal,House
-B001230,Tammy Baldwin,113,2012,0.2344,Federal,Senate
-B001230,Tammy Baldwin,114,2014,0.66819,Federal,Senate
-B001230,Tammy Baldwin,115,2016,1.078051,Federal,Senate
-B001230,Tammy Baldwin,116,2018,1.008358,Federal,Senate
-B001230,Tammy Baldwin,117,2020,0.417745,Federal,Senate
-B001230,Tammy Baldwin,118,2022,0.926733,Federal,Senate
+B001230,Tammy Baldwin,113,2013,0.2344,Federal,Senate
+B001230,Tammy Baldwin,114,2015,0.66819,Federal,Senate
+B001230,Tammy Baldwin,115,2017,1.078051,Federal,Senate
+B001230,Tammy Baldwin,116,2019,1.008358,Federal,Senate
+B001230,Tammy Baldwin,117,2021,0.417745,Federal,Senate
+B001230,Tammy Baldwin,118,2023,0.926733,Federal,Senate
 B001231,Shelley Berkley,106,1999,0.095611,Federal,House
 B001231,Shelley Berkley,107,2001,0.093642,Federal,House
 B001231,Shelley Berkley,108,2003,0.13282,Federal,House
@@ -841,9 +841,9 @@ B001243,Marsha Blackburn,112,2011,0.228157,Federal,House
 B001243,Marsha Blackburn,113,2013,0.928341,Federal,House
 B001243,Marsha Blackburn,114,2015,1.230823,Federal,House
 B001243,Marsha Blackburn,115,2017,1.564826,Federal,House
-B001243,Marsha Blackburn,116,2018,0.519378,Federal,Senate
-B001243,Marsha Blackburn,117,2020,0.579883,Federal,Senate
-B001243,Marsha Blackburn,118,2022,0.898411,Federal,Senate
+B001243,Marsha Blackburn,116,2019,0.519378,Federal,Senate
+B001243,Marsha Blackburn,117,2021,0.579883,Federal,Senate
+B001243,Marsha Blackburn,118,2023,0.898411,Federal,Senate
 B001246,Jeb Bradley,1991-1992,1991,1.315522,State,Lower
 B001246,Jeb Bradley,1993-1994,1993,5.008087,State,Lower
 B001246,Jeb Bradley,1995-1996,1995,4.85252,State,Lower
@@ -903,16 +903,16 @@ B001257,Gus Bilirakis,117,2021,1.50875,Federal,House
 B001257,Gus Bilirakis,118,2023,3.202394,Federal,House
 B001261,John Barrasso,2003-2004,2003,0.0,State,Upper
 B001261,John Barrasso,2005-2006,2005,0.426427,State,Upper
-B001261,John Barrasso,110,2006,0.138244,Federal,Senate
+B001261,John Barrasso,110,2007,0.138244,Federal,Senate
 B001261,John Barrasso,2007-2008,2007,1.402145,State,Upper
-B001261,John Barrasso,111,2008,0.34886,Federal,Senate
-B001261,John Barrasso,112,2010,0.445731,Federal,Senate
-B001261,John Barrasso,113,2012,1.312637,Federal,Senate
-B001261,John Barrasso,114,2014,1.698054,Federal,Senate
-B001261,John Barrasso,115,2016,1.514417,Federal,Senate
-B001261,John Barrasso,116,2018,1.468715,Federal,Senate
-B001261,John Barrasso,117,2020,0.736205,Federal,Senate
-B001261,John Barrasso,118,2022,1.284477,Federal,Senate
+B001261,John Barrasso,111,2009,0.34886,Federal,Senate
+B001261,John Barrasso,112,2011,0.445731,Federal,Senate
+B001261,John Barrasso,113,2013,1.312637,Federal,Senate
+B001261,John Barrasso,114,2015,1.698054,Federal,Senate
+B001261,John Barrasso,115,2017,1.514417,Federal,Senate
+B001261,John Barrasso,116,2019,1.468715,Federal,Senate
+B001261,John Barrasso,117,2021,0.736205,Federal,Senate
+B001261,John Barrasso,118,2023,1.284477,Federal,Senate
 B001263,John Boccieri,2001-2002,2001,0.209798,State,Lower
 B001263,John Boccieri,2003-2004,2003,0.307055,State,Lower
 B001263,John Boccieri,2005-2006,2005,1.156464,State,Lower
@@ -920,9 +920,9 @@ B001263,John Boccieri,2007-2008,2007,0.262768,State,Upper
 B001263,John Boccieri,111,2009,0.866851,Federal,House
 B001263,John Boccieri,2015-2016,2015,0.162849,State,Lower
 B001263,John Boccieri,2017-2018,2017,0.301175,State,Lower
-B001268,Scott Brown,111,2008,0.067842,Federal,Senate
+B001268,Scott Brown,111,2009,0.067842,Federal,Senate
 B001268,Scott Brown,2009-2010,2009,0.198212,State,Upper
-B001268,Scott Brown,112,2010,1.341248,Federal,Senate
+B001268,Scott Brown,112,2011,1.341248,Federal,Senate
 B001270,Karen Bass,2005-2006,2005,0.98692,State,Lower
 B001270,Karen Bass,2007-2008,2007,1.493041,State,Lower
 B001270,Karen Bass,2009-2010,2009,1.20008,State,Lower
@@ -956,13 +956,13 @@ B001274,Mo Brooks,114,2015,0.109857,Federal,House
 B001274,Mo Brooks,115,2017,0.467817,Federal,House
 B001274,Mo Brooks,116,2019,0.089461,Federal,House
 B001274,Mo Brooks,117,2021,0.131979,Federal,House
-B001277,Richard Blumenthal,112,2010,0.949402,Federal,Senate
-B001277,Richard Blumenthal,113,2012,0.763711,Federal,Senate
-B001277,Richard Blumenthal,114,2014,0.557166,Federal,Senate
-B001277,Richard Blumenthal,115,2016,0.545423,Federal,Senate
-B001277,Richard Blumenthal,116,2018,0.835205,Federal,Senate
-B001277,Richard Blumenthal,117,2020,0.943943,Federal,Senate
-B001277,Richard Blumenthal,118,2022,0.781916,Federal,Senate
+B001277,Richard Blumenthal,112,2011,0.949402,Federal,Senate
+B001277,Richard Blumenthal,113,2013,0.763711,Federal,Senate
+B001277,Richard Blumenthal,114,2015,0.557166,Federal,Senate
+B001277,Richard Blumenthal,115,2017,0.545423,Federal,Senate
+B001277,Richard Blumenthal,116,2019,0.835205,Federal,Senate
+B001277,Richard Blumenthal,117,2021,0.943943,Federal,Senate
+B001277,Richard Blumenthal,118,2023,0.781916,Federal,Senate
 B001278,Suzanne Bonamici,2007-2008,2007,0.390061,State,Lower
 B001278,Suzanne Bonamici,2009-2010,2009,2.237974,State,Upper
 B001278,Suzanne Bonamici,112,2011,0.107368,Federal,House
@@ -1085,9 +1085,9 @@ B001309,Tim Burchett,117,2021,0.386835,Federal,House
 B001309,Tim Burchett,118,2023,0.878938,Federal,House
 B001310,Mike Braun,2015-2016,2015,0.556677,State,Lower
 B001310,Mike Braun,2017-2018,2017,0.508686,State,Lower
-B001310,Mike Braun,116,2018,1.056413,Federal,Senate
-B001310,Mike Braun,117,2020,1.404941,Federal,Senate
-B001310,Mike Braun,118,2022,2.037399,Federal,Senate
+B001310,Mike Braun,116,2019,1.056413,Federal,Senate
+B001310,Mike Braun,117,2021,1.404941,Federal,Senate
+B001310,Mike Braun,118,2023,2.037399,Federal,Senate
 B001311,Dan Bishop,2015-2016,2015,1.416924,State,Lower
 B001311,Dan Bishop,2017-2018,2017,0.672937,State,Upper
 B001311,Dan Bishop,116,2019,0.540376,Federal,House
@@ -1157,12 +1157,12 @@ C000071,Dave Camp,113,2013,7.917977,Federal,House
 C000077,Ben Nighthorse Campbell,100,1987,1.157533,Federal,House
 C000077,Ben Nighthorse Campbell,101,1989,0.924136,Federal,House
 C000077,Ben Nighthorse Campbell,102,1991,2.022551,Federal,House
-C000077,Ben Nighthorse Campbell,103,1992,0.684845,Federal,Senate
-C000077,Ben Nighthorse Campbell,104,1994,0.546544,Federal,Senate
-C000077,Ben Nighthorse Campbell,105,1996,3.993352,Federal,Senate
-C000077,Ben Nighthorse Campbell,106,1998,4.731163,Federal,Senate
-C000077,Ben Nighthorse Campbell,107,2000,4.650811,Federal,Senate
-C000077,Ben Nighthorse Campbell,108,2002,4.118094,Federal,Senate
+C000077,Ben Nighthorse Campbell,103,1993,0.684845,Federal,Senate
+C000077,Ben Nighthorse Campbell,104,1995,0.546544,Federal,Senate
+C000077,Ben Nighthorse Campbell,105,1997,3.993352,Federal,Senate
+C000077,Ben Nighthorse Campbell,106,1999,4.731163,Federal,Senate
+C000077,Ben Nighthorse Campbell,107,2001,4.650811,Federal,Senate
+C000077,Ben Nighthorse Campbell,108,2003,4.118094,Federal,Senate
 C000079,Carroll Campbell Jr.,96,1979,0.045329,Federal,House
 C000079,Carroll Campbell Jr.,97,1981,0.445132,Federal,House
 C000079,Carroll Campbell Jr.,98,1983,0.268568,Federal,House
@@ -1180,18 +1180,18 @@ C000107,Charles Canady,105,1997,1.561872,Federal,House
 C000107,Charles Canady,106,1999,2.119138,Federal,House
 C000127,Maria Cantwell,1991-1992,1991,0.72935,State,Lower
 C000127,Maria Cantwell,103,1993,0.237053,Federal,House
-C000127,Maria Cantwell,107,2000,0.485449,Federal,Senate
-C000127,Maria Cantwell,108,2002,0.645894,Federal,Senate
-C000127,Maria Cantwell,109,2004,0.973016,Federal,Senate
-C000127,Maria Cantwell,110,2006,0.913035,Federal,Senate
-C000127,Maria Cantwell,111,2008,1.641469,Federal,Senate
-C000127,Maria Cantwell,112,2010,0.97321,Federal,Senate
-C000127,Maria Cantwell,113,2012,0.640829,Federal,Senate
-C000127,Maria Cantwell,114,2014,1.25993,Federal,Senate
-C000127,Maria Cantwell,115,2016,1.082403,Federal,Senate
-C000127,Maria Cantwell,116,2018,1.08859,Federal,Senate
-C000127,Maria Cantwell,117,2020,1.225056,Federal,Senate
-C000127,Maria Cantwell,118,2022,1.663584,Federal,Senate
+C000127,Maria Cantwell,107,2001,0.485449,Federal,Senate
+C000127,Maria Cantwell,108,2003,0.645894,Federal,Senate
+C000127,Maria Cantwell,109,2005,0.973016,Federal,Senate
+C000127,Maria Cantwell,110,2007,0.913035,Federal,Senate
+C000127,Maria Cantwell,111,2009,1.641469,Federal,Senate
+C000127,Maria Cantwell,112,2011,0.97321,Federal,Senate
+C000127,Maria Cantwell,113,2013,0.640829,Federal,Senate
+C000127,Maria Cantwell,114,2015,1.25993,Federal,Senate
+C000127,Maria Cantwell,115,2017,1.082403,Federal,Senate
+C000127,Maria Cantwell,116,2019,1.08859,Federal,Senate
+C000127,Maria Cantwell,117,2021,1.225056,Federal,Senate
+C000127,Maria Cantwell,118,2023,1.663584,Federal,Senate
 C000141,Ben Cardin,100,1987,0.48151,Federal,House
 C000141,Ben Cardin,101,1989,0.25909,Federal,House
 C000141,Ben Cardin,102,1991,0.820398,Federal,House
@@ -1202,15 +1202,15 @@ C000141,Ben Cardin,106,1999,0.300945,Federal,House
 C000141,Ben Cardin,107,2001,0.36869,Federal,House
 C000141,Ben Cardin,108,2003,0.215832,Federal,House
 C000141,Ben Cardin,109,2005,0.23829,Federal,House
-C000141,Ben Cardin,110,2006,1.045911,Federal,Senate
-C000141,Ben Cardin,111,2008,1.18207,Federal,Senate
-C000141,Ben Cardin,112,2010,0.962778,Federal,Senate
-C000141,Ben Cardin,113,2012,1.573322,Federal,Senate
-C000141,Ben Cardin,114,2014,2.032797,Federal,Senate
-C000141,Ben Cardin,115,2016,1.419213,Federal,Senate
-C000141,Ben Cardin,116,2018,1.516244,Federal,Senate
-C000141,Ben Cardin,117,2020,1.477871,Federal,Senate
-C000141,Ben Cardin,118,2022,0.636955,Federal,Senate
+C000141,Ben Cardin,110,2007,1.045911,Federal,Senate
+C000141,Ben Cardin,111,2009,1.18207,Federal,Senate
+C000141,Ben Cardin,112,2011,0.962778,Federal,Senate
+C000141,Ben Cardin,113,2013,1.573322,Federal,Senate
+C000141,Ben Cardin,114,2015,2.032797,Federal,Senate
+C000141,Ben Cardin,115,2017,1.419213,Federal,Senate
+C000141,Ben Cardin,116,2019,1.516244,Federal,Senate
+C000141,Ben Cardin,117,2021,1.477871,Federal,Senate
+C000141,Ben Cardin,118,2023,0.636955,Federal,Senate
 C000191,Julia Carson,105,1997,0.021697,Federal,House
 C000191,Julia Carson,106,1999,0.110042,Federal,House
 C000191,Julia Carson,107,2001,0.142117,Federal,House
@@ -1228,18 +1228,18 @@ C000243,Michael N. Castle,110,2007,1.286839,Federal,House
 C000243,Michael N. Castle,111,2009,0.265747,Federal,House
 C000261,John Cavanaugh,95,1977,0.336079,Federal,House
 C000261,John Cavanaugh,96,1979,0.265498,Federal,House
-C000269,John Chafee,95,1976,0.083086,Federal,Senate
-C000269,John Chafee,96,1978,0.928307,Federal,Senate
-C000269,John Chafee,97,1980,2.607824,Federal,Senate
-C000269,John Chafee,98,1982,1.256092,Federal,Senate
-C000269,John Chafee,99,1984,1.73464,Federal,Senate
-C000269,John Chafee,100,1986,0.555848,Federal,Senate
-C000269,John Chafee,101,1988,0.637985,Federal,Senate
-C000269,John Chafee,102,1990,0.485531,Federal,Senate
-C000269,John Chafee,103,1992,0.690533,Federal,Senate
-C000269,John Chafee,104,1994,1.541147,Federal,Senate
-C000269,John Chafee,105,1996,2.343899,Federal,Senate
-C000269,John Chafee,106,1998,1.395781,Federal,Senate
+C000269,John Chafee,95,1977,0.083086,Federal,Senate
+C000269,John Chafee,96,1979,0.928307,Federal,Senate
+C000269,John Chafee,97,1981,2.607824,Federal,Senate
+C000269,John Chafee,98,1983,1.256092,Federal,Senate
+C000269,John Chafee,99,1985,1.73464,Federal,Senate
+C000269,John Chafee,100,1987,0.555848,Federal,Senate
+C000269,John Chafee,101,1989,0.637985,Federal,Senate
+C000269,John Chafee,102,1991,0.485531,Federal,Senate
+C000269,John Chafee,103,1993,0.690533,Federal,Senate
+C000269,John Chafee,104,1995,1.541147,Federal,Senate
+C000269,John Chafee,105,1997,2.343899,Federal,Senate
+C000269,John Chafee,106,1999,1.395781,Federal,Senate
 C000293,Rod Chandler,98,1983,0.016372,Federal,House
 C000293,Rod Chandler,99,1985,0.076846,Federal,House
 C000293,Rod Chandler,100,1987,0.622373,Federal,House
@@ -1256,14 +1256,14 @@ C000321,Bill Chappell,100,1987,2.25135,Federal,House
 C000322,Eugene Chappie,97,1981,0.688548,Federal,House
 C000322,Eugene Chappie,98,1983,0.549177,Federal,House
 C000322,Eugene Chappie,99,1985,0.055329,Federal,House
-C000356,Lawton Chiles,93,1972,1.123005,Federal,Senate
-C000356,Lawton Chiles,94,1974,1.251194,Federal,Senate
-C000356,Lawton Chiles,95,1976,0.869385,Federal,Senate
-C000356,Lawton Chiles,96,1978,0.621144,Federal,Senate
-C000356,Lawton Chiles,97,1980,0.341057,Federal,Senate
-C000356,Lawton Chiles,98,1982,0.298666,Federal,Senate
-C000356,Lawton Chiles,99,1984,1.048771,Federal,Senate
-C000356,Lawton Chiles,100,1986,1.326656,Federal,Senate
+C000356,Lawton Chiles,93,1973,1.123005,Federal,Senate
+C000356,Lawton Chiles,94,1975,1.251194,Federal,Senate
+C000356,Lawton Chiles,95,1977,0.869385,Federal,Senate
+C000356,Lawton Chiles,96,1979,0.621144,Federal,Senate
+C000356,Lawton Chiles,97,1981,0.341057,Federal,Senate
+C000356,Lawton Chiles,98,1983,0.298666,Federal,Senate
+C000356,Lawton Chiles,99,1985,1.048771,Federal,Senate
+C000356,Lawton Chiles,100,1987,1.326656,Federal,Senate
 C000371,Shirley Chisholm,93,1973,0.01964,Federal,House
 C000371,Shirley Chisholm,94,1975,0.077294,Federal,House
 C000371,Shirley Chisholm,95,1977,0.099828,Federal,House
@@ -1349,10 +1349,10 @@ C000807,Lawrence Coughlin,99,1985,0.049181,Federal,House
 C000807,Lawrence Coughlin,100,1987,0.018602,Federal,House
 C000807,Lawrence Coughlin,101,1989,0.173039,Federal,House
 C000807,Lawrence Coughlin,102,1991,0.179289,Federal,House
-C000813,Paul Coverdell,103,1992,0.043021,Federal,Senate
-C000813,Paul Coverdell,104,1994,0.224329,Federal,Senate
-C000813,Paul Coverdell,105,1996,2.684686,Federal,Senate
-C000813,Paul Coverdell,106,1998,0.875624,Federal,Senate
+C000813,Paul Coverdell,103,1993,0.043021,Federal,Senate
+C000813,Paul Coverdell,104,1995,0.224329,Federal,Senate
+C000813,Paul Coverdell,105,1997,2.684686,Federal,Senate
+C000813,Paul Coverdell,106,1999,0.875624,Federal,Senate
 C000846,William Coyne,97,1981,0.024582,Federal,House
 C000846,William Coyne,98,1983,0.182035,Federal,House
 C000846,William Coyne,99,1985,0.163851,Federal,House
@@ -1369,31 +1369,31 @@ C000858,Larry Craig,98,1983,0.127462,Federal,House
 C000858,Larry Craig,99,1985,0.046108,Federal,House
 C000858,Larry Craig,100,1987,0.298111,Federal,House
 C000858,Larry Craig,101,1989,1.700851,Federal,House
-C000858,Larry Craig,102,1990,0.559455,Federal,Senate
-C000858,Larry Craig,103,1992,0.839604,Federal,Senate
-C000858,Larry Craig,104,1994,1.102504,Federal,Senate
-C000858,Larry Craig,105,1996,1.26334,Federal,Senate
-C000858,Larry Craig,106,1998,1.828483,Federal,Senate
-C000858,Larry Craig,107,2000,0.431487,Federal,Senate
-C000858,Larry Craig,108,2002,1.613235,Federal,Senate
-C000858,Larry Craig,109,2004,2.903519,Federal,Senate
-C000858,Larry Craig,110,2006,0.420971,Federal,Senate
+C000858,Larry Craig,102,1991,0.559455,Federal,Senate
+C000858,Larry Craig,103,1993,0.839604,Federal,Senate
+C000858,Larry Craig,104,1995,1.102504,Federal,Senate
+C000858,Larry Craig,105,1997,1.26334,Federal,Senate
+C000858,Larry Craig,106,1999,1.828483,Federal,Senate
+C000858,Larry Craig,107,2001,0.431487,Federal,Senate
+C000858,Larry Craig,108,2003,1.613235,Federal,Senate
+C000858,Larry Craig,109,2005,2.903519,Federal,Senate
+C000858,Larry Craig,110,2007,0.420971,Federal,Senate
 C000880,Mike Crapo,103,1993,0.278751,Federal,House
 C000880,Mike Crapo,104,1995,1.071746,Federal,House
 C000880,Mike Crapo,105,1997,0.925466,Federal,House
-C000880,Mike Crapo,106,1998,0.307976,Federal,Senate
-C000880,Mike Crapo,107,2000,0.701416,Federal,Senate
-C000880,Mike Crapo,108,2002,0.642397,Federal,Senate
-C000880,Mike Crapo,109,2004,0.945748,Federal,Senate
-C000880,Mike Crapo,110,2006,0.221901,Federal,Senate
-C000880,Mike Crapo,111,2008,0.241804,Federal,Senate
-C000880,Mike Crapo,112,2010,0.175573,Federal,Senate
-C000880,Mike Crapo,113,2012,0.615835,Federal,Senate
-C000880,Mike Crapo,114,2014,0.388521,Federal,Senate
-C000880,Mike Crapo,115,2016,1.398204,Federal,Senate
-C000880,Mike Crapo,116,2018,0.265079,Federal,Senate
-C000880,Mike Crapo,117,2020,0.305422,Federal,Senate
-C000880,Mike Crapo,118,2022,0.310139,Federal,Senate
+C000880,Mike Crapo,106,1999,0.307976,Federal,Senate
+C000880,Mike Crapo,107,2001,0.701416,Federal,Senate
+C000880,Mike Crapo,108,2003,0.642397,Federal,Senate
+C000880,Mike Crapo,109,2005,0.945748,Federal,Senate
+C000880,Mike Crapo,110,2007,0.221901,Federal,Senate
+C000880,Mike Crapo,111,2009,0.241804,Federal,Senate
+C000880,Mike Crapo,112,2011,0.175573,Federal,Senate
+C000880,Mike Crapo,113,2013,0.615835,Federal,Senate
+C000880,Mike Crapo,114,2015,0.388521,Federal,Senate
+C000880,Mike Crapo,115,2017,1.398204,Federal,Senate
+C000880,Mike Crapo,116,2019,0.265079,Federal,Senate
+C000880,Mike Crapo,117,2021,0.305422,Federal,Senate
+C000880,Mike Crapo,118,2023,0.310139,Federal,Senate
 C000962,Barbara Cubin,104,1995,0.513619,Federal,House
 C000962,Barbara Cubin,105,1997,2.651202,Federal,House
 C000962,Barbara Cubin,106,1999,2.663934,Federal,House
@@ -1415,9 +1415,9 @@ C000984,Elijah Cummings,113,2013,2.198918,Federal,House
 C000984,Elijah Cummings,114,2015,1.244962,Federal,House
 C000984,Elijah Cummings,115,2017,2.220573,Federal,House
 C000984,Elijah Cummings,116,2019,3.022745,Federal,House
-C001034,Max Cleland,105,1996,0.125029,Federal,Senate
-C001034,Max Cleland,106,1998,0.511573,Federal,Senate
-C001034,Max Cleland,107,2000,0.53848,Federal,Senate
+C001034,Max Cleland,105,1997,0.125029,Federal,Senate
+C001034,Max Cleland,106,1999,0.511573,Federal,Senate
+C001034,Max Cleland,107,2001,0.53848,Federal,Senate
 C001038,Joseph Crowley,106,1999,0.169632,Federal,House
 C001038,Joseph Crowley,107,2001,0.278169,Federal,House
 C001038,Joseph Crowley,108,2003,0.177999,Federal,House
@@ -1456,11 +1456,11 @@ C001047,Shelley Moore Capito,110,2007,0.380463,Federal,House
 C001047,Shelley Moore Capito,111,2009,0.442518,Federal,House
 C001047,Shelley Moore Capito,112,2011,0.982674,Federal,House
 C001047,Shelley Moore Capito,113,2013,1.057961,Federal,House
-C001047,Shelley Moore Capito,114,2014,0.261925,Federal,Senate
-C001047,Shelley Moore Capito,115,2016,0.523104,Federal,Senate
-C001047,Shelley Moore Capito,116,2018,0.890127,Federal,Senate
-C001047,Shelley Moore Capito,117,2020,0.319558,Federal,Senate
-C001047,Shelley Moore Capito,118,2022,0.68243,Federal,Senate
+C001047,Shelley Moore Capito,114,2015,0.261925,Federal,Senate
+C001047,Shelley Moore Capito,115,2017,0.523104,Federal,Senate
+C001047,Shelley Moore Capito,116,2019,0.890127,Federal,Senate
+C001047,Shelley Moore Capito,117,2021,0.319558,Federal,Senate
+C001047,Shelley Moore Capito,118,2023,0.68243,Federal,Senate
 C001048,John Culberson,1989-1990,1989,0.927452,State,Lower
 C001048,John Culberson,1991-1992,1991,0.988921,State,Lower
 C001048,John Culberson,1993-1994,1993,0.659241,State,Lower
@@ -1593,11 +1593,11 @@ C001075,Bill Cassidy,2008-2011,2008,0.402012,State,Upper
 C001075,Bill Cassidy,111,2009,0.08392,Federal,House
 C001075,Bill Cassidy,112,2011,0.389956,Federal,House
 C001075,Bill Cassidy,113,2013,2.165198,Federal,House
-C001075,Bill Cassidy,114,2014,0.689606,Federal,Senate
-C001075,Bill Cassidy,115,2016,1.296044,Federal,Senate
-C001075,Bill Cassidy,116,2018,1.084002,Federal,Senate
-C001075,Bill Cassidy,117,2020,0.730609,Federal,Senate
-C001075,Bill Cassidy,118,2022,0.623188,Federal,Senate
+C001075,Bill Cassidy,114,2015,0.689606,Federal,Senate
+C001075,Bill Cassidy,115,2017,1.296044,Federal,Senate
+C001075,Bill Cassidy,116,2019,1.084002,Federal,Senate
+C001075,Bill Cassidy,117,2021,0.730609,Federal,Senate
+C001075,Bill Cassidy,118,2023,0.623188,Federal,Senate
 C001077,Mike Coffman,111,2009,0.460222,Federal,House
 C001077,Mike Coffman,112,2011,0.898472,Federal,House
 C001077,Mike Coffman,113,2013,4.367919,Federal,House
@@ -1889,12 +1889,12 @@ D000294,Mike DeWine,98,1983,0.0,Federal,House
 D000294,Mike DeWine,99,1985,0.07471,Federal,House
 D000294,Mike DeWine,100,1987,0.068208,Federal,House
 D000294,Mike DeWine,101,1989,0.028684,Federal,House
-D000294,Mike DeWine,104,1994,0.183372,Federal,Senate
-D000294,Mike DeWine,105,1996,1.405921,Federal,Senate
-D000294,Mike DeWine,106,1998,1.95411,Federal,Senate
-D000294,Mike DeWine,107,2000,0.411522,Federal,Senate
-D000294,Mike DeWine,108,2002,2.416116,Federal,Senate
-D000294,Mike DeWine,109,2004,1.819195,Federal,Senate
+D000294,Mike DeWine,104,1995,0.183372,Federal,Senate
+D000294,Mike DeWine,105,1997,1.405921,Federal,Senate
+D000294,Mike DeWine,106,1999,1.95411,Federal,Senate
+D000294,Mike DeWine,107,2001,0.411522,Federal,Senate
+D000294,Mike DeWine,108,2003,2.416116,Federal,Senate
+D000294,Mike DeWine,109,2005,1.819195,Federal,Senate
 D000299,Lincoln Diaz-Balart,103,1993,0.09401,Federal,House
 D000299,Lincoln Diaz-Balart,104,1995,0.095654,Federal,House
 D000299,Lincoln Diaz-Balart,105,1997,0.457085,Federal,House
@@ -1908,12 +1908,12 @@ D000344,Charles Diggs,93,1973,5.520432,Federal,House
 D000344,Charles Diggs,94,1975,3.361123,Federal,House
 D000344,Charles Diggs,95,1977,1.431084,Federal,House
 D000344,Charles Diggs,96,1979,0.0,Federal,House
-D000366,Alan J. Dixon,97,1980,0.154263,Federal,Senate
-D000366,Alan J. Dixon,98,1982,0.143363,Federal,Senate
-D000366,Alan J. Dixon,99,1984,0.58302,Federal,Senate
-D000366,Alan J. Dixon,100,1986,0.248286,Federal,Senate
-D000366,Alan J. Dixon,101,1988,0.53767,Federal,Senate
-D000366,Alan J. Dixon,102,1990,0.210088,Federal,Senate
+D000366,Alan J. Dixon,97,1981,0.154263,Federal,Senate
+D000366,Alan J. Dixon,98,1983,0.143363,Federal,Senate
+D000366,Alan J. Dixon,99,1985,0.58302,Federal,Senate
+D000366,Alan J. Dixon,100,1987,0.248286,Federal,Senate
+D000366,Alan J. Dixon,101,1989,0.53767,Federal,Senate
+D000366,Alan J. Dixon,102,1991,0.210088,Federal,Senate
 D000373,Julian Dixon,96,1979,0.890699,Federal,House
 D000373,Julian Dixon,97,1981,2.187148,Federal,House
 D000373,Julian Dixon,98,1983,1.437366,Federal,House
@@ -1940,18 +1940,18 @@ D000399,Lloyd Doggett,115,2017,0.221691,Federal,House
 D000399,Lloyd Doggett,116,2019,1.233229,Federal,House
 D000399,Lloyd Doggett,117,2021,2.136411,Federal,House
 D000399,Lloyd Doggett,118,2023,0.299052,Federal,House
-D000401,Bob Dole,93,1972,0.843063,Federal,Senate
-D000401,Bob Dole,94,1974,1.651513,Federal,Senate
-D000401,Bob Dole,95,1976,1.523125,Federal,Senate
-D000401,Bob Dole,96,1978,0.74387,Federal,Senate
-D000401,Bob Dole,97,1980,2.271739,Federal,Senate
-D000401,Bob Dole,98,1982,1.761215,Federal,Senate
-D000401,Bob Dole,99,1984,2.435919,Federal,Senate
-D000401,Bob Dole,100,1986,1.262066,Federal,Senate
-D000401,Bob Dole,101,1988,1.31368,Federal,Senate
-D000401,Bob Dole,102,1990,0.778107,Federal,Senate
-D000401,Bob Dole,103,1992,0.399353,Federal,Senate
-D000401,Bob Dole,104,1994,4.866227,Federal,Senate
+D000401,Bob Dole,93,1973,0.843063,Federal,Senate
+D000401,Bob Dole,94,1975,1.651513,Federal,Senate
+D000401,Bob Dole,95,1977,1.523125,Federal,Senate
+D000401,Bob Dole,96,1979,0.74387,Federal,Senate
+D000401,Bob Dole,97,1981,2.271739,Federal,Senate
+D000401,Bob Dole,98,1983,1.761215,Federal,Senate
+D000401,Bob Dole,99,1985,2.435919,Federal,Senate
+D000401,Bob Dole,100,1987,1.262066,Federal,Senate
+D000401,Bob Dole,101,1989,1.31368,Federal,Senate
+D000401,Bob Dole,102,1991,0.778107,Federal,Senate
+D000401,Bob Dole,103,1993,0.399353,Federal,Senate
+D000401,Bob Dole,104,1995,4.866227,Federal,Senate
 D000416,Brian Donnelly,96,1979,1.024527,Federal,House
 D000416,Brian Donnelly,97,1981,0.55456,Federal,House
 D000416,Brian Donnelly,98,1983,0.346435,Federal,House
@@ -2207,9 +2207,9 @@ E000226,Bob Etheridge,111,2009,0.069933,Federal,House
 E000233,Billy Lee Evans,95,1977,0.094571,Federal,House
 E000233,Billy Lee Evans,96,1979,0.140304,Federal,House
 E000233,Billy Lee Evans,97,1981,1.029258,Federal,House
-E000236,Daniel J. Evans,98,1982,0.012958,Federal,Senate
-E000236,Daniel J. Evans,99,1984,0.6127,Federal,Senate
-E000236,Daniel J. Evans,100,1986,1.417549,Federal,Senate
+E000236,Daniel J. Evans,98,1983,0.012958,Federal,Senate
+E000236,Daniel J. Evans,99,1985,0.6127,Federal,Senate
+E000236,Daniel J. Evans,100,1987,1.417549,Federal,Senate
 E000246,Chuck Edwards,2017-2018,2017,1.446294,State,Upper
 E000246,Chuck Edwards,2019-2020,2019,2.810508,State,Upper
 E000246,Chuck Edwards,2021-2022,2021,2.029424,State,Upper
@@ -2222,18 +2222,18 @@ E000282,Tom Ewing,103,1993,0.213312,Federal,House
 E000282,Tom Ewing,104,1995,1.984594,Federal,House
 E000282,Tom Ewing,105,1997,0.926314,Federal,House
 E000282,Tom Ewing,106,1999,1.4254,Federal,House
-E000285,Mike Enzi,105,1996,1.120304,Federal,Senate
-E000285,Mike Enzi,106,1998,1.028512,Federal,Senate
-E000285,Mike Enzi,107,2000,0.445515,Federal,Senate
-E000285,Mike Enzi,108,2002,1.058392,Federal,Senate
-E000285,Mike Enzi,109,2004,3.375285,Federal,Senate
-E000285,Mike Enzi,110,2006,0.618959,Federal,Senate
-E000285,Mike Enzi,111,2008,0.02193,Federal,Senate
-E000285,Mike Enzi,112,2010,0.337611,Federal,Senate
-E000285,Mike Enzi,113,2012,1.102024,Federal,Senate
-E000285,Mike Enzi,114,2014,0.327232,Federal,Senate
-E000285,Mike Enzi,115,2016,0.62498,Federal,Senate
-E000285,Mike Enzi,116,2018,0.642409,Federal,Senate
+E000285,Mike Enzi,105,1997,1.120304,Federal,Senate
+E000285,Mike Enzi,106,1999,1.028512,Federal,Senate
+E000285,Mike Enzi,107,2001,0.445515,Federal,Senate
+E000285,Mike Enzi,108,2003,1.058392,Federal,Senate
+E000285,Mike Enzi,109,2005,3.375285,Federal,Senate
+E000285,Mike Enzi,110,2007,0.618959,Federal,Senate
+E000285,Mike Enzi,111,2009,0.02193,Federal,Senate
+E000285,Mike Enzi,112,2011,0.337611,Federal,Senate
+E000285,Mike Enzi,113,2013,1.102024,Federal,Senate
+E000285,Mike Enzi,114,2015,0.327232,Federal,Senate
+E000285,Mike Enzi,115,2017,0.62498,Federal,Senate
+E000285,Mike Enzi,116,2019,0.642409,Federal,Senate
 E000288,Keith Ellison,2003-2004,2003,0.328423,State,Lower
 E000288,Keith Ellison,2005-2006,2005,0.541048,State,Lower
 E000288,Keith Ellison,110,2007,0.70478,Federal,House
@@ -2256,11 +2256,11 @@ E000294,Tom Emmer,117,2021,0.627375,Federal,House
 E000294,Tom Emmer,118,2023,0.676443,Federal,House
 E000295,Joni Ernst,2011-2012,2011,0.688631,State,Upper
 E000295,Joni Ernst,2013-2014,2013,0.236704,State,Upper
-E000295,Joni Ernst,114,2014,0.851205,Federal,Senate
-E000295,Joni Ernst,115,2016,0.58171,Federal,Senate
-E000295,Joni Ernst,116,2018,0.722751,Federal,Senate
-E000295,Joni Ernst,117,2020,0.673595,Federal,Senate
-E000295,Joni Ernst,118,2022,0.557861,Federal,Senate
+E000295,Joni Ernst,114,2015,0.851205,Federal,Senate
+E000295,Joni Ernst,115,2017,0.58171,Federal,Senate
+E000295,Joni Ernst,116,2019,0.722751,Federal,Senate
+E000295,Joni Ernst,117,2021,0.673595,Federal,Senate
+E000295,Joni Ernst,118,2023,0.557861,Federal,Senate
 E000296,Dwight Evans,1989-1990,1989,1.966249,State,Lower
 E000296,Dwight Evans,1991-1992,1991,33.247059,State,Lower
 E000296,Dwight Evans,1993-1994,1993,23.524265,State,Lower
@@ -2357,15 +2357,15 @@ F000059,Edward Feighan,99,1985,0.238818,Federal,House
 F000059,Edward Feighan,100,1987,0.443035,Federal,House
 F000059,Edward Feighan,101,1989,0.465622,Federal,House
 F000059,Edward Feighan,102,1991,0.790366,Federal,House
-F000061,Russ Feingold,103,1992,0.159405,Federal,Senate
-F000061,Russ Feingold,104,1994,0.294305,Federal,Senate
-F000061,Russ Feingold,105,1996,0.286084,Federal,Senate
-F000061,Russ Feingold,106,1998,0.941352,Federal,Senate
-F000061,Russ Feingold,107,2000,0.718741,Federal,Senate
-F000061,Russ Feingold,108,2002,0.688569,Federal,Senate
-F000061,Russ Feingold,109,2004,0.308853,Federal,Senate
-F000061,Russ Feingold,110,2006,0.806631,Federal,Senate
-F000061,Russ Feingold,111,2008,1.098288,Federal,Senate
+F000061,Russ Feingold,103,1993,0.159405,Federal,Senate
+F000061,Russ Feingold,104,1995,0.294305,Federal,Senate
+F000061,Russ Feingold,105,1997,0.286084,Federal,Senate
+F000061,Russ Feingold,106,1999,0.941352,Federal,Senate
+F000061,Russ Feingold,107,2001,0.718741,Federal,Senate
+F000061,Russ Feingold,108,2003,0.688569,Federal,Senate
+F000061,Russ Feingold,109,2005,0.308853,Federal,Senate
+F000061,Russ Feingold,110,2007,0.806631,Federal,Senate
+F000061,Russ Feingold,111,2009,1.098288,Federal,Senate
 F000078,Millicent Fenwick,94,1975,0.269421,Federal,House
 F000078,Millicent Fenwick,95,1977,0.201751,Federal,House
 F000078,Millicent Fenwick,96,1979,0.146779,Federal,House
@@ -2419,18 +2419,18 @@ F000261,Harold Ford Sr.,101,1989,0.15776,Federal,House
 F000261,Harold Ford Sr.,102,1991,0.792572,Federal,House
 F000261,Harold Ford Sr.,103,1993,0.0,Federal,House
 F000261,Harold Ford Sr.,104,1995,0.0,Federal,House
-F000268,Wendell Ford,94,1974,0.028547,Federal,Senate
-F000268,Wendell Ford,95,1976,1.447207,Federal,Senate
-F000268,Wendell Ford,96,1978,0.943205,Federal,Senate
-F000268,Wendell Ford,97,1980,0.366113,Federal,Senate
-F000268,Wendell Ford,98,1982,0.108415,Federal,Senate
-F000268,Wendell Ford,99,1984,0.153445,Federal,Senate
-F000268,Wendell Ford,100,1986,1.867923,Federal,Senate
-F000268,Wendell Ford,101,1988,1.349956,Federal,Senate
-F000268,Wendell Ford,102,1990,1.712325,Federal,Senate
-F000268,Wendell Ford,103,1992,1.346329,Federal,Senate
-F000268,Wendell Ford,104,1994,0.132454,Federal,Senate
-F000268,Wendell Ford,105,1996,0.194799,Federal,Senate
+F000268,Wendell Ford,94,1975,0.028547,Federal,Senate
+F000268,Wendell Ford,95,1977,1.447207,Federal,Senate
+F000268,Wendell Ford,96,1979,0.943205,Federal,Senate
+F000268,Wendell Ford,97,1981,0.366113,Federal,Senate
+F000268,Wendell Ford,98,1983,0.108415,Federal,Senate
+F000268,Wendell Ford,99,1985,0.153445,Federal,Senate
+F000268,Wendell Ford,100,1987,1.867923,Federal,Senate
+F000268,Wendell Ford,101,1989,1.349956,Federal,Senate
+F000268,Wendell Ford,102,1991,1.712325,Federal,Senate
+F000268,Wendell Ford,103,1993,1.346329,Federal,Senate
+F000268,Wendell Ford,104,1995,0.132454,Federal,Senate
+F000268,Wendell Ford,105,1997,0.194799,Federal,Senate
 F000270,William D. Ford,93,1973,1.125369,Federal,House
 F000270,William D. Ford,94,1975,0.257956,Federal,House
 F000270,William D. Ford,95,1977,2.086222,Federal,House
@@ -2510,9 +2510,9 @@ F000441,Ernie Fletcher,106,1999,1.916457,Federal,House
 F000441,Ernie Fletcher,107,2001,0.171677,Federal,House
 F000441,Ernie Fletcher,108,2003,0.425125,Federal,House
 F000442,Peter Fitzgerald,1997-1998,1997,1.200449,State,Upper
-F000442,Peter Fitzgerald,106,1998,0.544999,Federal,Senate
-F000442,Peter Fitzgerald,107,2000,0.582085,Federal,Senate
-F000442,Peter Fitzgerald,108,2002,0.87519,Federal,Senate
+F000442,Peter Fitzgerald,106,1999,0.544999,Federal,Senate
+F000442,Peter Fitzgerald,107,2001,0.582085,Federal,Senate
+F000442,Peter Fitzgerald,108,2003,0.87519,Federal,Senate
 F000445,J. Randy Forbes,1994-1995,1994,1.225723,State,Lower
 F000445,J. Randy Forbes,1996-1997,1996,0.620544,State,Lower
 F000445,J. Randy Forbes,1998-1999,1998,1.243208,State,Upper
@@ -2573,12 +2573,12 @@ F000462,Lois Frankel,118,2023,0.193288,Federal,House
 F000463,Deb Fischer,2007-2008,2007,1.131106,State,Upper
 F000463,Deb Fischer,2009-2010,2009,2.514437,State,Upper
 F000463,Deb Fischer,2011-2012,2011,2.372814,State,Upper
-F000463,Deb Fischer,113,2012,0.625599,Federal,Senate
-F000463,Deb Fischer,114,2014,1.896919,Federal,Senate
-F000463,Deb Fischer,115,2016,0.854815,Federal,Senate
-F000463,Deb Fischer,116,2018,0.882118,Federal,Senate
-F000463,Deb Fischer,117,2020,0.17167,Federal,Senate
-F000463,Deb Fischer,118,2022,1.982142,Federal,Senate
+F000463,Deb Fischer,113,2013,0.625599,Federal,Senate
+F000463,Deb Fischer,114,2015,1.896919,Federal,Senate
+F000463,Deb Fischer,115,2017,0.854815,Federal,Senate
+F000463,Deb Fischer,116,2019,0.882118,Federal,Senate
+F000463,Deb Fischer,117,2021,0.17167,Federal,Senate
+F000463,Deb Fischer,118,2023,1.982142,Federal,Senate
 F000464,John Faso,1999-2000,1999,0.784835,State,Lower
 F000464,John Faso,2001-2002,2001,0.444772,State,Lower
 F000464,John Faso,115,2017,1.826547,Federal,House
@@ -2762,71 +2762,71 @@ G000280,Virgil Goode,107,2001,0.775544,Federal,House
 G000280,Virgil Goode,108,2003,0.249037,Federal,House
 G000280,Virgil Goode,109,2005,0.145778,Federal,House
 G000280,Virgil Goode,110,2007,0.262813,Federal,House
-G000333,Slade Gorton,97,1980,2.110069,Federal,Senate
-G000333,Slade Gorton,98,1982,2.816009,Federal,Senate
-G000333,Slade Gorton,99,1984,2.400961,Federal,Senate
-G000333,Slade Gorton,101,1988,0.60982,Federal,Senate
-G000333,Slade Gorton,102,1990,0.725729,Federal,Senate
-G000333,Slade Gorton,103,1992,0.587704,Federal,Senate
-G000333,Slade Gorton,104,1994,0.903995,Federal,Senate
-G000333,Slade Gorton,105,1996,1.414968,Federal,Senate
-G000333,Slade Gorton,106,1998,1.352616,Federal,Senate
-G000352,Bob Graham,100,1986,0.487609,Federal,Senate
-G000352,Bob Graham,101,1988,1.095302,Federal,Senate
-G000352,Bob Graham,102,1990,0.884174,Federal,Senate
-G000352,Bob Graham,103,1992,0.647576,Federal,Senate
-G000352,Bob Graham,104,1994,0.666549,Federal,Senate
-G000352,Bob Graham,105,1996,1.163394,Federal,Senate
-G000352,Bob Graham,106,1998,0.891019,Federal,Senate
-G000352,Bob Graham,107,2000,1.215941,Federal,Senate
-G000352,Bob Graham,108,2002,1.238324,Federal,Senate
+G000333,Slade Gorton,97,1981,2.110069,Federal,Senate
+G000333,Slade Gorton,98,1983,2.816009,Federal,Senate
+G000333,Slade Gorton,99,1985,2.400961,Federal,Senate
+G000333,Slade Gorton,101,1989,0.60982,Federal,Senate
+G000333,Slade Gorton,102,1991,0.725729,Federal,Senate
+G000333,Slade Gorton,103,1993,0.587704,Federal,Senate
+G000333,Slade Gorton,104,1995,0.903995,Federal,Senate
+G000333,Slade Gorton,105,1997,1.414968,Federal,Senate
+G000333,Slade Gorton,106,1999,1.352616,Federal,Senate
+G000352,Bob Graham,100,1987,0.487609,Federal,Senate
+G000352,Bob Graham,101,1989,1.095302,Federal,Senate
+G000352,Bob Graham,102,1991,0.884174,Federal,Senate
+G000352,Bob Graham,103,1993,0.647576,Federal,Senate
+G000352,Bob Graham,104,1995,0.666549,Federal,Senate
+G000352,Bob Graham,105,1997,1.163394,Federal,Senate
+G000352,Bob Graham,106,1999,0.891019,Federal,Senate
+G000352,Bob Graham,107,2001,1.215941,Federal,Senate
+G000352,Bob Graham,108,2003,1.238324,Federal,Senate
 G000359,Lindsey Graham,1993-1994,1993,0.0,State,Lower
 G000359,Lindsey Graham,104,1995,0.674285,Federal,House
 G000359,Lindsey Graham,105,1997,0.09402,Federal,House
 G000359,Lindsey Graham,106,1999,1.154508,Federal,House
 G000359,Lindsey Graham,107,2001,1.427405,Federal,House
-G000359,Lindsey Graham,108,2002,0.215406,Federal,Senate
-G000359,Lindsey Graham,109,2004,0.095218,Federal,Senate
-G000359,Lindsey Graham,110,2006,0.139835,Federal,Senate
-G000359,Lindsey Graham,111,2008,0.324772,Federal,Senate
-G000359,Lindsey Graham,112,2010,0.660114,Federal,Senate
-G000359,Lindsey Graham,113,2012,0.054358,Federal,Senate
-G000359,Lindsey Graham,114,2014,0.419814,Federal,Senate
-G000359,Lindsey Graham,115,2016,0.562259,Federal,Senate
-G000359,Lindsey Graham,116,2018,1.978724,Federal,Senate
-G000359,Lindsey Graham,117,2020,0.109864,Federal,Senate
-G000359,Lindsey Graham,118,2022,0.518249,Federal,Senate
+G000359,Lindsey Graham,108,2003,0.215406,Federal,Senate
+G000359,Lindsey Graham,109,2005,0.095218,Federal,Senate
+G000359,Lindsey Graham,110,2007,0.139835,Federal,Senate
+G000359,Lindsey Graham,111,2009,0.324772,Federal,Senate
+G000359,Lindsey Graham,112,2011,0.660114,Federal,Senate
+G000359,Lindsey Graham,113,2013,0.054358,Federal,Senate
+G000359,Lindsey Graham,114,2015,0.419814,Federal,Senate
+G000359,Lindsey Graham,115,2017,0.562259,Federal,Senate
+G000359,Lindsey Graham,116,2019,1.978724,Federal,Senate
+G000359,Lindsey Graham,117,2021,0.109864,Federal,Senate
+G000359,Lindsey Graham,118,2023,0.518249,Federal,Senate
 G000382,Bill Grant,100,1987,0.068208,Federal,House
 G000382,Bill Grant,101,1989,0.120471,Federal,House
 G000386,Chuck Grassley,94,1975,0.162133,Federal,House
 G000386,Chuck Grassley,95,1977,0.244837,Federal,House
 G000386,Chuck Grassley,96,1979,0.358314,Federal,House
-G000386,Chuck Grassley,97,1980,1.198704,Federal,Senate
-G000386,Chuck Grassley,98,1982,1.189232,Federal,Senate
-G000386,Chuck Grassley,99,1984,1.792808,Federal,Senate
-G000386,Chuck Grassley,100,1986,0.58247,Federal,Senate
-G000386,Chuck Grassley,101,1988,0.461361,Federal,Senate
-G000386,Chuck Grassley,102,1990,0.575268,Federal,Senate
-G000386,Chuck Grassley,103,1992,0.18235,Federal,Senate
-G000386,Chuck Grassley,104,1994,1.472898,Federal,Senate
-G000386,Chuck Grassley,105,1996,2.124212,Federal,Senate
-G000386,Chuck Grassley,106,1998,1.8307,Federal,Senate
-G000386,Chuck Grassley,107,2000,1.355144,Federal,Senate
-G000386,Chuck Grassley,108,2002,5.155231,Federal,Senate
-G000386,Chuck Grassley,109,2004,4.452135,Federal,Senate
-G000386,Chuck Grassley,110,2006,0.701034,Federal,Senate
-G000386,Chuck Grassley,111,2008,0.560604,Federal,Senate
-G000386,Chuck Grassley,112,2010,0.898283,Federal,Senate
-G000386,Chuck Grassley,113,2012,0.207668,Federal,Senate
-G000386,Chuck Grassley,114,2014,2.778181,Federal,Senate
-G000386,Chuck Grassley,115,2016,3.601145,Federal,Senate
-G000386,Chuck Grassley,116,2018,2.214279,Federal,Senate
-G000386,Chuck Grassley,117,2020,2.712338,Federal,Senate
-G000386,Chuck Grassley,118,2022,1.280771,Federal,Senate
-G000388,Mike Gravel,93,1972,0.487627,Federal,Senate
-G000388,Mike Gravel,94,1974,1.265925,Federal,Senate
-G000388,Mike Gravel,95,1976,1.401767,Federal,Senate
-G000388,Mike Gravel,96,1978,0.643611,Federal,Senate
+G000386,Chuck Grassley,97,1981,1.198704,Federal,Senate
+G000386,Chuck Grassley,98,1983,1.189232,Federal,Senate
+G000386,Chuck Grassley,99,1985,1.792808,Federal,Senate
+G000386,Chuck Grassley,100,1987,0.58247,Federal,Senate
+G000386,Chuck Grassley,101,1989,0.461361,Federal,Senate
+G000386,Chuck Grassley,102,1991,0.575268,Federal,Senate
+G000386,Chuck Grassley,103,1993,0.18235,Federal,Senate
+G000386,Chuck Grassley,104,1995,1.472898,Federal,Senate
+G000386,Chuck Grassley,105,1997,2.124212,Federal,Senate
+G000386,Chuck Grassley,106,1999,1.8307,Federal,Senate
+G000386,Chuck Grassley,107,2001,1.355144,Federal,Senate
+G000386,Chuck Grassley,108,2003,5.155231,Federal,Senate
+G000386,Chuck Grassley,109,2005,4.452135,Federal,Senate
+G000386,Chuck Grassley,110,2007,0.701034,Federal,Senate
+G000386,Chuck Grassley,111,2009,0.560604,Federal,Senate
+G000386,Chuck Grassley,112,2011,0.898283,Federal,Senate
+G000386,Chuck Grassley,113,2013,0.207668,Federal,Senate
+G000386,Chuck Grassley,114,2015,2.778181,Federal,Senate
+G000386,Chuck Grassley,115,2017,3.601145,Federal,Senate
+G000386,Chuck Grassley,116,2019,2.214279,Federal,Senate
+G000386,Chuck Grassley,117,2021,2.712338,Federal,Senate
+G000386,Chuck Grassley,118,2023,1.280771,Federal,Senate
+G000388,Mike Gravel,93,1973,0.487627,Federal,Senate
+G000388,Mike Gravel,94,1975,1.265925,Federal,Senate
+G000388,Mike Gravel,95,1977,1.401767,Federal,Senate
+G000388,Mike Gravel,96,1979,0.643611,Federal,Senate
 G000410,Gene Green,1989-1990,1989,1.818881,State,Upper
 G000410,Gene Green,1991-1992,1991,2.894244,State,Upper
 G000410,Gene Green,103,1993,0.065807,Federal,House
@@ -2983,9 +2983,9 @@ G000562,Cory Gardner,2007-2008,2007,0.800765,State,Lower
 G000562,Cory Gardner,2009-2010,2009,0.377984,State,Lower
 G000562,Cory Gardner,112,2011,1.30758,Federal,House
 G000562,Cory Gardner,113,2013,2.881819,Federal,House
-G000562,Cory Gardner,114,2014,1.770188,Federal,Senate
-G000562,Cory Gardner,115,2016,1.698957,Federal,Senate
-G000562,Cory Gardner,116,2018,1.839766,Federal,Senate
+G000562,Cory Gardner,114,2015,1.770188,Federal,Senate
+G000562,Cory Gardner,115,2017,1.698957,Federal,Senate
+G000562,Cory Gardner,116,2019,1.839766,Federal,Senate
 G000563,Bob Gibbs,2003-2004,2003,2.595729,State,Lower
 G000563,Bob Gibbs,2005-2006,2005,1.166835,State,Lower
 G000563,Bob Gibbs,2007-2008,2007,4.175078,State,Lower
@@ -3203,18 +3203,18 @@ H000340,Charles Hatcher,99,1985,0.0,Federal,House
 H000340,Charles Hatcher,100,1987,0.11651,Federal,House
 H000340,Charles Hatcher,101,1989,0.290647,Federal,House
 H000340,Charles Hatcher,102,1991,0.122242,Federal,House
-H000343,Mark Hatfield,93,1972,0.523818,Federal,Senate
-H000343,Mark Hatfield,94,1974,0.704919,Federal,Senate
-H000343,Mark Hatfield,95,1976,0.434978,Federal,Senate
-H000343,Mark Hatfield,96,1978,1.610964,Federal,Senate
-H000343,Mark Hatfield,97,1980,1.756221,Federal,Senate
-H000343,Mark Hatfield,98,1982,1.445353,Federal,Senate
-H000343,Mark Hatfield,99,1984,0.225645,Federal,Senate
-H000343,Mark Hatfield,100,1986,1.031484,Federal,Senate
-H000343,Mark Hatfield,101,1988,0.463509,Federal,Senate
-H000343,Mark Hatfield,102,1990,0.191674,Federal,Senate
-H000343,Mark Hatfield,103,1992,1.112294,Federal,Senate
-H000343,Mark Hatfield,104,1994,1.913267,Federal,Senate
+H000343,Mark Hatfield,93,1973,0.523818,Federal,Senate
+H000343,Mark Hatfield,94,1975,0.704919,Federal,Senate
+H000343,Mark Hatfield,95,1977,0.434978,Federal,Senate
+H000343,Mark Hatfield,96,1979,1.610964,Federal,Senate
+H000343,Mark Hatfield,97,1981,1.756221,Federal,Senate
+H000343,Mark Hatfield,98,1983,1.445353,Federal,Senate
+H000343,Mark Hatfield,99,1985,0.225645,Federal,Senate
+H000343,Mark Hatfield,100,1987,1.031484,Federal,Senate
+H000343,Mark Hatfield,101,1989,0.463509,Federal,Senate
+H000343,Mark Hatfield,102,1991,0.191674,Federal,Senate
+H000343,Mark Hatfield,103,1993,1.112294,Federal,Senate
+H000343,Mark Hatfield,104,1995,1.913267,Federal,Senate
 H000367,Augustus Hawkins,93,1973,1.728448,Federal,House
 H000367,Augustus Hawkins,94,1975,2.293025,Federal,House
 H000367,Augustus Hawkins,95,1977,3.500644,Federal,House
@@ -3224,9 +3224,9 @@ H000367,Augustus Hawkins,98,1983,0.81607,Federal,House
 H000367,Augustus Hawkins,99,1985,2.958297,Federal,House
 H000367,Augustus Hawkins,100,1987,3.562041,Federal,House
 H000367,Augustus Hawkins,101,1989,8.3642,Federal,House
-H000439,Chic Hecht,98,1982,0.022586,Federal,Senate
-H000439,Chic Hecht,99,1984,0.570059,Federal,Senate
-H000439,Chic Hecht,100,1986,0.920876,Federal,Senate
+H000439,Chic Hecht,98,1983,0.022586,Federal,Senate
+H000439,Chic Hecht,99,1985,0.570059,Federal,Senate
+H000439,Chic Hecht,100,1987,0.920876,Federal,Senate
 H000444,Joel Hefley,100,1987,0.111612,Federal,House
 H000444,Joel Hefley,101,1989,0.144355,Federal,House
 H000444,Joel Hefley,102,1991,0.61393,Federal,House
@@ -3307,22 +3307,22 @@ H000670,George Hochbrueckner,103,1993,0.222491,Federal,House
 H000722,Harold C. Hollenbeck,95,1977,0.078178,Federal,House
 H000722,Harold C. Hollenbeck,96,1979,0.166206,Federal,House
 H000722,Harold C. Hollenbeck,97,1981,0.183278,Federal,House
-H000725,Fritz Hollings,93,1972,0.517857,Federal,Senate
-H000725,Fritz Hollings,94,1974,0.962104,Federal,Senate
-H000725,Fritz Hollings,95,1976,0.471166,Federal,Senate
-H000725,Fritz Hollings,96,1978,0.803019,Federal,Senate
-H000725,Fritz Hollings,97,1980,0.339766,Federal,Senate
-H000725,Fritz Hollings,98,1982,0.319022,Federal,Senate
-H000725,Fritz Hollings,99,1984,0.10927,Federal,Senate
-H000725,Fritz Hollings,100,1986,1.925936,Federal,Senate
-H000725,Fritz Hollings,101,1988,2.401475,Federal,Senate
-H000725,Fritz Hollings,102,1990,1.913668,Federal,Senate
-H000725,Fritz Hollings,103,1992,1.83334,Federal,Senate
-H000725,Fritz Hollings,104,1994,1.421151,Federal,Senate
-H000725,Fritz Hollings,105,1996,0.607845,Federal,Senate
-H000725,Fritz Hollings,106,1998,0.829892,Federal,Senate
-H000725,Fritz Hollings,107,2000,3.928717,Federal,Senate
-H000725,Fritz Hollings,108,2002,0.989168,Federal,Senate
+H000725,Fritz Hollings,93,1973,0.517857,Federal,Senate
+H000725,Fritz Hollings,94,1975,0.962104,Federal,Senate
+H000725,Fritz Hollings,95,1977,0.471166,Federal,Senate
+H000725,Fritz Hollings,96,1979,0.803019,Federal,Senate
+H000725,Fritz Hollings,97,1981,0.339766,Federal,Senate
+H000725,Fritz Hollings,98,1983,0.319022,Federal,Senate
+H000725,Fritz Hollings,99,1985,0.10927,Federal,Senate
+H000725,Fritz Hollings,100,1987,1.925936,Federal,Senate
+H000725,Fritz Hollings,101,1989,2.401475,Federal,Senate
+H000725,Fritz Hollings,102,1991,1.913668,Federal,Senate
+H000725,Fritz Hollings,103,1993,1.83334,Federal,Senate
+H000725,Fritz Hollings,104,1995,1.421151,Federal,Senate
+H000725,Fritz Hollings,105,1997,0.607845,Federal,Senate
+H000725,Fritz Hollings,106,1999,0.829892,Federal,Senate
+H000725,Fritz Hollings,107,2001,3.928717,Federal,Senate
+H000725,Fritz Hollings,108,2003,0.989168,Federal,Senate
 H000762,Darlene Hooley,105,1997,0.072323,Federal,House
 H000762,Darlene Hooley,106,1999,0.266588,Federal,House
 H000762,Darlene Hooley,107,2001,0.499236,Federal,House
@@ -3367,34 +3367,34 @@ H000878,Carroll Hubbard,99,1985,0.276384,Federal,House
 H000878,Carroll Hubbard,100,1987,0.107209,Federal,House
 H000878,Carroll Hubbard,101,1989,0.071709,Federal,House
 H000878,Carroll Hubbard,102,1991,0.05433,Federal,House
-H000905,Walter Huddleston,93,1972,0.014834,Federal,Senate
-H000905,Walter Huddleston,94,1974,0.753227,Federal,Senate
-H000905,Walter Huddleston,95,1976,1.784175,Federal,Senate
-H000905,Walter Huddleston,96,1978,0.609817,Federal,Senate
-H000905,Walter Huddleston,97,1980,0.630665,Federal,Senate
-H000905,Walter Huddleston,98,1982,0.368239,Federal,Senate
-H000951,Gordon Humphrey,96,1978,0.028762,Federal,Senate
-H000951,Gordon Humphrey,97,1980,0.472631,Federal,Senate
-H000951,Gordon Humphrey,98,1982,1.027223,Federal,Senate
-H000951,Gordon Humphrey,99,1984,0.47602,Federal,Senate
-H000951,Gordon Humphrey,100,1986,0.449662,Federal,Senate
-H000951,Gordon Humphrey,101,1988,0.319625,Federal,Senate
+H000905,Walter Huddleston,93,1973,0.014834,Federal,Senate
+H000905,Walter Huddleston,94,1975,0.753227,Federal,Senate
+H000905,Walter Huddleston,95,1977,1.784175,Federal,Senate
+H000905,Walter Huddleston,96,1979,0.609817,Federal,Senate
+H000905,Walter Huddleston,97,1981,0.630665,Federal,Senate
+H000905,Walter Huddleston,98,1983,0.368239,Federal,Senate
+H000951,Gordon Humphrey,96,1979,0.028762,Federal,Senate
+H000951,Gordon Humphrey,97,1981,0.472631,Federal,Senate
+H000951,Gordon Humphrey,98,1983,1.027223,Federal,Senate
+H000951,Gordon Humphrey,99,1985,0.47602,Federal,Senate
+H000951,Gordon Humphrey,100,1987,0.449662,Federal,Senate
+H000951,Gordon Humphrey,101,1989,0.319625,Federal,Senate
 H000951,Gordon Humphrey,1991-1992,1991,0.604172,State,Upper
 H001015,Tim Hutchinson,103,1993,0.047005,Federal,House
 H001015,Tim Hutchinson,104,1995,4.257744,Federal,House
-H001015,Tim Hutchinson,105,1996,0.269172,Federal,Senate
-H001015,Tim Hutchinson,106,1998,0.230476,Federal,Senate
-H001015,Tim Hutchinson,107,2000,0.661221,Federal,Senate
-H001016,Kay Bailey Hutchison,103,1992,0.364317,Federal,Senate
-H001016,Kay Bailey Hutchison,104,1994,0.836899,Federal,Senate
-H001016,Kay Bailey Hutchison,105,1996,1.453257,Federal,Senate
-H001016,Kay Bailey Hutchison,106,1998,1.47172,Federal,Senate
-H001016,Kay Bailey Hutchison,107,2000,1.668496,Federal,Senate
-H001016,Kay Bailey Hutchison,108,2002,1.382952,Federal,Senate
-H001016,Kay Bailey Hutchison,109,2004,1.574931,Federal,Senate
-H001016,Kay Bailey Hutchison,110,2006,0.429212,Federal,Senate
-H001016,Kay Bailey Hutchison,111,2008,1.192928,Federal,Senate
-H001016,Kay Bailey Hutchison,112,2010,0.465034,Federal,Senate
+H001015,Tim Hutchinson,105,1997,0.269172,Federal,Senate
+H001015,Tim Hutchinson,106,1999,0.230476,Federal,Senate
+H001015,Tim Hutchinson,107,2001,0.661221,Federal,Senate
+H001016,Kay Bailey Hutchison,103,1993,0.364317,Federal,Senate
+H001016,Kay Bailey Hutchison,104,1995,0.836899,Federal,Senate
+H001016,Kay Bailey Hutchison,105,1997,1.453257,Federal,Senate
+H001016,Kay Bailey Hutchison,106,1999,1.47172,Federal,Senate
+H001016,Kay Bailey Hutchison,107,2001,1.668496,Federal,Senate
+H001016,Kay Bailey Hutchison,108,2003,1.382952,Federal,Senate
+H001016,Kay Bailey Hutchison,109,2005,1.574931,Federal,Senate
+H001016,Kay Bailey Hutchison,110,2007,0.429212,Federal,Senate
+H001016,Kay Bailey Hutchison,111,2009,1.192928,Federal,Senate
+H001016,Kay Bailey Hutchison,112,2011,0.465034,Federal,Senate
 H001018,Earl Hutto,96,1979,0.214835,Federal,House
 H001018,Earl Hutto,97,1981,0.426013,Federal,House
 H001018,Earl Hutto,98,1983,0.151856,Federal,House
@@ -3469,20 +3469,20 @@ H001038,Brian Higgins,117,2021,0.340405,Federal,House
 H001038,Brian Higgins,118,2023,0.060576,Federal,House
 H001041,Dean Heller,110,2007,1.012938,Federal,House
 H001041,Dean Heller,111,2009,1.273829,Federal,House
-H001041,Dean Heller,112,2010,0.349135,Federal,Senate
 H001041,Dean Heller,112,2011,0.120789,Federal,House
-H001041,Dean Heller,113,2012,0.697139,Federal,Senate
-H001041,Dean Heller,114,2014,1.508152,Federal,Senate
-H001041,Dean Heller,115,2016,1.647605,Federal,Senate
+H001041,Dean Heller,112,2011,0.349135,Federal,Senate
+H001041,Dean Heller,113,2013,0.697139,Federal,Senate
+H001041,Dean Heller,114,2015,1.508152,Federal,Senate
+H001041,Dean Heller,115,2017,1.647605,Federal,Senate
 H001042,Mazie Hirono,110,2007,0.486651,Federal,House
 H001042,Mazie Hirono,111,2009,0.297438,Federal,House
 H001042,Mazie Hirono,112,2011,0.335525,Federal,House
-H001042,Mazie Hirono,113,2012,0.556676,Federal,Senate
-H001042,Mazie Hirono,114,2014,0.825504,Federal,Senate
-H001042,Mazie Hirono,115,2016,1.289364,Federal,Senate
-H001042,Mazie Hirono,116,2018,0.165784,Federal,Senate
-H001042,Mazie Hirono,117,2020,1.060848,Federal,Senate
-H001042,Mazie Hirono,118,2022,0.284616,Federal,Senate
+H001042,Mazie Hirono,113,2013,0.556676,Federal,Senate
+H001042,Mazie Hirono,114,2015,0.825504,Federal,Senate
+H001042,Mazie Hirono,115,2017,1.289364,Federal,Senate
+H001042,Mazie Hirono,116,2019,0.165784,Federal,Senate
+H001042,Mazie Hirono,117,2021,1.060848,Federal,Senate
+H001042,Mazie Hirono,118,2023,0.284616,Federal,Senate
 H001044,Debbie Halvorson,1997-1998,1997,0.664238,State,Upper
 H001044,Debbie Halvorson,1999-2000,1999,0.456032,State,Upper
 H001044,Debbie Halvorson,2001-2002,2001,0.568504,State,Upper
@@ -3495,9 +3495,9 @@ H001049,Kay Hagan,2001-2002,2001,0.938273,State,Upper
 H001049,Kay Hagan,2003-2004,2003,1.271743,State,Upper
 H001049,Kay Hagan,2005-2006,2005,1.366547,State,Upper
 H001049,Kay Hagan,2007-2008,2007,0.891078,State,Upper
-H001049,Kay Hagan,111,2008,0.281957,Federal,Senate
-H001049,Kay Hagan,112,2010,0.644346,Federal,Senate
-H001049,Kay Hagan,113,2012,0.820708,Federal,Senate
+H001049,Kay Hagan,111,2009,0.281957,Federal,Senate
+H001049,Kay Hagan,112,2011,0.644346,Federal,Senate
+H001049,Kay Hagan,113,2013,0.820708,Federal,Senate
 H001050,Colleen Hanabusa,1999-2000,1999,0.714314,State,Upper
 H001050,Colleen Hanabusa,2001-2002,2001,0.701538,State,Upper
 H001050,Colleen Hanabusa,2003-2004,2003,1.82488,State,Upper
@@ -3597,17 +3597,17 @@ H001070,Cresent Hardy,114,2015,0.645826,Federal,House
 H001076,Maggie Hassan,2005-2006,2005,0.794549,State,Upper
 H001076,Maggie Hassan,2007-2008,2007,1.594178,State,Upper
 H001076,Maggie Hassan,2009-2010,2009,2.011424,State,Upper
-H001076,Maggie Hassan,115,2016,0.574681,Federal,Senate
-H001076,Maggie Hassan,116,2018,0.720282,Federal,Senate
-H001076,Maggie Hassan,117,2020,1.752995,Federal,Senate
-H001076,Maggie Hassan,118,2022,1.287442,Federal,Senate
+H001076,Maggie Hassan,115,2017,0.574681,Federal,Senate
+H001076,Maggie Hassan,116,2019,0.720282,Federal,Senate
+H001076,Maggie Hassan,117,2021,1.752995,Federal,Senate
+H001076,Maggie Hassan,118,2023,1.287442,Federal,Senate
 H001079,Cindy Hyde-Smith,2000-2003,2000,0.0,State,Upper
 H001079,Cindy Hyde-Smith,2004-2007,2004,0.849284,State,Upper
 H001079,Cindy Hyde-Smith,2008-2011,2008,1.307139,State,Upper
-H001079,Cindy Hyde-Smith,115,2016,0.021988,Federal,Senate
-H001079,Cindy Hyde-Smith,116,2018,0.119273,Federal,Senate
-H001079,Cindy Hyde-Smith,117,2020,0.022469,Federal,Senate
-H001079,Cindy Hyde-Smith,118,2022,0.118641,Federal,Senate
+H001079,Cindy Hyde-Smith,115,2017,0.021988,Federal,Senate
+H001079,Cindy Hyde-Smith,116,2019,0.119273,Federal,Senate
+H001079,Cindy Hyde-Smith,117,2021,0.022469,Federal,Senate
+H001079,Cindy Hyde-Smith,118,2023,0.118641,Federal,Senate
 H001084,Yvette Herrell,2011-2012,2011,0.961052,State,Lower
 H001084,Yvette Herrell,2013-2014,2013,1.639022,State,Lower
 H001084,Yvette Herrell,2015-2016,2015,1.239684,State,Lower
@@ -3647,40 +3647,40 @@ I000024,Jim Inhofe,100,1987,0.062007,Federal,House
 I000024,Jim Inhofe,101,1989,0.121408,Federal,House
 I000024,Jim Inhofe,102,1991,0.531098,Federal,House
 I000024,Jim Inhofe,103,1993,0.015668,Federal,House
-I000024,Jim Inhofe,104,1994,0.194403,Federal,Senate
-I000024,Jim Inhofe,105,1996,0.266749,Federal,Senate
-I000024,Jim Inhofe,106,1998,0.839808,Federal,Senate
-I000024,Jim Inhofe,107,2000,0.309808,Federal,Senate
-I000024,Jim Inhofe,108,2002,1.167607,Federal,Senate
-I000024,Jim Inhofe,109,2004,3.067581,Federal,Senate
-I000024,Jim Inhofe,110,2006,0.798686,Federal,Senate
-I000024,Jim Inhofe,111,2008,0.198378,Federal,Senate
-I000024,Jim Inhofe,112,2010,0.811788,Federal,Senate
-I000024,Jim Inhofe,113,2012,0.441607,Federal,Senate
-I000024,Jim Inhofe,114,2014,1.286567,Federal,Senate
-I000024,Jim Inhofe,115,2016,0.680201,Federal,Senate
-I000024,Jim Inhofe,116,2018,1.211936,Federal,Senate
-I000024,Jim Inhofe,117,2020,0.170172,Federal,Senate
-I000025,Daniel Inouye,93,1972,1.662034,Federal,Senate
-I000025,Daniel Inouye,94,1974,1.235381,Federal,Senate
-I000025,Daniel Inouye,95,1976,1.420542,Federal,Senate
-I000025,Daniel Inouye,96,1978,2.748218,Federal,Senate
-I000025,Daniel Inouye,97,1980,1.093764,Federal,Senate
-I000025,Daniel Inouye,98,1982,1.352727,Federal,Senate
-I000025,Daniel Inouye,99,1984,1.681105,Federal,Senate
-I000025,Daniel Inouye,100,1986,3.489026,Federal,Senate
-I000025,Daniel Inouye,101,1988,2.784231,Federal,Senate
-I000025,Daniel Inouye,102,1990,3.393294,Federal,Senate
-I000025,Daniel Inouye,103,1992,1.920404,Federal,Senate
-I000025,Daniel Inouye,104,1994,0.857033,Federal,Senate
-I000025,Daniel Inouye,105,1996,0.493211,Federal,Senate
-I000025,Daniel Inouye,106,1998,0.955702,Federal,Senate
-I000025,Daniel Inouye,107,2000,0.736532,Federal,Senate
-I000025,Daniel Inouye,108,2002,0.840208,Federal,Senate
-I000025,Daniel Inouye,109,2004,1.276066,Federal,Senate
-I000025,Daniel Inouye,110,2006,2.528394,Federal,Senate
-I000025,Daniel Inouye,111,2008,0.987771,Federal,Senate
-I000025,Daniel Inouye,112,2010,0.727353,Federal,Senate
+I000024,Jim Inhofe,104,1995,0.194403,Federal,Senate
+I000024,Jim Inhofe,105,1997,0.266749,Federal,Senate
+I000024,Jim Inhofe,106,1999,0.839808,Federal,Senate
+I000024,Jim Inhofe,107,2001,0.309808,Federal,Senate
+I000024,Jim Inhofe,108,2003,1.167607,Federal,Senate
+I000024,Jim Inhofe,109,2005,3.067581,Federal,Senate
+I000024,Jim Inhofe,110,2007,0.798686,Federal,Senate
+I000024,Jim Inhofe,111,2009,0.198378,Federal,Senate
+I000024,Jim Inhofe,112,2011,0.811788,Federal,Senate
+I000024,Jim Inhofe,113,2013,0.441607,Federal,Senate
+I000024,Jim Inhofe,114,2015,1.286567,Federal,Senate
+I000024,Jim Inhofe,115,2017,0.680201,Federal,Senate
+I000024,Jim Inhofe,116,2019,1.211936,Federal,Senate
+I000024,Jim Inhofe,117,2021,0.170172,Federal,Senate
+I000025,Daniel Inouye,93,1973,1.662034,Federal,Senate
+I000025,Daniel Inouye,94,1975,1.235381,Federal,Senate
+I000025,Daniel Inouye,95,1977,1.420542,Federal,Senate
+I000025,Daniel Inouye,96,1979,2.748218,Federal,Senate
+I000025,Daniel Inouye,97,1981,1.093764,Federal,Senate
+I000025,Daniel Inouye,98,1983,1.352727,Federal,Senate
+I000025,Daniel Inouye,99,1985,1.681105,Federal,Senate
+I000025,Daniel Inouye,100,1987,3.489026,Federal,Senate
+I000025,Daniel Inouye,101,1989,2.784231,Federal,Senate
+I000025,Daniel Inouye,102,1991,3.393294,Federal,Senate
+I000025,Daniel Inouye,103,1993,1.920404,Federal,Senate
+I000025,Daniel Inouye,104,1995,0.857033,Federal,Senate
+I000025,Daniel Inouye,105,1997,0.493211,Federal,Senate
+I000025,Daniel Inouye,106,1999,0.955702,Federal,Senate
+I000025,Daniel Inouye,107,2001,0.736532,Federal,Senate
+I000025,Daniel Inouye,108,2003,0.840208,Federal,Senate
+I000025,Daniel Inouye,109,2005,1.276066,Federal,Senate
+I000025,Daniel Inouye,110,2007,2.528394,Federal,Senate
+I000025,Daniel Inouye,111,2009,0.987771,Federal,Senate
+I000025,Daniel Inouye,112,2011,0.727353,Federal,Senate
 I000026,Jay Inslee,1991-1992,1991,0.538392,State,Lower
 I000026,Jay Inslee,103,1993,0.555133,Federal,House
 I000026,Jay Inslee,106,1999,0.13879,Federal,House
@@ -3700,14 +3700,14 @@ I000047,Ernest Istook,109,2005,0.028034,Federal,House
 I000055,Johnny Isakson,106,1999,0.185053,Federal,House
 I000055,Johnny Isakson,107,2001,0.51742,Federal,House
 I000055,Johnny Isakson,108,2003,0.086333,Federal,House
-I000055,Johnny Isakson,109,2004,0.512109,Federal,Senate
-I000055,Johnny Isakson,110,2006,0.460243,Federal,Senate
-I000055,Johnny Isakson,111,2008,0.161828,Federal,Senate
-I000055,Johnny Isakson,112,2010,1.071195,Federal,Senate
-I000055,Johnny Isakson,113,2012,0.160105,Federal,Senate
-I000055,Johnny Isakson,114,2014,1.186708,Federal,Senate
-I000055,Johnny Isakson,115,2016,1.048097,Federal,Senate
-I000055,Johnny Isakson,116,2018,0.39156,Federal,Senate
+I000055,Johnny Isakson,109,2005,0.512109,Federal,Senate
+I000055,Johnny Isakson,110,2007,0.460243,Federal,Senate
+I000055,Johnny Isakson,111,2009,0.161828,Federal,Senate
+I000055,Johnny Isakson,112,2011,1.071195,Federal,Senate
+I000055,Johnny Isakson,113,2013,0.160105,Federal,Senate
+I000055,Johnny Isakson,114,2015,1.186708,Federal,Senate
+I000055,Johnny Isakson,115,2017,1.048097,Federal,Senate
+I000055,Johnny Isakson,116,2019,0.39156,Federal,Senate
 J000020,Chris Jacobs,2017-2018,2017,0.699448,State,Upper
 J000020,Chris Jacobs,116,2019,0.01988,Federal,House
 J000020,Chris Jacobs,2019-2020,2019,0.31221,State,Upper
@@ -3739,15 +3739,15 @@ J000072,Jim Jeffords,97,1981,0.408346,Federal,House
 J000072,Jim Jeffords,98,1983,1.273365,Federal,House
 J000072,Jim Jeffords,99,1985,0.940689,Federal,House
 J000072,Jim Jeffords,100,1987,1.551575,Federal,House
-J000072,Jim Jeffords,101,1988,0.562777,Federal,Senate
-J000072,Jim Jeffords,102,1990,0.510693,Federal,Senate
-J000072,Jim Jeffords,103,1992,0.554298,Federal,Senate
-J000072,Jim Jeffords,104,1994,0.82498,Federal,Senate
-J000072,Jim Jeffords,105,1996,2.666442,Federal,Senate
-J000072,Jim Jeffords,106,1998,1.531247,Federal,Senate
-J000072,Jim Jeffords,107,2000,1.396857,Federal,Senate
-J000072,Jim Jeffords,108,2002,0.391645,Federal,Senate
-J000072,Jim Jeffords,109,2004,1.098729,Federal,Senate
+J000072,Jim Jeffords,101,1989,0.562777,Federal,Senate
+J000072,Jim Jeffords,102,1991,0.510693,Federal,Senate
+J000072,Jim Jeffords,103,1993,0.554298,Federal,Senate
+J000072,Jim Jeffords,104,1995,0.82498,Federal,Senate
+J000072,Jim Jeffords,105,1997,2.666442,Federal,Senate
+J000072,Jim Jeffords,106,1999,1.531247,Federal,Senate
+J000072,Jim Jeffords,107,2001,1.396857,Federal,Senate
+J000072,Jim Jeffords,108,2003,0.391645,Federal,Senate
+J000072,Jim Jeffords,109,2005,1.098729,Federal,Senate
 J000082,Bill Jenkins,105,1997,0.036162,Federal,House
 J000082,Bill Jenkins,106,1999,0.248083,Federal,House
 J000082,Bill Jenkins,107,2001,0.756816,Federal,House
@@ -3756,9 +3756,9 @@ J000082,Bill Jenkins,109,2005,0.290256,Federal,House
 J000099,John Jenrette,94,1975,0.138723,Federal,House
 J000099,John Jenrette,95,1977,0.27682,Federal,House
 J000099,John Jenrette,96,1979,0.110084,Federal,House
-J000101,Roger Jepsen,96,1978,0.162986,Federal,Senate
-J000101,Roger Jepsen,97,1980,1.138033,Federal,Senate
-J000101,Roger Jepsen,98,1982,1.20459,Federal,Senate
+J000101,Roger Jepsen,96,1979,0.162986,Federal,Senate
+J000101,Roger Jepsen,97,1981,1.138033,Federal,Senate
+J000101,Roger Jepsen,98,1983,1.20459,Federal,Senate
 J000110,Christopher John,105,1997,0.054242,Federal,House
 J000110,Christopher John,106,1999,0.334317,Federal,House
 J000110,Christopher John,107,2001,0.486206,Federal,House
@@ -3818,31 +3818,31 @@ J000177,Tim Johnson,101,1989,1.543087,Federal,House
 J000177,Tim Johnson,102,1991,0.990172,Federal,House
 J000177,Tim Johnson,103,1993,0.75487,Federal,House
 J000177,Tim Johnson,104,1995,1.459419,Federal,House
-J000177,Tim Johnson,105,1996,0.753569,Federal,Senate
-J000177,Tim Johnson,106,1998,0.706123,Federal,Senate
-J000177,Tim Johnson,107,2000,0.978506,Federal,Senate
-J000177,Tim Johnson,108,2002,0.334399,Federal,Senate
-J000177,Tim Johnson,109,2004,0.941713,Federal,Senate
-J000177,Tim Johnson,110,2006,0.289183,Federal,Senate
-J000177,Tim Johnson,111,2008,0.687202,Federal,Senate
-J000177,Tim Johnson,112,2010,1.414774,Federal,Senate
-J000177,Tim Johnson,113,2012,0.934691,Federal,Senate
+J000177,Tim Johnson,105,1997,0.753569,Federal,Senate
+J000177,Tim Johnson,106,1999,0.706123,Federal,Senate
+J000177,Tim Johnson,107,2001,0.978506,Federal,Senate
+J000177,Tim Johnson,108,2003,0.334399,Federal,Senate
+J000177,Tim Johnson,109,2005,0.941713,Federal,Senate
+J000177,Tim Johnson,110,2007,0.289183,Federal,Senate
+J000177,Tim Johnson,111,2009,0.687202,Federal,Senate
+J000177,Tim Johnson,112,2011,1.414774,Federal,Senate
+J000177,Tim Johnson,113,2013,0.934691,Federal,Senate
 J000187,Harry Johnston,101,1989,0.031552,Federal,House
 J000187,Harry Johnston,102,1991,0.090869,Federal,House
 J000187,Harry Johnston,103,1993,1.570944,Federal,House
 J000187,Harry Johnston,104,1995,0.134302,Federal,House
-J000189,J. Bennett Johnston,93,1972,0.69266,Federal,Senate
-J000189,J. Bennett Johnston,94,1974,0.395678,Federal,Senate
-J000189,J. Bennett Johnston,95,1976,0.743145,Federal,Senate
-J000189,J. Bennett Johnston,96,1978,0.962238,Federal,Senate
-J000189,J. Bennett Johnston,97,1980,0.489207,Federal,Senate
-J000189,J. Bennett Johnston,98,1982,0.507118,Federal,Senate
-J000189,J. Bennett Johnston,99,1984,0.881313,Federal,Senate
-J000189,J. Bennett Johnston,100,1986,3.297034,Federal,Senate
-J000189,J. Bennett Johnston,101,1988,3.18216,Federal,Senate
-J000189,J. Bennett Johnston,102,1990,2.135659,Federal,Senate
-J000189,J. Bennett Johnston,103,1992,3.450912,Federal,Senate
-J000189,J. Bennett Johnston,104,1994,0.541217,Federal,Senate
+J000189,J. Bennett Johnston,93,1973,0.69266,Federal,Senate
+J000189,J. Bennett Johnston,94,1975,0.395678,Federal,Senate
+J000189,J. Bennett Johnston,95,1977,0.743145,Federal,Senate
+J000189,J. Bennett Johnston,96,1979,0.962238,Federal,Senate
+J000189,J. Bennett Johnston,97,1981,0.489207,Federal,Senate
+J000189,J. Bennett Johnston,98,1983,0.507118,Federal,Senate
+J000189,J. Bennett Johnston,99,1985,0.881313,Federal,Senate
+J000189,J. Bennett Johnston,100,1987,3.297034,Federal,Senate
+J000189,J. Bennett Johnston,101,1989,3.18216,Federal,Senate
+J000189,J. Bennett Johnston,102,1991,2.135659,Federal,Senate
+J000189,J. Bennett Johnston,103,1993,3.450912,Federal,Senate
+J000189,J. Bennett Johnston,104,1995,0.541217,Federal,Senate
 J000255,Walter B. Jones Jr.,104,1995,1.387218,Federal,House
 J000255,Walter B. Jones Jr.,105,1997,1.694989,Federal,House
 J000255,Walter B. Jones Jr.,106,1999,0.94788,Federal,House
@@ -3946,12 +3946,12 @@ K000016,John Kasich,105,1997,2.565639,Federal,House
 K000016,John Kasich,106,1999,0.13879,Federal,House
 K000019,Bob Kasten,94,1975,0.12038,Federal,House
 K000019,Bob Kasten,95,1977,0.214746,Federal,House
-K000019,Bob Kasten,97,1980,0.594808,Federal,Senate
-K000019,Bob Kasten,98,1982,0.914384,Federal,Senate
-K000019,Bob Kasten,99,1984,1.485367,Federal,Senate
-K000019,Bob Kasten,100,1986,0.091723,Federal,Senate
-K000019,Bob Kasten,101,1988,0.340135,Federal,Senate
-K000019,Bob Kasten,102,1990,0.427687,Federal,Senate
+K000019,Bob Kasten,97,1981,0.594808,Federal,Senate
+K000019,Bob Kasten,98,1983,0.914384,Federal,Senate
+K000019,Bob Kasten,99,1985,1.485367,Federal,Senate
+K000019,Bob Kasten,100,1987,0.091723,Federal,Senate
+K000019,Bob Kasten,101,1989,0.340135,Federal,Senate
+K000019,Bob Kasten,102,1991,0.427687,Federal,Senate
 K000025,Abraham Kazen Jr.,93,1973,0.042381,Federal,House
 K000025,Abraham Kazen Jr.,94,1975,0.024076,Federal,House
 K000025,Abraham Kazen Jr.,95,1977,0.122525,Federal,House
@@ -4280,18 +4280,18 @@ L000295,Tom Lewis,100,1987,1.590823,Federal,House
 L000295,Tom Lewis,101,1989,0.556227,Federal,House
 L000295,Tom Lewis,102,1991,0.1528,Federal,House
 L000295,Tom Lewis,103,1993,0.442768,Federal,House
-L000304,Joe Lieberman,101,1988,0.743761,Federal,Senate
-L000304,Joe Lieberman,102,1990,0.294054,Federal,Senate
-L000304,Joe Lieberman,103,1992,0.503351,Federal,Senate
-L000304,Joe Lieberman,104,1994,0.093866,Federal,Senate
-L000304,Joe Lieberman,105,1996,0.382147,Federal,Senate
-L000304,Joe Lieberman,106,1998,0.259866,Federal,Senate
-L000304,Joe Lieberman,107,2000,1.604786,Federal,Senate
-L000304,Joe Lieberman,108,2002,0.473109,Federal,Senate
-L000304,Joe Lieberman,109,2004,0.759372,Federal,Senate
-L000304,Joe Lieberman,110,2006,1.076695,Federal,Senate
-L000304,Joe Lieberman,111,2008,3.805824,Federal,Senate
-L000304,Joe Lieberman,112,2010,4.061723,Federal,Senate
+L000304,Joe Lieberman,101,1989,0.743761,Federal,Senate
+L000304,Joe Lieberman,102,1991,0.294054,Federal,Senate
+L000304,Joe Lieberman,103,1993,0.503351,Federal,Senate
+L000304,Joe Lieberman,104,1995,0.093866,Federal,Senate
+L000304,Joe Lieberman,105,1997,0.382147,Federal,Senate
+L000304,Joe Lieberman,106,1999,0.259866,Federal,Senate
+L000304,Joe Lieberman,107,2001,1.604786,Federal,Senate
+L000304,Joe Lieberman,108,2003,0.473109,Federal,Senate
+L000304,Joe Lieberman,109,2005,0.759372,Federal,Senate
+L000304,Joe Lieberman,110,2007,1.076695,Federal,Senate
+L000304,Joe Lieberman,111,2009,3.805824,Federal,Senate
+L000304,Joe Lieberman,112,2011,4.061723,Federal,Senate
 L000321,John Linder,103,1993,0.0,Federal,House
 L000321,John Linder,104,1995,0.022957,Federal,House
 L000321,John Linder,105,1997,0.155332,Federal,House
@@ -4324,15 +4324,15 @@ L000521,William Luther,104,1995,0.038261,Federal,House
 L000521,William Luther,105,1997,0.108485,Federal,House
 L000521,William Luther,106,1999,0.107948,Federal,House
 L000521,William Luther,107,2001,0.124856,Federal,House
-L000550,Mary Landrieu,105,1996,0.265012,Federal,Senate
-L000550,Mary Landrieu,106,1998,0.211636,Federal,Senate
-L000550,Mary Landrieu,107,2000,0.81187,Federal,Senate
-L000550,Mary Landrieu,108,2002,0.713298,Federal,Senate
-L000550,Mary Landrieu,109,2004,0.662259,Federal,Senate
-L000550,Mary Landrieu,110,2006,1.070806,Federal,Senate
-L000550,Mary Landrieu,111,2008,2.493497,Federal,Senate
-L000550,Mary Landrieu,112,2010,2.941382,Federal,Senate
-L000550,Mary Landrieu,113,2012,1.106646,Federal,Senate
+L000550,Mary Landrieu,105,1997,0.265012,Federal,Senate
+L000550,Mary Landrieu,106,1999,0.211636,Federal,Senate
+L000550,Mary Landrieu,107,2001,0.81187,Federal,Senate
+L000550,Mary Landrieu,108,2003,0.713298,Federal,Senate
+L000550,Mary Landrieu,109,2005,0.662259,Federal,Senate
+L000550,Mary Landrieu,110,2007,1.070806,Federal,Senate
+L000550,Mary Landrieu,111,2009,2.493497,Federal,Senate
+L000550,Mary Landrieu,112,2011,2.941382,Federal,Senate
+L000550,Mary Landrieu,113,2013,1.106646,Federal,Senate
 L000551,Barbara Lee,1993-1994,1993,1.19428,State,Lower
 L000551,Barbara Lee,1995-1996,1995,0.394564,State,Lower
 L000551,Barbara Lee,105,1997,0.018081,Federal,House
@@ -4474,8 +4474,8 @@ L000571,Cynthia Lummis,111,2009,0.603807,Federal,House
 L000571,Cynthia Lummis,112,2011,0.72499,Federal,House
 L000571,Cynthia Lummis,113,2013,2.202085,Federal,House
 L000571,Cynthia Lummis,114,2015,1.460457,Federal,House
-L000571,Cynthia Lummis,117,2020,0.396331,Federal,Senate
-L000571,Cynthia Lummis,118,2022,0.523565,Federal,Senate
+L000571,Cynthia Lummis,117,2021,0.396331,Federal,Senate
+L000571,Cynthia Lummis,118,2023,0.523565,Federal,Senate
 L000573,Raul Labrador,2007-2008,2007,0.975724,State,Lower
 L000573,Raul Labrador,2009-2010,2009,0.921704,State,Lower
 L000573,Raul Labrador,112,2011,0.657885,Federal,House
@@ -4574,10 +4574,10 @@ M000041,Edward Madigan,99,1985,1.270375,Federal,House
 M000041,Edward Madigan,100,1987,1.580989,Federal,House
 M000041,Edward Madigan,101,1989,0.884978,Federal,House
 M000041,Edward Madigan,102,1991,0.0,Federal,House
-M000053,Warren Magnuson,93,1972,5.693398,Federal,Senate
-M000053,Warren Magnuson,94,1974,3.428118,Federal,Senate
-M000053,Warren Magnuson,95,1976,4.65358,Federal,Senate
-M000053,Warren Magnuson,96,1978,0.719361,Federal,Senate
+M000053,Warren Magnuson,93,1973,5.693398,Federal,Senate
+M000053,Warren Magnuson,94,1975,3.428118,Federal,Senate
+M000053,Warren Magnuson,95,1977,4.65358,Federal,Senate
+M000053,Warren Magnuson,96,1979,0.719361,Federal,Senate
 M000090,James H. Maloney,105,1997,0.108485,Federal,House
 M000090,James H. Maloney,106,1999,0.123369,Federal,House
 M000090,James H. Maloney,107,2001,0.15607,Federal,House
@@ -4599,13 +4599,13 @@ M000133,Ed Markey,109,2005,0.667763,Federal,House
 M000133,Ed Markey,110,2007,1.284136,Federal,House
 M000133,Ed Markey,111,2009,1.551304,Federal,House
 M000133,Ed Markey,112,2011,1.079933,Federal,House
-M000133,Ed Markey,113,2012,0.358976,Federal,Senate
 M000133,Ed Markey,113,2013,0.486668,Federal,House
-M000133,Ed Markey,114,2014,0.653765,Federal,Senate
-M000133,Ed Markey,115,2016,0.632605,Federal,Senate
-M000133,Ed Markey,116,2018,0.780282,Federal,Senate
-M000133,Ed Markey,117,2020,1.360317,Federal,Senate
-M000133,Ed Markey,118,2022,1.156228,Federal,Senate
+M000133,Ed Markey,113,2013,0.358976,Federal,Senate
+M000133,Ed Markey,114,2015,0.653765,Federal,Senate
+M000133,Ed Markey,115,2017,0.632605,Federal,Senate
+M000133,Ed Markey,116,2019,0.780282,Federal,Senate
+M000133,Ed Markey,117,2021,1.360317,Federal,Senate
+M000133,Ed Markey,118,2023,1.156228,Federal,Senate
 M000174,David Martin,97,1981,0.0,Federal,House
 M000174,David Martin,98,1983,0.0,Federal,House
 M000174,David Martin,99,1985,0.0,Federal,House
@@ -4631,22 +4631,22 @@ M000206,Matthew G. Martinez,103,1993,3.240793,Federal,House
 M000206,Matthew G. Martinez,104,1995,0.133915,Federal,House
 M000206,Matthew G. Martinez,105,1997,0.090404,Federal,House
 M000206,Matthew G. Martinez,106,1999,0.08019,Federal,House
-M000241,Charles Mathias,93,1972,0.589866,Federal,Senate
-M000241,Charles Mathias,94,1974,0.795698,Federal,Senate
-M000241,Charles Mathias,95,1976,1.47005,Federal,Senate
-M000241,Charles Mathias,96,1978,0.862765,Federal,Senate
-M000241,Charles Mathias,97,1980,3.064475,Federal,Senate
-M000241,Charles Mathias,98,1982,2.444148,Federal,Senate
-M000241,Charles Mathias,99,1984,2.013068,Federal,Senate
+M000241,Charles Mathias,93,1973,0.589866,Federal,Senate
+M000241,Charles Mathias,94,1975,0.795698,Federal,Senate
+M000241,Charles Mathias,95,1977,1.47005,Federal,Senate
+M000241,Charles Mathias,96,1979,0.862765,Federal,Senate
+M000241,Charles Mathias,97,1981,3.064475,Federal,Senate
+M000241,Charles Mathias,98,1983,2.444148,Federal,Senate
+M000241,Charles Mathias,99,1985,2.013068,Federal,Senate
 M000250,Spark Matsunaga,93,1973,2.063452,Federal,House
 M000250,Spark Matsunaga,94,1975,1.058009,Federal,House
-M000250,Spark Matsunaga,95,1976,0.661742,Federal,Senate
-M000250,Spark Matsunaga,96,1978,0.829295,Federal,Senate
-M000250,Spark Matsunaga,97,1980,0.505153,Federal,Senate
-M000250,Spark Matsunaga,98,1982,0.377068,Federal,Senate
-M000250,Spark Matsunaga,99,1984,0.371223,Federal,Senate
-M000250,Spark Matsunaga,100,1986,0.809937,Federal,Senate
-M000250,Spark Matsunaga,101,1988,1.030295,Federal,Senate
+M000250,Spark Matsunaga,95,1977,0.661742,Federal,Senate
+M000250,Spark Matsunaga,96,1979,0.829295,Federal,Senate
+M000250,Spark Matsunaga,97,1981,0.505153,Federal,Senate
+M000250,Spark Matsunaga,98,1983,0.377068,Federal,Senate
+M000250,Spark Matsunaga,99,1985,0.371223,Federal,Senate
+M000250,Spark Matsunaga,100,1987,0.809937,Federal,Senate
+M000250,Spark Matsunaga,101,1989,1.030295,Federal,Senate
 M000260,Jim Mattox,95,1977,0.01387,Federal,House
 M000260,Jim Mattox,96,1979,0.079865,Federal,House
 M000260,Jim Mattox,97,1981,0.017207,Federal,House
@@ -4678,15 +4678,15 @@ M000340,Robert McClory,94,1975,0.177703,Federal,House
 M000340,Robert McClory,95,1977,0.078178,Federal,House
 M000340,Robert McClory,96,1979,0.41126,Federal,House
 M000340,Robert McClory,97,1981,0.503008,Federal,House
-M000346,James A. McClure,93,1972,0.598444,Federal,Senate
-M000346,James A. McClure,94,1974,0.666502,Federal,Senate
-M000346,James A. McClure,95,1976,0.523665,Federal,Senate
-M000346,James A. McClure,96,1978,0.48505,Federal,Senate
-M000346,James A. McClure,97,1980,4.261936,Federal,Senate
-M000346,James A. McClure,98,1982,3.197035,Federal,Senate
-M000346,James A. McClure,99,1984,1.732266,Federal,Senate
-M000346,James A. McClure,100,1986,0.556169,Federal,Senate
-M000346,James A. McClure,101,1988,0.630119,Federal,Senate
+M000346,James A. McClure,93,1973,0.598444,Federal,Senate
+M000346,James A. McClure,94,1975,0.666502,Federal,Senate
+M000346,James A. McClure,95,1977,0.523665,Federal,Senate
+M000346,James A. McClure,96,1979,0.48505,Federal,Senate
+M000346,James A. McClure,97,1981,4.261936,Federal,Senate
+M000346,James A. McClure,98,1983,3.197035,Federal,Senate
+M000346,James A. McClure,99,1985,1.732266,Federal,Senate
+M000346,James A. McClure,100,1987,0.556169,Federal,Senate
+M000346,James A. McClure,101,1989,0.630119,Federal,Senate
 M000365,Mike McCormack,93,1973,2.552374,Federal,House
 M000365,Mike McCormack,94,1975,1.020093,Federal,House
 M000365,Mike McCormack,95,1977,1.502235,Federal,House
@@ -4779,43 +4779,43 @@ M000628,Carrie Meek,106,1999,0.614609,Federal,House
 M000628,Carrie Meek,107,2001,1.152636,Federal,House
 M000635,John Melcher,93,1973,2.459519,Federal,House
 M000635,John Melcher,94,1975,3.199208,Federal,House
-M000635,John Melcher,95,1976,0.143917,Federal,Senate
-M000635,John Melcher,96,1978,2.609427,Federal,Senate
-M000635,John Melcher,97,1980,1.30631,Federal,Senate
-M000635,John Melcher,98,1982,1.05503,Federal,Senate
-M000635,John Melcher,99,1984,0.524025,Federal,Senate
-M000635,John Melcher,100,1986,2.684746,Federal,Senate
+M000635,John Melcher,95,1977,0.143917,Federal,Senate
+M000635,John Melcher,96,1979,2.609427,Federal,Senate
+M000635,John Melcher,97,1981,1.30631,Federal,Senate
+M000635,John Melcher,98,1983,1.05503,Federal,Senate
+M000635,John Melcher,99,1985,0.524025,Federal,Senate
+M000635,John Melcher,100,1987,2.684746,Federal,Senate
 M000639,Bob Menendez,103,1993,0.142029,Federal,House
 M000639,Bob Menendez,104,1995,0.114784,Federal,House
 M000639,Bob Menendez,105,1997,1.407415,Federal,House
 M000639,Bob Menendez,106,1999,0.391142,Federal,House
 M000639,Bob Menendez,107,2001,0.255545,Federal,House
 M000639,Bob Menendez,108,2003,0.494855,Federal,House
-M000639,Bob Menendez,109,2004,0.226757,Federal,Senate
 M000639,Bob Menendez,109,2005,1.139797,Federal,House
-M000639,Bob Menendez,110,2006,0.482588,Federal,Senate
-M000639,Bob Menendez,111,2008,1.147615,Federal,Senate
-M000639,Bob Menendez,112,2010,1.272445,Federal,Senate
-M000639,Bob Menendez,113,2012,4.522391,Federal,Senate
-M000639,Bob Menendez,114,2014,0.54965,Federal,Senate
-M000639,Bob Menendez,115,2016,0.916479,Federal,Senate
-M000639,Bob Menendez,116,2018,1.189735,Federal,Senate
-M000639,Bob Menendez,117,2020,2.029434,Federal,Senate
-M000639,Bob Menendez,118,2022,1.119013,Federal,Senate
+M000639,Bob Menendez,109,2005,0.226757,Federal,Senate
+M000639,Bob Menendez,110,2007,0.482588,Federal,Senate
+M000639,Bob Menendez,111,2009,1.147615,Federal,Senate
+M000639,Bob Menendez,112,2011,1.272445,Federal,Senate
+M000639,Bob Menendez,113,2013,4.522391,Federal,Senate
+M000639,Bob Menendez,114,2015,0.54965,Federal,Senate
+M000639,Bob Menendez,115,2017,0.916479,Federal,Senate
+M000639,Bob Menendez,116,2019,1.189735,Federal,Senate
+M000639,Bob Menendez,117,2021,2.029434,Federal,Senate
+M000639,Bob Menendez,118,2023,1.119013,Federal,Senate
 M000669,Jack Metcalf,1991-1992,1991,2.006272,State,Upper
 M000669,Jack Metcalf,104,1995,0.122437,Federal,House
 M000669,Jack Metcalf,105,1997,1.593093,Federal,House
 M000669,Jack Metcalf,106,1999,0.549223,Federal,House
-M000678,Howard Metzenbaum,93,1972,0.018543,Federal,Senate
-M000678,Howard Metzenbaum,95,1976,0.115727,Federal,Senate
-M000678,Howard Metzenbaum,96,1978,1.672148,Federal,Senate
-M000678,Howard Metzenbaum,97,1980,0.429809,Federal,Senate
-M000678,Howard Metzenbaum,98,1982,0.412668,Federal,Senate
-M000678,Howard Metzenbaum,99,1984,1.345488,Federal,Senate
-M000678,Howard Metzenbaum,100,1986,4.841702,Federal,Senate
-M000678,Howard Metzenbaum,101,1988,2.182586,Federal,Senate
-M000678,Howard Metzenbaum,102,1990,2.841959,Federal,Senate
-M000678,Howard Metzenbaum,103,1992,1.702526,Federal,Senate
+M000678,Howard Metzenbaum,93,1973,0.018543,Federal,Senate
+M000678,Howard Metzenbaum,95,1977,0.115727,Federal,Senate
+M000678,Howard Metzenbaum,96,1979,1.672148,Federal,Senate
+M000678,Howard Metzenbaum,97,1981,0.429809,Federal,Senate
+M000678,Howard Metzenbaum,98,1983,0.412668,Federal,Senate
+M000678,Howard Metzenbaum,99,1985,1.345488,Federal,Senate
+M000678,Howard Metzenbaum,100,1987,4.841702,Federal,Senate
+M000678,Howard Metzenbaum,101,1989,2.182586,Federal,Senate
+M000678,Howard Metzenbaum,102,1991,2.841959,Federal,Senate
+M000678,Howard Metzenbaum,103,1993,1.702526,Federal,Senate
 M000684,Jan Meyers,99,1985,0.015369,Federal,House
 M000684,Jan Meyers,100,1987,0.132012,Federal,House
 M000684,Jan Meyers,101,1989,0.625255,Federal,House
@@ -4916,13 +4916,13 @@ M000934,Jerry Moran,108,2003,0.845114,Federal,House
 M000934,Jerry Moran,109,2005,1.738878,Federal,House
 M000934,Jerry Moran,110,2007,0.609744,Federal,House
 M000934,Jerry Moran,111,2009,1.611065,Federal,House
-M000934,Jerry Moran,112,2010,0.410718,Federal,Senate
-M000934,Jerry Moran,113,2012,0.761992,Federal,Senate
-M000934,Jerry Moran,114,2014,1.406546,Federal,Senate
-M000934,Jerry Moran,115,2016,1.01198,Federal,Senate
-M000934,Jerry Moran,116,2018,2.014079,Federal,Senate
-M000934,Jerry Moran,117,2020,0.940213,Federal,Senate
-M000934,Jerry Moran,118,2022,1.196654,Federal,Senate
+M000934,Jerry Moran,112,2011,0.410718,Federal,Senate
+M000934,Jerry Moran,113,2013,0.761992,Federal,Senate
+M000934,Jerry Moran,114,2015,1.406546,Federal,Senate
+M000934,Jerry Moran,115,2017,1.01198,Federal,Senate
+M000934,Jerry Moran,116,2019,2.014079,Federal,Senate
+M000934,Jerry Moran,117,2021,0.940213,Federal,Senate
+M000934,Jerry Moran,118,2023,1.196654,Federal,Senate
 M000941,Connie Morella,100,1987,0.359242,Federal,House
 M000941,Connie Morella,101,1989,0.568121,Federal,House
 M000941,Connie Morella,102,1991,3.734318,Federal,House
@@ -4931,18 +4931,18 @@ M000941,Connie Morella,104,1995,1.250829,Federal,House
 M000941,Connie Morella,105,1997,5.819521,Federal,House
 M000941,Connie Morella,106,1999,3.207225,Federal,House
 M000941,Connie Morella,107,2001,3.352108,Federal,House
-M000956,Robert B. Morgan,94,1974,1.210191,Federal,Senate
-M000956,Robert B. Morgan,95,1976,0.271224,Federal,Senate
-M000956,Robert B. Morgan,96,1978,0.385421,Federal,Senate
+M000956,Robert B. Morgan,94,1975,1.210191,Federal,Senate
+M000956,Robert B. Morgan,95,1977,0.271224,Federal,Senate
+M000956,Robert B. Morgan,96,1979,0.385421,Federal,Senate
 M000999,Sid Morrison,97,1981,0.185736,Federal,House
 M000999,Sid Morrison,98,1983,0.311394,Federal,House
 M000999,Sid Morrison,99,1985,0.235487,Federal,House
 M000999,Sid Morrison,100,1987,1.134886,Federal,House
 M000999,Sid Morrison,101,1989,1.134838,Federal,House
 M000999,Sid Morrison,102,1991,0.179965,Federal,House
-M001025,Carol Moseley Braun,103,1992,0.864955,Federal,Senate
-M001025,Carol Moseley Braun,104,1994,0.149239,Federal,Senate
-M001025,Carol Moseley Braun,105,1996,0.213168,Federal,Senate
+M001025,Carol Moseley Braun,103,1993,0.864955,Federal,Senate
+M001025,Carol Moseley Braun,104,1995,0.149239,Federal,Senate
+M001025,Carol Moseley Braun,105,1997,0.213168,Federal,Senate
 M001044,Ronald Mottl,94,1975,0.204552,Federal,House
 M001044,Ronald Mottl,95,1977,0.431456,Federal,House
 M001044,Ronald Mottl,96,1979,0.360473,Federal,House
@@ -4958,22 +4958,22 @@ M001088,Austin J. Murphy,101,1989,1.177863,Federal,House
 M001088,Austin J. Murphy,102,1991,1.204489,Federal,House
 M001088,Austin J. Murphy,103,1993,1.086552,Federal,House
 M001111,Patty Murray,1991-1992,1991,0.46595,State,Upper
-M001111,Patty Murray,103,1992,0.77989,Federal,Senate
-M001111,Patty Murray,104,1994,0.222089,Federal,Senate
-M001111,Patty Murray,105,1996,0.52001,Federal,Senate
-M001111,Patty Murray,106,1998,0.324934,Federal,Senate
-M001111,Patty Murray,107,2000,0.74299,Federal,Senate
-M001111,Patty Murray,108,2002,0.310809,Federal,Senate
-M001111,Patty Murray,109,2004,0.284298,Federal,Senate
-M001111,Patty Murray,110,2006,0.940299,Federal,Senate
-M001111,Patty Murray,111,2008,1.678955,Federal,Senate
-M001111,Patty Murray,112,2010,2.203672,Federal,Senate
-M001111,Patty Murray,113,2012,1.781099,Federal,Senate
-M001111,Patty Murray,114,2014,0.659537,Federal,Senate
-M001111,Patty Murray,115,2016,0.233734,Federal,Senate
-M001111,Patty Murray,116,2018,0.361186,Federal,Senate
-M001111,Patty Murray,117,2020,0.451117,Federal,Senate
-M001111,Patty Murray,118,2022,0.735842,Federal,Senate
+M001111,Patty Murray,103,1993,0.77989,Federal,Senate
+M001111,Patty Murray,104,1995,0.222089,Federal,Senate
+M001111,Patty Murray,105,1997,0.52001,Federal,Senate
+M001111,Patty Murray,106,1999,0.324934,Federal,Senate
+M001111,Patty Murray,107,2001,0.74299,Federal,Senate
+M001111,Patty Murray,108,2003,0.310809,Federal,Senate
+M001111,Patty Murray,109,2005,0.284298,Federal,Senate
+M001111,Patty Murray,110,2007,0.940299,Federal,Senate
+M001111,Patty Murray,111,2009,1.678955,Federal,Senate
+M001111,Patty Murray,112,2011,2.203672,Federal,Senate
+M001111,Patty Murray,113,2013,1.781099,Federal,Senate
+M001111,Patty Murray,114,2015,0.659537,Federal,Senate
+M001111,Patty Murray,115,2017,0.233734,Federal,Senate
+M001111,Patty Murray,116,2019,0.361186,Federal,Senate
+M001111,Patty Murray,117,2021,0.451117,Federal,Senate
+M001111,Patty Murray,118,2023,0.735842,Federal,Senate
 M001120,John Murtha,93,1973,0.077526,Federal,House
 M001120,John Murtha,94,1975,0.189168,Federal,House
 M001120,John Murtha,95,1977,0.13366,Federal,House
@@ -4993,10 +4993,10 @@ M001120,John Murtha,108,2003,1.324974,Federal,House
 M001120,John Murtha,109,2005,0.0,Federal,House
 M001120,John Murtha,110,2007,1.274502,Federal,House
 M001120,John Murtha,111,2009,1.517547,Federal,House
-M001121,Edmund Muskie,93,1972,0.795924,Federal,Senate
-M001121,Edmund Muskie,94,1974,0.51927,Federal,Senate
-M001121,Edmund Muskie,95,1976,0.46285,Federal,Senate
-M001121,Edmund Muskie,96,1978,0.933895,Federal,Senate
+M001121,Edmund Muskie,93,1973,0.795924,Federal,Senate
+M001121,Edmund Muskie,94,1975,0.51927,Federal,Senate
+M001121,Edmund Muskie,95,1977,0.46285,Federal,Senate
+M001121,Edmund Muskie,96,1979,0.933895,Federal,Senate
 M001123,Raphael Musto,96,1979,0.010793,Federal,House
 M001123,Raphael Musto,1989-1990,1989,0.591312,State,Upper
 M001123,Raphael Musto,1991-1992,1991,0.761849,State,Upper
@@ -5035,9 +5035,9 @@ M001139,Gary Miller,110,2007,0.739535,Federal,House
 M001139,Gary Miller,111,2009,0.619288,Federal,House
 M001139,Gary Miller,112,2011,2.337276,Federal,House
 M001139,Gary Miller,113,2013,0.137084,Federal,House
-M001141,Zell Miller,106,1998,0.006014,Federal,Senate
-M001141,Zell Miller,107,2000,0.059184,Federal,Senate
-M001141,Zell Miller,108,2002,0.231363,Federal,Senate
+M001141,Zell Miller,106,1999,0.006014,Federal,Senate
+M001141,Zell Miller,107,2001,0.059184,Federal,Senate
+M001141,Zell Miller,108,2003,0.231363,Federal,Senate
 M001143,Betty McCollum,1995-1996,1995,1.286285,State,Lower
 M001143,Betty McCollum,1997-1998,1997,2.481664,State,Lower
 M001143,Betty McCollum,1999-2000,1999,0.772514,State,Lower
@@ -5106,17 +5106,17 @@ M001152,Marilyn Musgrave,109,2005,1.822981,Federal,House
 M001152,Marilyn Musgrave,110,2007,0.569803,Federal,House
 M001153,Lisa Murkowski,1999-2000,1999,1.879962,State,Lower
 M001153,Lisa Murkowski,2001-2002,2001,2.479432,State,Lower
-M001153,Lisa Murkowski,108,2002,1.48951,Federal,Senate
-M001153,Lisa Murkowski,109,2004,1.255431,Federal,Senate
-M001153,Lisa Murkowski,110,2006,0.858474,Federal,Senate
-M001153,Lisa Murkowski,111,2008,1.298481,Federal,Senate
-M001153,Lisa Murkowski,112,2010,1.431897,Federal,Senate
-M001153,Lisa Murkowski,113,2012,1.625204,Federal,Senate
-M001153,Lisa Murkowski,114,2014,2.763295,Federal,Senate
-M001153,Lisa Murkowski,115,2016,2.270954,Federal,Senate
-M001153,Lisa Murkowski,116,2018,2.561316,Federal,Senate
-M001153,Lisa Murkowski,117,2020,2.041229,Federal,Senate
-M001153,Lisa Murkowski,118,2022,1.084281,Federal,Senate
+M001153,Lisa Murkowski,108,2003,1.48951,Federal,Senate
+M001153,Lisa Murkowski,109,2005,1.255431,Federal,Senate
+M001153,Lisa Murkowski,110,2007,0.858474,Federal,Senate
+M001153,Lisa Murkowski,111,2009,1.298481,Federal,Senate
+M001153,Lisa Murkowski,112,2011,1.431897,Federal,Senate
+M001153,Lisa Murkowski,113,2013,1.625204,Federal,Senate
+M001153,Lisa Murkowski,114,2015,2.763295,Federal,Senate
+M001153,Lisa Murkowski,115,2017,2.270954,Federal,Senate
+M001153,Lisa Murkowski,116,2019,2.561316,Federal,Senate
+M001153,Lisa Murkowski,117,2021,2.041229,Federal,Senate
+M001153,Lisa Murkowski,118,2023,1.084281,Federal,Senate
 M001154,Brad Miller,1993-1994,1993,1.149599,State,Lower
 M001154,Brad Miller,1997-1998,1997,1.832348,State,Upper
 M001154,Brad Miller,1999-2000,1999,1.732477,State,Upper
@@ -5225,27 +5225,27 @@ M001169,Chris Murphy,2005-2006,2005,1.05521,State,Upper
 M001169,Chris Murphy,110,2007,0.721768,Federal,House
 M001169,Chris Murphy,111,2009,1.345611,Federal,House
 M001169,Chris Murphy,112,2011,0.591692,Federal,House
-M001169,Chris Murphy,113,2012,0.22968,Federal,Senate
-M001169,Chris Murphy,114,2014,0.227975,Federal,Senate
-M001169,Chris Murphy,115,2016,0.2665,Federal,Senate
-M001169,Chris Murphy,116,2018,0.259183,Federal,Senate
-M001169,Chris Murphy,117,2020,0.520789,Federal,Senate
-M001169,Chris Murphy,118,2022,0.229643,Federal,Senate
-M001170,Claire McCaskill,110,2006,0.466962,Federal,Senate
-M001170,Claire McCaskill,111,2008,1.093255,Federal,Senate
-M001170,Claire McCaskill,112,2010,0.316546,Federal,Senate
-M001170,Claire McCaskill,113,2012,1.025396,Federal,Senate
-M001170,Claire McCaskill,114,2014,0.517503,Federal,Senate
-M001170,Claire McCaskill,115,2016,1.773727,Federal,Senate
+M001169,Chris Murphy,113,2013,0.22968,Federal,Senate
+M001169,Chris Murphy,114,2015,0.227975,Federal,Senate
+M001169,Chris Murphy,115,2017,0.2665,Federal,Senate
+M001169,Chris Murphy,116,2019,0.259183,Federal,Senate
+M001169,Chris Murphy,117,2021,0.520789,Federal,Senate
+M001169,Chris Murphy,118,2023,0.229643,Federal,Senate
+M001170,Claire McCaskill,110,2007,0.466962,Federal,Senate
+M001170,Claire McCaskill,111,2009,1.093255,Federal,Senate
+M001170,Claire McCaskill,112,2011,0.316546,Federal,Senate
+M001170,Claire McCaskill,113,2013,1.025396,Federal,Senate
+M001170,Claire McCaskill,114,2015,0.517503,Federal,Senate
+M001170,Claire McCaskill,115,2017,1.773727,Federal,Senate
 M001176,Jeff Merkley,2007-2008,2007,0.366573,State,Lower
-M001176,Jeff Merkley,111,2008,0.657633,Federal,Senate
-M001176,Jeff Merkley,112,2010,0.621024,Federal,Senate
-M001176,Jeff Merkley,113,2012,0.748948,Federal,Senate
-M001176,Jeff Merkley,114,2014,0.241483,Federal,Senate
-M001176,Jeff Merkley,115,2016,0.993067,Federal,Senate
-M001176,Jeff Merkley,116,2018,2.418257,Federal,Senate
-M001176,Jeff Merkley,117,2020,1.712983,Federal,Senate
-M001176,Jeff Merkley,118,2022,2.403613,Federal,Senate
+M001176,Jeff Merkley,111,2009,0.657633,Federal,Senate
+M001176,Jeff Merkley,112,2011,0.621024,Federal,Senate
+M001176,Jeff Merkley,113,2013,0.748948,Federal,Senate
+M001176,Jeff Merkley,114,2015,0.241483,Federal,Senate
+M001176,Jeff Merkley,115,2017,0.993067,Federal,Senate
+M001176,Jeff Merkley,116,2019,2.418257,Federal,Senate
+M001176,Jeff Merkley,117,2021,1.712983,Federal,Senate
+M001176,Jeff Merkley,118,2023,2.403613,Federal,Senate
 M001177,Tom McClintock,1997-1998,1997,0.571566,State,Lower
 M001177,Tom McClintock,1999-2000,1999,0.33462,State,Lower
 M001177,Tom McClintock,2001-2002,2001,0.285448,State,Upper
@@ -5274,13 +5274,13 @@ M001182,Mick Mulvaney,113,2013,0.538021,Federal,House
 M001182,Mick Mulvaney,114,2015,0.874789,Federal,House
 M001183,Joe Manchin,1993-1994,1993,6.218879,State,Upper
 M001183,Joe Manchin,1995-1996,1995,2.861003,State,Upper
-M001183,Joe Manchin,112,2010,0.081474,Federal,Senate
-M001183,Joe Manchin,113,2012,0.508661,Federal,Senate
-M001183,Joe Manchin,114,2014,0.267081,Federal,Senate
-M001183,Joe Manchin,115,2016,0.567574,Federal,Senate
-M001183,Joe Manchin,116,2018,0.789681,Federal,Senate
-M001183,Joe Manchin,117,2020,0.617113,Federal,Senate
-M001183,Joe Manchin,118,2022,0.440192,Federal,Senate
+M001183,Joe Manchin,112,2011,0.081474,Federal,Senate
+M001183,Joe Manchin,113,2013,0.508661,Federal,Senate
+M001183,Joe Manchin,114,2015,0.267081,Federal,Senate
+M001183,Joe Manchin,115,2017,0.567574,Federal,Senate
+M001183,Joe Manchin,116,2019,0.789681,Federal,Senate
+M001183,Joe Manchin,117,2021,0.617113,Federal,Senate
+M001183,Joe Manchin,118,2023,0.440192,Federal,Senate
 M001188,Grace Meng,2009-2010,2009,0.677734,State,Lower
 M001188,Grace Meng,2011-2012,2011,0.509664,State,Lower
 M001188,Grace Meng,113,2013,1.693412,Federal,House
@@ -5457,19 +5457,19 @@ N000032,Bill Nelson,98,1983,0.089262,Federal,House
 N000032,Bill Nelson,99,1985,1.169405,Federal,House
 N000032,Bill Nelson,100,1987,1.658993,Federal,House
 N000032,Bill Nelson,101,1989,0.566643,Federal,House
-N000032,Bill Nelson,107,2000,0.176773,Federal,Senate
-N000032,Bill Nelson,108,2002,0.18847,Federal,Senate
-N000032,Bill Nelson,109,2004,0.300702,Federal,Senate
-N000032,Bill Nelson,110,2006,1.531496,Federal,Senate
-N000032,Bill Nelson,111,2008,1.537889,Federal,Senate
-N000032,Bill Nelson,112,2010,0.64256,Federal,Senate
-N000032,Bill Nelson,113,2012,1.57264,Federal,Senate
-N000032,Bill Nelson,114,2014,0.719058,Federal,Senate
-N000032,Bill Nelson,115,2016,1.458736,Federal,Senate
-N000033,Gaylord Nelson,93,1972,2.259284,Federal,Senate
-N000033,Gaylord Nelson,94,1974,0.792146,Federal,Senate
-N000033,Gaylord Nelson,95,1976,1.67165,Federal,Senate
-N000033,Gaylord Nelson,96,1978,1.971017,Federal,Senate
+N000032,Bill Nelson,107,2001,0.176773,Federal,Senate
+N000032,Bill Nelson,108,2003,0.18847,Federal,Senate
+N000032,Bill Nelson,109,2005,0.300702,Federal,Senate
+N000032,Bill Nelson,110,2007,1.531496,Federal,Senate
+N000032,Bill Nelson,111,2009,1.537889,Federal,Senate
+N000032,Bill Nelson,112,2011,0.64256,Federal,Senate
+N000032,Bill Nelson,113,2013,1.57264,Federal,Senate
+N000032,Bill Nelson,114,2015,0.719058,Federal,Senate
+N000032,Bill Nelson,115,2017,1.458736,Federal,Senate
+N000033,Gaylord Nelson,93,1973,2.259284,Federal,Senate
+N000033,Gaylord Nelson,94,1975,0.792146,Federal,Senate
+N000033,Gaylord Nelson,95,1977,1.67165,Federal,Senate
+N000033,Gaylord Nelson,96,1979,1.971017,Federal,Senate
 N000081,Bob Ney,104,1995,0.693416,Federal,House
 N000081,Bob Ney,105,1997,0.457085,Federal,House
 N000081,Bob Ney,106,1999,0.185053,Federal,House
@@ -5484,18 +5484,18 @@ N000095,Bill Nichols,97,1981,2.807302,Federal,House
 N000095,Bill Nichols,98,1983,1.69519,Federal,House
 N000095,Bill Nichols,99,1985,1.859124,Federal,House
 N000095,Bill Nichols,100,1987,0.466008,Federal,House
-N000102,Don Nickles,97,1980,0.54593,Federal,Senate
-N000102,Don Nickles,98,1982,1.030634,Federal,Senate
-N000102,Don Nickles,99,1984,1.298051,Federal,Senate
-N000102,Don Nickles,100,1986,0.210286,Federal,Senate
-N000102,Don Nickles,101,1988,0.530815,Federal,Senate
-N000102,Don Nickles,102,1990,0.109214,Federal,Senate
-N000102,Don Nickles,103,1992,0.209812,Federal,Senate
-N000102,Don Nickles,104,1994,0.749608,Federal,Senate
-N000102,Don Nickles,105,1996,0.796355,Federal,Senate
-N000102,Don Nickles,106,1998,0.756928,Federal,Senate
-N000102,Don Nickles,107,2000,0.105891,Federal,Senate
-N000102,Don Nickles,108,2002,0.307578,Federal,Senate
+N000102,Don Nickles,97,1981,0.54593,Federal,Senate
+N000102,Don Nickles,98,1983,1.030634,Federal,Senate
+N000102,Don Nickles,99,1985,1.298051,Federal,Senate
+N000102,Don Nickles,100,1987,0.210286,Federal,Senate
+N000102,Don Nickles,101,1989,0.530815,Federal,Senate
+N000102,Don Nickles,102,1991,0.109214,Federal,Senate
+N000102,Don Nickles,103,1993,0.209812,Federal,Senate
+N000102,Don Nickles,104,1995,0.749608,Federal,Senate
+N000102,Don Nickles,105,1997,0.796355,Federal,Senate
+N000102,Don Nickles,106,1999,0.756928,Federal,Senate
+N000102,Don Nickles,107,2001,0.105891,Federal,Senate
+N000102,Don Nickles,108,2003,0.307578,Federal,Senate
 N000106,Howard C. Nielson,98,1983,0.068215,Federal,House
 N000106,Howard C. Nielson,99,1985,0.454156,Federal,House
 N000106,Howard C. Nielson,100,1987,0.225022,Federal,House
@@ -5513,18 +5513,18 @@ N000143,Anne Northup,106,1999,0.124714,Federal,House
 N000143,Anne Northup,107,2001,0.0,Federal,House
 N000143,Anne Northup,108,2003,0.0,Federal,House
 N000143,Anne Northup,109,2005,0.065835,Federal,House
-N000171,Sam Nunn,93,1972,0.329325,Federal,Senate
-N000171,Sam Nunn,94,1974,0.529364,Federal,Senate
-N000171,Sam Nunn,95,1976,0.42842,Federal,Senate
-N000171,Sam Nunn,96,1978,0.432924,Federal,Senate
-N000171,Sam Nunn,97,1980,0.36886,Federal,Senate
-N000171,Sam Nunn,98,1982,1.113277,Federal,Senate
-N000171,Sam Nunn,99,1984,0.257162,Federal,Senate
-N000171,Sam Nunn,100,1986,1.693192,Federal,Senate
-N000171,Sam Nunn,101,1988,2.697979,Federal,Senate
-N000171,Sam Nunn,102,1990,3.325491,Federal,Senate
-N000171,Sam Nunn,103,1992,2.24757,Federal,Senate
-N000171,Sam Nunn,104,1994,0.750594,Federal,Senate
+N000171,Sam Nunn,93,1973,0.329325,Federal,Senate
+N000171,Sam Nunn,94,1975,0.529364,Federal,Senate
+N000171,Sam Nunn,95,1977,0.42842,Federal,Senate
+N000171,Sam Nunn,96,1979,0.432924,Federal,Senate
+N000171,Sam Nunn,97,1981,0.36886,Federal,Senate
+N000171,Sam Nunn,98,1983,1.113277,Federal,Senate
+N000171,Sam Nunn,99,1985,0.257162,Federal,Senate
+N000171,Sam Nunn,100,1987,1.693192,Federal,Senate
+N000171,Sam Nunn,101,1989,2.697979,Federal,Senate
+N000171,Sam Nunn,102,1991,3.325491,Federal,Senate
+N000171,Sam Nunn,103,1993,2.24757,Federal,Senate
+N000171,Sam Nunn,104,1995,0.750594,Federal,Senate
 N000179,Grace Napolitano,1993-1994,1993,0.717522,State,Lower
 N000179,Grace Napolitano,1995-1996,1995,0.706989,State,Lower
 N000179,Grace Napolitano,1997-1998,1997,0.672847,State,Lower
@@ -5686,8 +5686,8 @@ O000167,Barack Obama,1997-1998,1997,0.534985,State,Upper
 O000167,Barack Obama,1999-2000,1999,0.60397,State,Upper
 O000167,Barack Obama,2001-2002,2001,0.524822,State,Upper
 O000167,Barack Obama,2003-2004,2003,2.530111,State,Upper
-O000167,Barack Obama,109,2004,0.649183,Federal,Senate
-O000167,Barack Obama,110,2006,0.751329,Federal,Senate
+O000167,Barack Obama,109,2005,0.649183,Federal,Senate
+O000167,Barack Obama,110,2007,0.751329,Federal,Senate
 O000171,Tom O'Halleran,2001-2002,2001,0.499521,State,Lower
 O000171,Tom O'Halleran,2003-2004,2003,1.507717,State,Lower
 O000171,Tom O'Halleran,2005-2006,2005,1.443312,State,Lower
@@ -5706,18 +5706,18 @@ O000177,Bob Onder,2015-2016,2015,0.745621,State,Upper
 O000177,Bob Onder,2017-2018,2017,0.881419,State,Upper
 O000177,Bob Onder,2019-2020,2019,1.528331,State,Upper
 O000177,Bob Onder,2021-2022,2021,0.746935,State,Upper
-P000009,Bob Packwood,93,1972,0.205169,Federal,Senate
-P000009,Bob Packwood,94,1974,0.383757,Federal,Senate
-P000009,Bob Packwood,95,1976,0.39931,Federal,Senate
-P000009,Bob Packwood,96,1978,0.183616,Federal,Senate
-P000009,Bob Packwood,97,1980,4.858835,Federal,Senate
-P000009,Bob Packwood,98,1982,4.542571,Federal,Senate
-P000009,Bob Packwood,99,1984,1.428272,Federal,Senate
-P000009,Bob Packwood,100,1986,0.062389,Federal,Senate
-P000009,Bob Packwood,101,1988,0.155018,Federal,Senate
-P000009,Bob Packwood,102,1990,0.543629,Federal,Senate
-P000009,Bob Packwood,103,1992,0.066192,Federal,Senate
-P000009,Bob Packwood,104,1994,0.160269,Federal,Senate
+P000009,Bob Packwood,93,1973,0.205169,Federal,Senate
+P000009,Bob Packwood,94,1975,0.383757,Federal,Senate
+P000009,Bob Packwood,95,1977,0.39931,Federal,Senate
+P000009,Bob Packwood,96,1979,0.183616,Federal,Senate
+P000009,Bob Packwood,97,1981,4.858835,Federal,Senate
+P000009,Bob Packwood,98,1983,4.542571,Federal,Senate
+P000009,Bob Packwood,99,1985,1.428272,Federal,Senate
+P000009,Bob Packwood,100,1987,0.062389,Federal,Senate
+P000009,Bob Packwood,101,1989,0.155018,Federal,Senate
+P000009,Bob Packwood,102,1991,0.543629,Federal,Senate
+P000009,Bob Packwood,103,1993,0.066192,Federal,Senate
+P000009,Bob Packwood,104,1995,0.160269,Federal,Senate
 P000034,Frank Pallone,101,1989,0.612844,Federal,House
 P000034,Frank Pallone,102,1991,0.382337,Federal,House
 P000034,Frank Pallone,103,1993,1.471438,Federal,House
@@ -5766,8 +5766,8 @@ P000145,Alex Padilla,2007-2008,2007,1.409906,State,Upper
 P000145,Alex Padilla,2009-2010,2009,1.193744,State,Upper
 P000145,Alex Padilla,2011-2012,2011,1.643457,State,Upper
 P000145,Alex Padilla,2013-2014,2013,1.4208,State,Upper
-P000145,Alex Padilla,117,2020,1.532871,Federal,Senate
-P000145,Alex Padilla,118,2022,2.730294,Federal,Senate
+P000145,Alex Padilla,117,2021,1.532871,Federal,Senate
+P000145,Alex Padilla,118,2023,2.730294,Federal,Senate
 P000148,Bill Paxon,101,1989,0.115671,Federal,House
 P000148,Bill Paxon,102,1991,0.149407,Federal,House
 P000148,Bill Paxon,103,1993,0.109679,Federal,House
@@ -5903,23 +5903,23 @@ P000546,Joel Pritchard,95,1977,0.154435,Federal,House
 P000546,Joel Pritchard,96,1979,0.701575,Federal,House
 P000546,Joel Pritchard,97,1981,0.130198,Federal,House
 P000546,Joel Pritchard,98,1983,0.016372,Federal,House
-P000553,William Proxmire,93,1972,0.717876,Federal,Senate
-P000553,William Proxmire,94,1974,3.338545,Federal,Senate
-P000553,William Proxmire,95,1976,2.64634,Federal,Senate
-P000553,William Proxmire,96,1978,2.110163,Federal,Senate
-P000553,William Proxmire,97,1980,0.307442,Federal,Senate
-P000553,William Proxmire,98,1982,0.336614,Federal,Senate
-P000553,William Proxmire,99,1984,0.543416,Federal,Senate
-P000553,William Proxmire,100,1986,1.536886,Federal,Senate
-P000556,David Pryor,96,1978,0.404162,Federal,Senate
-P000556,David Pryor,97,1980,0.335089,Federal,Senate
-P000556,David Pryor,98,1982,0.656455,Federal,Senate
-P000556,David Pryor,99,1984,0.305619,Federal,Senate
-P000556,David Pryor,100,1986,0.805044,Federal,Senate
-P000556,David Pryor,101,1988,1.36842,Federal,Senate
-P000556,David Pryor,102,1990,0.268922,Federal,Senate
-P000556,David Pryor,103,1992,1.797174,Federal,Senate
-P000556,David Pryor,104,1994,0.085333,Federal,Senate
+P000553,William Proxmire,93,1973,0.717876,Federal,Senate
+P000553,William Proxmire,94,1975,3.338545,Federal,Senate
+P000553,William Proxmire,95,1977,2.64634,Federal,Senate
+P000553,William Proxmire,96,1979,2.110163,Federal,Senate
+P000553,William Proxmire,97,1981,0.307442,Federal,Senate
+P000553,William Proxmire,98,1983,0.336614,Federal,Senate
+P000553,William Proxmire,99,1985,0.543416,Federal,Senate
+P000553,William Proxmire,100,1987,1.536886,Federal,Senate
+P000556,David Pryor,96,1979,0.404162,Federal,Senate
+P000556,David Pryor,97,1981,0.335089,Federal,Senate
+P000556,David Pryor,98,1983,0.656455,Federal,Senate
+P000556,David Pryor,99,1985,0.305619,Federal,Senate
+P000556,David Pryor,100,1987,0.805044,Federal,Senate
+P000556,David Pryor,101,1989,1.36842,Federal,Senate
+P000556,David Pryor,102,1991,0.268922,Federal,Senate
+P000556,David Pryor,103,1993,1.797174,Federal,Senate
+P000556,David Pryor,104,1995,0.085333,Federal,Senate
 P000574,Carl Pursell,95,1977,0.084483,Federal,House
 P000574,Carl Pursell,96,1979,0.151096,Federal,House
 P000574,Carl Pursell,97,1981,0.159783,Federal,House
@@ -5962,12 +5962,12 @@ P000589,Jon Porter,2001-2002,2001,0.67973,State,Upper
 P000589,Jon Porter,108,2003,1.254382,Federal,House
 P000589,Jon Porter,109,2005,2.380923,Federal,House
 P000589,Jon Porter,110,2007,0.826838,Federal,House
-P000590,Mark Pryor,108,2002,0.037831,Federal,Senate
-P000590,Mark Pryor,109,2004,0.121033,Federal,Senate
-P000590,Mark Pryor,110,2006,1.22413,Federal,Senate
-P000590,Mark Pryor,111,2008,1.804023,Federal,Senate
-P000590,Mark Pryor,112,2010,0.77355,Federal,Senate
-P000590,Mark Pryor,113,2012,0.817478,Federal,Senate
+P000590,Mark Pryor,108,2003,0.037831,Federal,Senate
+P000590,Mark Pryor,109,2005,0.121033,Federal,Senate
+P000590,Mark Pryor,110,2007,1.22413,Federal,Senate
+P000590,Mark Pryor,111,2009,1.804023,Federal,Senate
+P000590,Mark Pryor,112,2011,0.77355,Federal,Senate
+P000590,Mark Pryor,113,2013,0.817478,Federal,Senate
 P000591,Tom Price,2001-2002,2001,0.565857,State,Upper
 P000591,Tom Price,2003-2004,2003,1.894954,State,Upper
 P000591,Tom Price,109,2005,0.112137,Federal,House
@@ -6005,11 +6005,11 @@ P000595,Gary Peters,2001-2002,2001,1.189431,State,Upper
 P000595,Gary Peters,111,2009,0.502182,Federal,House
 P000595,Gary Peters,112,2011,0.107368,Federal,House
 P000595,Gary Peters,113,2013,0.274167,Federal,House
-P000595,Gary Peters,114,2014,0.733407,Federal,Senate
-P000595,Gary Peters,115,2016,1.634318,Federal,Senate
-P000595,Gary Peters,116,2018,5.015463,Federal,Senate
-P000595,Gary Peters,117,2020,8.448477,Federal,Senate
-P000595,Gary Peters,118,2022,10.822846,Federal,Senate
+P000595,Gary Peters,114,2015,0.733407,Federal,Senate
+P000595,Gary Peters,115,2017,1.634318,Federal,Senate
+P000595,Gary Peters,116,2019,5.015463,Federal,Senate
+P000595,Gary Peters,117,2021,8.448477,Federal,Senate
+P000595,Gary Peters,118,2023,10.822846,Federal,Senate
 P000597,Chellie Pingree,1993-1994,1993,0.545474,State,Upper
 P000597,Chellie Pingree,1995-1996,1995,0.992035,State,Upper
 P000597,Chellie Pingree,1997-1998,1997,1.146897,State,Upper
@@ -6174,20 +6174,20 @@ R000103,Matt Rosendale,118,2023,1.059108,Federal,House
 R000122,Jack Reed,102,1991,0.340088,Federal,House
 R000122,Jack Reed,103,1993,0.387416,Federal,House
 R000122,Jack Reed,104,1995,0.750808,Federal,House
-R000122,Jack Reed,105,1996,0.19723,Federal,Senate
-R000122,Jack Reed,106,1998,0.180644,Federal,Senate
-R000122,Jack Reed,107,2000,0.824075,Federal,Senate
-R000122,Jack Reed,108,2002,0.566199,Federal,Senate
-R000122,Jack Reed,109,2004,0.292201,Federal,Senate
-R000122,Jack Reed,110,2006,0.501945,Federal,Senate
-R000122,Jack Reed,111,2008,0.735231,Federal,Senate
-R000122,Jack Reed,112,2010,0.294877,Federal,Senate
-R000122,Jack Reed,113,2012,1.474665,Federal,Senate
-R000122,Jack Reed,114,2014,0.225917,Federal,Senate
-R000122,Jack Reed,115,2016,0.97782,Federal,Senate
-R000122,Jack Reed,116,2018,0.346327,Federal,Senate
-R000122,Jack Reed,117,2020,0.957817,Federal,Senate
-R000122,Jack Reed,118,2022,0.739551,Federal,Senate
+R000122,Jack Reed,105,1997,0.19723,Federal,Senate
+R000122,Jack Reed,106,1999,0.180644,Federal,Senate
+R000122,Jack Reed,107,2001,0.824075,Federal,Senate
+R000122,Jack Reed,108,2003,0.566199,Federal,Senate
+R000122,Jack Reed,109,2005,0.292201,Federal,Senate
+R000122,Jack Reed,110,2007,0.501945,Federal,Senate
+R000122,Jack Reed,111,2009,0.735231,Federal,Senate
+R000122,Jack Reed,112,2011,0.294877,Federal,Senate
+R000122,Jack Reed,113,2013,1.474665,Federal,Senate
+R000122,Jack Reed,114,2015,0.225917,Federal,Senate
+R000122,Jack Reed,115,2017,0.97782,Federal,Senate
+R000122,Jack Reed,116,2019,0.346327,Federal,Senate
+R000122,Jack Reed,117,2021,0.957817,Federal,Senate
+R000122,Jack Reed,118,2023,0.739551,Federal,Senate
 R000141,Ralph Regula,93,1973,0.0982,Federal,House
 R000141,Ralph Regula,94,1975,0.09745,Federal,House
 R000141,Ralph Regula,95,1977,0.075656,Federal,House
@@ -6208,25 +6208,25 @@ R000141,Ralph Regula,109,2005,1.913241,Federal,House
 R000141,Ralph Regula,110,2007,0.294456,Federal,House
 R000146,Harry Reid,98,1983,0.797698,Federal,House
 R000146,Harry Reid,99,1985,1.719537,Federal,House
-R000146,Harry Reid,100,1986,0.274888,Federal,Senate
-R000146,Harry Reid,101,1988,1.140341,Federal,Senate
-R000146,Harry Reid,102,1990,0.485015,Federal,Senate
-R000146,Harry Reid,103,1992,0.405796,Federal,Senate
-R000146,Harry Reid,104,1994,0.185869,Federal,Senate
-R000146,Harry Reid,105,1996,0.141694,Federal,Senate
-R000146,Harry Reid,106,1998,1.272718,Federal,Senate
-R000146,Harry Reid,107,2000,1.789598,Federal,Senate
-R000146,Harry Reid,108,2002,0.829739,Federal,Senate
-R000146,Harry Reid,109,2004,1.167948,Federal,Senate
-R000146,Harry Reid,110,2006,2.993356,Federal,Senate
-R000146,Harry Reid,111,2008,1.258129,Federal,Senate
-R000146,Harry Reid,112,2010,1.678736,Federal,Senate
-R000146,Harry Reid,113,2012,1.684034,Federal,Senate
-R000146,Harry Reid,114,2014,0.306107,Federal,Senate
-R000191,Abraham Ribicoff,93,1972,0.392496,Federal,Senate
-R000191,Abraham Ribicoff,94,1974,1.146878,Federal,Senate
-R000191,Abraham Ribicoff,95,1976,2.763338,Federal,Senate
-R000191,Abraham Ribicoff,96,1978,1.963492,Federal,Senate
+R000146,Harry Reid,100,1987,0.274888,Federal,Senate
+R000146,Harry Reid,101,1989,1.140341,Federal,Senate
+R000146,Harry Reid,102,1991,0.485015,Federal,Senate
+R000146,Harry Reid,103,1993,0.405796,Federal,Senate
+R000146,Harry Reid,104,1995,0.185869,Federal,Senate
+R000146,Harry Reid,105,1997,0.141694,Federal,Senate
+R000146,Harry Reid,106,1999,1.272718,Federal,Senate
+R000146,Harry Reid,107,2001,1.789598,Federal,Senate
+R000146,Harry Reid,108,2003,0.829739,Federal,Senate
+R000146,Harry Reid,109,2005,1.167948,Federal,Senate
+R000146,Harry Reid,110,2007,2.993356,Federal,Senate
+R000146,Harry Reid,111,2009,1.258129,Federal,Senate
+R000146,Harry Reid,112,2011,1.678736,Federal,Senate
+R000146,Harry Reid,113,2013,1.684034,Federal,Senate
+R000146,Harry Reid,114,2015,0.306107,Federal,Senate
+R000191,Abraham Ribicoff,93,1973,0.392496,Federal,Senate
+R000191,Abraham Ribicoff,94,1975,1.146878,Federal,Senate
+R000191,Abraham Ribicoff,95,1977,2.763338,Federal,Senate
+R000191,Abraham Ribicoff,96,1979,1.963492,Federal,Senate
 R000262,Matthew J. Rinaldo,93,1973,0.1964,Federal,House
 R000262,Matthew J. Rinaldo,94,1975,0.361139,Federal,House
 R000262,Matthew J. Rinaldo,95,1977,0.21436,Federal,House
@@ -6260,21 +6260,21 @@ R000337,J. Kenneth Robinson,95,1977,0.412542,Federal,House
 R000337,J. Kenneth Robinson,96,1979,0.468969,Federal,House
 R000337,J. Kenneth Robinson,97,1981,0.368624,Federal,House
 R000337,J. Kenneth Robinson,98,1983,0.070944,Federal,House
-R000361,Jay Rockefeller,99,1984,0.423095,Federal,Senate
-R000361,Jay Rockefeller,100,1986,0.792971,Federal,Senate
-R000361,Jay Rockefeller,101,1988,0.407876,Federal,Senate
-R000361,Jay Rockefeller,102,1990,0.693989,Federal,Senate
-R000361,Jay Rockefeller,103,1992,5.13016,Federal,Senate
-R000361,Jay Rockefeller,104,1994,0.465442,Federal,Senate
-R000361,Jay Rockefeller,105,1996,0.307744,Federal,Senate
-R000361,Jay Rockefeller,106,1998,0.217188,Federal,Senate
-R000361,Jay Rockefeller,107,2000,2.373922,Federal,Senate
-R000361,Jay Rockefeller,108,2002,0.343903,Federal,Senate
-R000361,Jay Rockefeller,109,2004,0.348755,Federal,Senate
-R000361,Jay Rockefeller,110,2006,1.36636,Federal,Senate
-R000361,Jay Rockefeller,111,2008,3.959978,Federal,Senate
-R000361,Jay Rockefeller,112,2010,0.995555,Federal,Senate
-R000361,Jay Rockefeller,113,2012,1.888611,Federal,Senate
+R000361,Jay Rockefeller,99,1985,0.423095,Federal,Senate
+R000361,Jay Rockefeller,100,1987,0.792971,Federal,Senate
+R000361,Jay Rockefeller,101,1989,0.407876,Federal,Senate
+R000361,Jay Rockefeller,102,1991,0.693989,Federal,Senate
+R000361,Jay Rockefeller,103,1993,5.13016,Federal,Senate
+R000361,Jay Rockefeller,104,1995,0.465442,Federal,Senate
+R000361,Jay Rockefeller,105,1997,0.307744,Federal,Senate
+R000361,Jay Rockefeller,106,1999,0.217188,Federal,Senate
+R000361,Jay Rockefeller,107,2001,2.373922,Federal,Senate
+R000361,Jay Rockefeller,108,2003,0.343903,Federal,Senate
+R000361,Jay Rockefeller,109,2005,0.348755,Federal,Senate
+R000361,Jay Rockefeller,110,2007,1.36636,Federal,Senate
+R000361,Jay Rockefeller,111,2009,3.959978,Federal,Senate
+R000361,Jay Rockefeller,112,2011,0.995555,Federal,Senate
+R000361,Jay Rockefeller,113,2013,1.888611,Federal,Senate
 R000386,James Rogan,1993-1994,1993,0.021076,State,Lower
 R000386,James Rogan,1995-1996,1995,0.788695,State,Lower
 R000386,James Rogan,105,1997,0.057858,Federal,House
@@ -6435,14 +6435,14 @@ R000581,Laura Richardson,111,2009,1.206257,Federal,House
 R000581,Laura Richardson,112,2011,0.966814,Federal,House
 R000584,Jim Risch,1999-2000,1999,0.777564,State,Upper
 R000584,Jim Risch,2001-2002,2001,0.104327,State,Upper
-R000584,Jim Risch,111,2008,0.218397,Federal,Senate
-R000584,Jim Risch,112,2010,0.443514,Federal,Senate
-R000584,Jim Risch,113,2012,0.61791,Federal,Senate
-R000584,Jim Risch,114,2014,0.501227,Federal,Senate
-R000584,Jim Risch,115,2016,0.958435,Federal,Senate
-R000584,Jim Risch,116,2018,0.348519,Federal,Senate
-R000584,Jim Risch,117,2020,0.890339,Federal,Senate
-R000584,Jim Risch,118,2022,0.881155,Federal,Senate
+R000584,Jim Risch,111,2009,0.218397,Federal,Senate
+R000584,Jim Risch,112,2011,0.443514,Federal,Senate
+R000584,Jim Risch,113,2013,0.61791,Federal,Senate
+R000584,Jim Risch,114,2015,0.501227,Federal,Senate
+R000584,Jim Risch,115,2017,0.958435,Federal,Senate
+R000584,Jim Risch,116,2019,0.348519,Federal,Senate
+R000584,Jim Risch,117,2021,0.890339,Federal,Senate
+R000584,Jim Risch,118,2023,0.881155,Federal,Senate
 R000588,Cedric Richmond,2000-2003,2000,0.620248,State,Lower
 R000588,Cedric Richmond,2004-2007,2004,1.15907,State,Lower
 R000588,Cedric Richmond,2008-2011,2008,1.849791,State,Lower
@@ -6469,13 +6469,13 @@ R000595,Marco Rubio,2001-2002,2001,1.046252,State,Lower
 R000595,Marco Rubio,2003-2004,2003,0.097745,State,Lower
 R000595,Marco Rubio,2005-2006,2005,0.283142,State,Lower
 R000595,Marco Rubio,2007-2008,2007,0.0,State,Lower
-R000595,Marco Rubio,112,2010,0.1734,Federal,Senate
-R000595,Marco Rubio,113,2012,0.509108,Federal,Senate
-R000595,Marco Rubio,114,2014,1.381321,Federal,Senate
-R000595,Marco Rubio,115,2016,1.984981,Federal,Senate
-R000595,Marco Rubio,116,2018,3.588502,Federal,Senate
-R000595,Marco Rubio,117,2020,3.380653,Federal,Senate
-R000595,Marco Rubio,118,2022,2.830444,Federal,Senate
+R000595,Marco Rubio,112,2011,0.1734,Federal,Senate
+R000595,Marco Rubio,113,2013,0.509108,Federal,Senate
+R000595,Marco Rubio,114,2015,1.381321,Federal,Senate
+R000595,Marco Rubio,115,2017,1.984981,Federal,Senate
+R000595,Marco Rubio,116,2019,3.588502,Federal,Senate
+R000595,Marco Rubio,117,2021,3.380653,Federal,Senate
+R000595,Marco Rubio,118,2023,2.830444,Federal,Senate
 R000603,David Rouzer,2009-2010,2009,0.465948,State,Upper
 R000603,David Rouzer,2011-2012,2011,2.171682,State,Upper
 R000603,David Rouzer,114,2015,1.946907,Federal,House
@@ -6489,11 +6489,11 @@ R000604,Steve Russell,114,2015,2.160246,Federal,House
 R000604,Steve Russell,115,2017,2.737304,Federal,House
 R000605,Mike Rounds,1997-1998,1997,2.342315,State,Upper
 R000605,Mike Rounds,1999-2000,1999,1.523351,State,Upper
-R000605,Mike Rounds,114,2014,0.181872,Federal,Senate
-R000605,Mike Rounds,115,2016,0.57719,Federal,Senate
-R000605,Mike Rounds,116,2018,0.485554,Federal,Senate
-R000605,Mike Rounds,117,2020,0.794773,Federal,Senate
-R000605,Mike Rounds,118,2022,0.587944,Federal,Senate
+R000605,Mike Rounds,114,2015,0.181872,Federal,Senate
+R000605,Mike Rounds,115,2017,0.57719,Federal,Senate
+R000605,Mike Rounds,116,2019,0.485554,Federal,Senate
+R000605,Mike Rounds,117,2021,0.794773,Federal,Senate
+R000605,Mike Rounds,118,2023,0.587944,Federal,Senate
 R000606,Jamie Raskin,2007-2010,2007,1.599837,State,Upper
 R000606,Jamie Raskin,2011-2014,2011,1.733937,State,Upper
 R000606,Jamie Raskin,2015-2018,2015,0.58592,State,Upper
@@ -6539,29 +6539,29 @@ S000018,Matt Salmon,105,1997,0.239212,Federal,House
 S000018,Matt Salmon,106,1999,1.734468,Federal,House
 S000018,Matt Salmon,113,2013,1.179702,Federal,House
 S000018,Matt Salmon,114,2015,1.161426,Federal,House
-S000055,Terry Sanford,100,1986,0.196171,Federal,Senate
-S000055,Terry Sanford,101,1988,0.323864,Federal,Senate
-S000055,Terry Sanford,102,1990,0.463829,Federal,Senate
+S000055,Terry Sanford,100,1987,0.196171,Federal,Senate
+S000055,Terry Sanford,101,1989,0.323864,Federal,Senate
+S000055,Terry Sanford,102,1991,0.463829,Federal,Senate
 S000056,George Sangmeister,101,1989,0.144355,Federal,House
 S000056,George Sangmeister,102,1991,0.040747,Federal,House
 S000056,George Sangmeister,103,1993,1.943828,Federal,House
 S000064,Paul Sarbanes,93,1973,0.010337,Federal,House
 S000064,Paul Sarbanes,94,1975,0.005732,Federal,House
-S000064,Paul Sarbanes,95,1976,0.034711,Federal,Senate
-S000064,Paul Sarbanes,96,1978,0.148416,Federal,Senate
-S000064,Paul Sarbanes,97,1980,0.055422,Federal,Senate
-S000064,Paul Sarbanes,98,1982,0.248673,Federal,Senate
-S000064,Paul Sarbanes,99,1984,0.049782,Federal,Senate
-S000064,Paul Sarbanes,100,1986,0.278736,Federal,Senate
-S000064,Paul Sarbanes,101,1988,0.153801,Federal,Senate
-S000064,Paul Sarbanes,102,1990,0.638717,Federal,Senate
-S000064,Paul Sarbanes,103,1992,0.540071,Federal,Senate
-S000064,Paul Sarbanes,104,1994,0.427393,Federal,Senate
-S000064,Paul Sarbanes,105,1996,0.189985,Federal,Senate
-S000064,Paul Sarbanes,106,1998,0.375849,Federal,Senate
-S000064,Paul Sarbanes,107,2000,4.07739,Federal,Senate
-S000064,Paul Sarbanes,108,2002,0.468684,Federal,Senate
-S000064,Paul Sarbanes,109,2004,0.694171,Federal,Senate
+S000064,Paul Sarbanes,95,1977,0.034711,Federal,Senate
+S000064,Paul Sarbanes,96,1979,0.148416,Federal,Senate
+S000064,Paul Sarbanes,97,1981,0.055422,Federal,Senate
+S000064,Paul Sarbanes,98,1983,0.248673,Federal,Senate
+S000064,Paul Sarbanes,99,1985,0.049782,Federal,Senate
+S000064,Paul Sarbanes,100,1987,0.278736,Federal,Senate
+S000064,Paul Sarbanes,101,1989,0.153801,Federal,Senate
+S000064,Paul Sarbanes,102,1991,0.638717,Federal,Senate
+S000064,Paul Sarbanes,103,1993,0.540071,Federal,Senate
+S000064,Paul Sarbanes,104,1995,0.427393,Federal,Senate
+S000064,Paul Sarbanes,105,1997,0.189985,Federal,Senate
+S000064,Paul Sarbanes,106,1999,0.375849,Federal,Senate
+S000064,Paul Sarbanes,107,2001,4.07739,Federal,Senate
+S000064,Paul Sarbanes,108,2003,0.468684,Federal,Senate
+S000064,Paul Sarbanes,109,2005,0.694171,Federal,Senate
 S000066,Bill Sarpalius,101,1989,0.280921,Federal,House
 S000066,Bill Sarpalius,102,1991,0.179965,Federal,House
 S000066,Bill Sarpalius,103,1993,0.324674,Federal,House
@@ -6630,19 +6630,19 @@ S000148,Chuck Schumer,102,1991,4.53234,Federal,House
 S000148,Chuck Schumer,103,1993,7.773948,Federal,House
 S000148,Chuck Schumer,104,1995,1.149005,Federal,House
 S000148,Chuck Schumer,105,1997,1.02808,Federal,House
-S000148,Chuck Schumer,106,1998,0.603542,Federal,Senate
-S000148,Chuck Schumer,107,2000,1.413857,Federal,Senate
-S000148,Chuck Schumer,108,2002,0.599283,Federal,Senate
-S000148,Chuck Schumer,109,2004,0.649421,Federal,Senate
-S000148,Chuck Schumer,110,2006,2.294779,Federal,Senate
-S000148,Chuck Schumer,111,2008,2.268109,Federal,Senate
-S000148,Chuck Schumer,112,2010,2.118403,Federal,Senate
-S000148,Chuck Schumer,113,2012,2.232581,Federal,Senate
-S000148,Chuck Schumer,114,2014,0.771595,Federal,Senate
-S000148,Chuck Schumer,115,2016,0.105865,Federal,Senate
-S000148,Chuck Schumer,116,2018,0.549533,Federal,Senate
-S000148,Chuck Schumer,117,2020,0.429257,Federal,Senate
-S000148,Chuck Schumer,118,2022,0.021195,Federal,Senate
+S000148,Chuck Schumer,106,1999,0.603542,Federal,Senate
+S000148,Chuck Schumer,107,2001,1.413857,Federal,Senate
+S000148,Chuck Schumer,108,2003,0.599283,Federal,Senate
+S000148,Chuck Schumer,109,2005,0.649421,Federal,Senate
+S000148,Chuck Schumer,110,2007,2.294779,Federal,Senate
+S000148,Chuck Schumer,111,2009,2.268109,Federal,Senate
+S000148,Chuck Schumer,112,2011,2.118403,Federal,Senate
+S000148,Chuck Schumer,113,2013,2.232581,Federal,Senate
+S000148,Chuck Schumer,114,2015,0.771595,Federal,Senate
+S000148,Chuck Schumer,115,2017,0.105865,Federal,Senate
+S000148,Chuck Schumer,116,2019,0.549533,Federal,Senate
+S000148,Chuck Schumer,117,2021,0.429257,Federal,Senate
+S000148,Chuck Schumer,118,2023,0.021195,Federal,Senate
 S000185,Bobby Scott,103,1993,0.118958,Federal,House
 S000185,Bobby Scott,104,1995,0.063542,Federal,House
 S000185,Bobby Scott,105,1997,0.018081,Federal,House
@@ -6702,29 +6702,29 @@ S000248,Jose E. Serrano,113,2013,0.243704,Federal,House
 S000248,Jose E. Serrano,114,2015,0.532934,Federal,House
 S000248,Jose E. Serrano,115,2017,0.258639,Federal,House
 S000248,Jose E. Serrano,116,2019,1.935861,Federal,House
-S000269,John Seymour,102,1990,0.523246,Federal,Senate
+S000269,John Seymour,102,1991,0.523246,Federal,Senate
 S000320,Richard Shelby,96,1979,0.389356,Federal,House
 S000320,Richard Shelby,97,1981,0.617457,Federal,House
 S000320,Richard Shelby,98,1983,1.444994,Federal,House
 S000320,Richard Shelby,99,1985,1.875228,Federal,House
-S000320,Richard Shelby,100,1986,0.169817,Federal,Senate
-S000320,Richard Shelby,101,1988,0.269952,Federal,Senate
-S000320,Richard Shelby,102,1990,0.77285,Federal,Senate
-S000320,Richard Shelby,103,1992,0.374723,Federal,Senate
-S000320,Richard Shelby,104,1994,0.472018,Federal,Senate
-S000320,Richard Shelby,105,1996,1.771222,Federal,Senate
-S000320,Richard Shelby,106,1998,1.160236,Federal,Senate
-S000320,Richard Shelby,107,2000,0.158055,Federal,Senate
-S000320,Richard Shelby,108,2002,1.048394,Federal,Senate
-S000320,Richard Shelby,109,2004,1.059102,Federal,Senate
-S000320,Richard Shelby,110,2006,0.005459,Federal,Senate
-S000320,Richard Shelby,111,2008,0.088331,Federal,Senate
-S000320,Richard Shelby,112,2010,0.032589,Federal,Senate
-S000320,Richard Shelby,113,2012,0.068859,Federal,Senate
-S000320,Richard Shelby,114,2014,0.234527,Federal,Senate
-S000320,Richard Shelby,115,2016,0.121931,Federal,Senate
-S000320,Richard Shelby,116,2018,0.095678,Federal,Senate
-S000320,Richard Shelby,117,2020,0.064178,Federal,Senate
+S000320,Richard Shelby,100,1987,0.169817,Federal,Senate
+S000320,Richard Shelby,101,1989,0.269952,Federal,Senate
+S000320,Richard Shelby,102,1991,0.77285,Federal,Senate
+S000320,Richard Shelby,103,1993,0.374723,Federal,Senate
+S000320,Richard Shelby,104,1995,0.472018,Federal,Senate
+S000320,Richard Shelby,105,1997,1.771222,Federal,Senate
+S000320,Richard Shelby,106,1999,1.160236,Federal,Senate
+S000320,Richard Shelby,107,2001,0.158055,Federal,Senate
+S000320,Richard Shelby,108,2003,1.048394,Federal,Senate
+S000320,Richard Shelby,109,2005,1.059102,Federal,Senate
+S000320,Richard Shelby,110,2007,0.005459,Federal,Senate
+S000320,Richard Shelby,111,2009,0.088331,Federal,Senate
+S000320,Richard Shelby,112,2011,0.032589,Federal,Senate
+S000320,Richard Shelby,113,2013,0.068859,Federal,Senate
+S000320,Richard Shelby,114,2015,0.234527,Federal,Senate
+S000320,Richard Shelby,115,2017,0.121931,Federal,Senate
+S000320,Richard Shelby,116,2019,0.095678,Federal,Senate
+S000320,Richard Shelby,117,2021,0.064178,Federal,Senate
 S000332,Karen Shepherd,103,1993,0.18802,Federal,House
 S000407,Gerald Sikorski,98,1983,0.14578,Federal,House
 S000407,Gerald Sikorski,99,1985,0.363389,Federal,House
@@ -6739,21 +6739,21 @@ S000423,Paul Simon,95,1977,0.226969,Federal,House
 S000423,Paul Simon,96,1979,1.322162,Federal,House
 S000423,Paul Simon,97,1981,3.584638,Federal,House
 S000423,Paul Simon,98,1983,6.940794,Federal,House
-S000423,Paul Simon,99,1984,0.440075,Federal,Senate
-S000423,Paul Simon,100,1986,0.903986,Federal,Senate
-S000423,Paul Simon,101,1988,1.518503,Federal,Senate
-S000423,Paul Simon,102,1990,1.921931,Federal,Senate
-S000423,Paul Simon,103,1992,1.514539,Federal,Senate
-S000423,Paul Simon,104,1994,1.554404,Federal,Senate
-S000429,Alan Simpson,96,1978,0.055926,Federal,Senate
-S000429,Alan Simpson,97,1980,1.440573,Federal,Senate
-S000429,Alan Simpson,98,1982,1.914062,Federal,Senate
-S000429,Alan Simpson,99,1984,1.063224,Federal,Senate
-S000429,Alan Simpson,100,1986,0.05009,Federal,Senate
-S000429,Alan Simpson,101,1988,0.06454,Federal,Senate
-S000429,Alan Simpson,102,1990,0.13168,Federal,Senate
-S000429,Alan Simpson,103,1992,0.201449,Federal,Senate
-S000429,Alan Simpson,104,1994,1.380344,Federal,Senate
+S000423,Paul Simon,99,1985,0.440075,Federal,Senate
+S000423,Paul Simon,100,1987,0.903986,Federal,Senate
+S000423,Paul Simon,101,1989,1.518503,Federal,Senate
+S000423,Paul Simon,102,1991,1.921931,Federal,Senate
+S000423,Paul Simon,103,1993,1.514539,Federal,Senate
+S000423,Paul Simon,104,1995,1.554404,Federal,Senate
+S000429,Alan Simpson,96,1979,0.055926,Federal,Senate
+S000429,Alan Simpson,97,1981,1.440573,Federal,Senate
+S000429,Alan Simpson,98,1983,1.914062,Federal,Senate
+S000429,Alan Simpson,99,1985,1.063224,Federal,Senate
+S000429,Alan Simpson,100,1987,0.05009,Federal,Senate
+S000429,Alan Simpson,101,1989,0.06454,Federal,Senate
+S000429,Alan Simpson,102,1991,0.13168,Federal,Senate
+S000429,Alan Simpson,103,1993,0.201449,Federal,Senate
+S000429,Alan Simpson,104,1995,1.380344,Federal,Senate
 S000453,Norman Sisisky,98,1983,0.100176,Federal,House
 S000453,Norman Sisisky,99,1985,0.0,Federal,House
 S000453,Norman Sisisky,100,1987,0.105603,Federal,House
@@ -6890,15 +6890,15 @@ S000663,Olympia Snowe,100,1987,0.735648,Federal,House
 S000663,Olympia Snowe,101,1989,0.803838,Federal,House
 S000663,Olympia Snowe,102,1991,1.216346,Federal,House
 S000663,Olympia Snowe,103,1993,0.691435,Federal,House
-S000663,Olympia Snowe,104,1994,0.537974,Federal,Senate
-S000663,Olympia Snowe,105,1996,1.511108,Federal,Senate
-S000663,Olympia Snowe,106,1998,0.882777,Federal,Senate
-S000663,Olympia Snowe,107,2000,0.59192,Federal,Senate
-S000663,Olympia Snowe,108,2002,2.120401,Federal,Senate
-S000663,Olympia Snowe,109,2004,1.515423,Federal,Senate
-S000663,Olympia Snowe,110,2006,1.063438,Federal,Senate
-S000663,Olympia Snowe,111,2008,1.058056,Federal,Senate
-S000663,Olympia Snowe,112,2010,1.082457,Federal,Senate
+S000663,Olympia Snowe,104,1995,0.537974,Federal,Senate
+S000663,Olympia Snowe,105,1997,1.511108,Federal,Senate
+S000663,Olympia Snowe,106,1999,0.882777,Federal,Senate
+S000663,Olympia Snowe,107,2001,0.59192,Federal,Senate
+S000663,Olympia Snowe,108,2003,2.120401,Federal,Senate
+S000663,Olympia Snowe,109,2005,1.515423,Federal,Senate
+S000663,Olympia Snowe,110,2007,1.063438,Federal,Senate
+S000663,Olympia Snowe,111,2009,1.058056,Federal,Senate
+S000663,Olympia Snowe,112,2011,1.082457,Federal,Senate
 S000672,Vic Snyder,105,1997,0.130728,Federal,House
 S000672,Vic Snyder,106,1999,0.131312,Federal,House
 S000672,Vic Snyder,107,2001,0.015607,Federal,House
@@ -6950,18 +6950,18 @@ S000762,Fernand St Germain,99,1985,4.790757,Federal,House
 S000762,Fernand St Germain,100,1987,2.916571,Federal,House
 S000770,Debbie Stabenow,105,1997,0.144646,Federal,House
 S000770,Debbie Stabenow,106,1999,0.107948,Federal,House
-S000770,Debbie Stabenow,107,2000,0.094053,Federal,Senate
-S000770,Debbie Stabenow,108,2002,0.150553,Federal,Senate
-S000770,Debbie Stabenow,109,2004,0.474186,Federal,Senate
-S000770,Debbie Stabenow,110,2006,0.205233,Federal,Senate
-S000770,Debbie Stabenow,111,2008,0.385157,Federal,Senate
-S000770,Debbie Stabenow,112,2010,1.229259,Federal,Senate
-S000770,Debbie Stabenow,113,2012,0.998352,Federal,Senate
-S000770,Debbie Stabenow,114,2014,0.243162,Federal,Senate
-S000770,Debbie Stabenow,115,2016,0.551311,Federal,Senate
-S000770,Debbie Stabenow,116,2018,0.11693,Federal,Senate
-S000770,Debbie Stabenow,117,2020,0.541608,Federal,Senate
-S000770,Debbie Stabenow,118,2022,0.572703,Federal,Senate
+S000770,Debbie Stabenow,107,2001,0.094053,Federal,Senate
+S000770,Debbie Stabenow,108,2003,0.150553,Federal,Senate
+S000770,Debbie Stabenow,109,2005,0.474186,Federal,Senate
+S000770,Debbie Stabenow,110,2007,0.205233,Federal,Senate
+S000770,Debbie Stabenow,111,2009,0.385157,Federal,Senate
+S000770,Debbie Stabenow,112,2011,1.229259,Federal,Senate
+S000770,Debbie Stabenow,113,2013,0.998352,Federal,Senate
+S000770,Debbie Stabenow,114,2015,0.243162,Federal,Senate
+S000770,Debbie Stabenow,115,2017,0.551311,Federal,Senate
+S000770,Debbie Stabenow,116,2019,0.11693,Federal,Senate
+S000770,Debbie Stabenow,117,2021,0.541608,Federal,Senate
+S000770,Debbie Stabenow,118,2023,0.572703,Federal,Senate
 S000779,Harley O. Staggers Jr.,98,1983,0.016372,Federal,House
 S000779,Harley O. Staggers Jr.,99,1985,0.126027,Federal,House
 S000779,Harley O. Staggers Jr.,100,1987,0.593122,Federal,House
@@ -6974,44 +6974,44 @@ S000795,Arlan Stangeland,98,1983,0.506793,Federal,House
 S000795,Arlan Stangeland,99,1985,0.466024,Federal,House
 S000795,Arlan Stangeland,100,1987,0.240524,Federal,House
 S000795,Arlan Stangeland,101,1989,0.200786,Federal,House
-S000852,John Stennis,93,1972,0.977738,Federal,Senate
-S000852,John Stennis,94,1974,1.306909,Federal,Senate
-S000852,John Stennis,95,1976,1.760677,Federal,Senate
-S000852,John Stennis,96,1978,0.723635,Federal,Senate
-S000852,John Stennis,97,1980,0.110309,Federal,Senate
-S000852,John Stennis,98,1982,0.144023,Federal,Senate
-S000852,John Stennis,99,1984,0.005466,Federal,Senate
-S000852,John Stennis,100,1986,0.460977,Federal,Senate
-S000888,Ted Stevens,93,1972,1.059229,Federal,Senate
-S000888,Ted Stevens,94,1974,1.249038,Federal,Senate
-S000888,Ted Stevens,95,1976,1.108299,Federal,Senate
-S000888,Ted Stevens,96,1978,0.792397,Federal,Senate
-S000888,Ted Stevens,97,1980,3.091022,Federal,Senate
-S000888,Ted Stevens,98,1982,1.298203,Federal,Senate
-S000888,Ted Stevens,99,1984,2.693912,Federal,Senate
-S000888,Ted Stevens,100,1986,0.784925,Federal,Senate
-S000888,Ted Stevens,101,1988,0.6492,Federal,Senate
-S000888,Ted Stevens,102,1990,0.241961,Federal,Senate
-S000888,Ted Stevens,103,1992,1.119362,Federal,Senate
-S000888,Ted Stevens,104,1994,4.603827,Federal,Senate
-S000888,Ted Stevens,105,1996,1.747584,Federal,Senate
-S000888,Ted Stevens,106,1998,0.776057,Federal,Senate
-S000888,Ted Stevens,107,2000,0.838013,Federal,Senate
-S000888,Ted Stevens,108,2002,1.227957,Federal,Senate
-S000888,Ted Stevens,109,2004,1.751519,Federal,Senate
-S000888,Ted Stevens,110,2006,0.571668,Federal,Senate
-S000890,Adlai Stevenson III,93,1972,0.625971,Federal,Senate
-S000890,Adlai Stevenson III,94,1974,0.765534,Federal,Senate
-S000890,Adlai Stevenson III,95,1976,0.68083,Federal,Senate
-S000890,Adlai Stevenson III,96,1978,1.258687,Federal,Senate
-S000907,Donald W. Stewart,96,1978,0.358913,Federal,Senate
+S000852,John Stennis,93,1973,0.977738,Federal,Senate
+S000852,John Stennis,94,1975,1.306909,Federal,Senate
+S000852,John Stennis,95,1977,1.760677,Federal,Senate
+S000852,John Stennis,96,1979,0.723635,Federal,Senate
+S000852,John Stennis,97,1981,0.110309,Federal,Senate
+S000852,John Stennis,98,1983,0.144023,Federal,Senate
+S000852,John Stennis,99,1985,0.005466,Federal,Senate
+S000852,John Stennis,100,1987,0.460977,Federal,Senate
+S000888,Ted Stevens,93,1973,1.059229,Federal,Senate
+S000888,Ted Stevens,94,1975,1.249038,Federal,Senate
+S000888,Ted Stevens,95,1977,1.108299,Federal,Senate
+S000888,Ted Stevens,96,1979,0.792397,Federal,Senate
+S000888,Ted Stevens,97,1981,3.091022,Federal,Senate
+S000888,Ted Stevens,98,1983,1.298203,Federal,Senate
+S000888,Ted Stevens,99,1985,2.693912,Federal,Senate
+S000888,Ted Stevens,100,1987,0.784925,Federal,Senate
+S000888,Ted Stevens,101,1989,0.6492,Federal,Senate
+S000888,Ted Stevens,102,1991,0.241961,Federal,Senate
+S000888,Ted Stevens,103,1993,1.119362,Federal,Senate
+S000888,Ted Stevens,104,1995,4.603827,Federal,Senate
+S000888,Ted Stevens,105,1997,1.747584,Federal,Senate
+S000888,Ted Stevens,106,1999,0.776057,Federal,Senate
+S000888,Ted Stevens,107,2001,0.838013,Federal,Senate
+S000888,Ted Stevens,108,2003,1.227957,Federal,Senate
+S000888,Ted Stevens,109,2005,1.751519,Federal,Senate
+S000888,Ted Stevens,110,2007,0.571668,Federal,Senate
+S000890,Adlai Stevenson III,93,1973,0.625971,Federal,Senate
+S000890,Adlai Stevenson III,94,1975,0.765534,Federal,Senate
+S000890,Adlai Stevenson III,95,1977,0.68083,Federal,Senate
+S000890,Adlai Stevenson III,96,1979,1.258687,Federal,Senate
+S000907,Donald W. Stewart,96,1979,0.358913,Federal,Senate
 S000929,Victoria Spartz,2017-2018,2017,0.31906,State,Upper
 S000929,Victoria Spartz,2019-2020,2019,1.654246,State,Upper
 S000929,Victoria Spartz,117,2021,0.277543,Federal,House
 S000929,Victoria Spartz,118,2023,0.379842,Federal,House
-S000962,Richard (Dick) Stone,94,1974,0.238777,Federal,Senate
-S000962,Richard (Dick) Stone,95,1976,0.545415,Federal,Senate
-S000962,Richard (Dick) Stone,96,1978,0.177367,Federal,Senate
+S000962,Richard (Dick) Stone,94,1975,0.238777,Federal,Senate
+S000962,Richard (Dick) Stone,95,1977,0.545415,Federal,Senate
+S000962,Richard (Dick) Stone,96,1979,0.177367,Federal,Senate
 S000991,Michael Strang,99,1985,0.862947,Federal,House
 S001044,Bob Stump,95,1977,0.075656,Federal,House
 S001044,Bob Stump,96,1979,0.064756,Federal,House
@@ -7035,12 +7035,12 @@ S001045,Bart Stupak,108,2003,0.561164,Federal,House
 S001045,Bart Stupak,109,2005,0.631945,Federal,House
 S001045,Bart Stupak,110,2007,3.143718,Federal,House
 S001045,Bart Stupak,111,2009,1.593264,Federal,House
-S001142,Gordon Smith,105,1996,0.55071,Federal,Senate
-S001142,Gordon Smith,106,1998,1.74478,Federal,Senate
-S001142,Gordon Smith,107,2000,0.958557,Federal,Senate
-S001142,Gordon Smith,108,2002,1.046309,Federal,Senate
-S001142,Gordon Smith,109,2004,1.983297,Federal,Senate
-S001142,Gordon Smith,110,2006,1.279871,Federal,Senate
+S001142,Gordon Smith,105,1997,0.55071,Federal,Senate
+S001142,Gordon Smith,106,1999,1.74478,Federal,Senate
+S001142,Gordon Smith,107,2001,0.958557,Federal,Senate
+S001142,Gordon Smith,108,2003,1.046309,Federal,Senate
+S001142,Gordon Smith,109,2005,1.983297,Federal,Senate
+S001142,Gordon Smith,110,2007,1.279871,Federal,Senate
 S001144,Chris Shays,100,1987,0.031003,Federal,House
 S001144,Chris Shays,101,1989,0.115671,Federal,House
 S001144,Chris Shays,102,1991,0.230902,Federal,House
@@ -7248,14 +7248,14 @@ S001180,Kurt Schrader,117,2021,0.150834,Federal,House
 S001181,Jeanne Shaheen,1991-1992,1991,0.857255,State,Upper
 S001181,Jeanne Shaheen,1993-1994,1993,1.546984,State,Upper
 S001181,Jeanne Shaheen,1995-1996,1995,2.04809,State,Upper
-S001181,Jeanne Shaheen,111,2008,0.171873,Federal,Senate
-S001181,Jeanne Shaheen,112,2010,0.197461,Federal,Senate
-S001181,Jeanne Shaheen,113,2012,2.50819,Federal,Senate
-S001181,Jeanne Shaheen,114,2014,1.175814,Federal,Senate
-S001181,Jeanne Shaheen,115,2016,1.247966,Federal,Senate
-S001181,Jeanne Shaheen,116,2018,1.244952,Federal,Senate
-S001181,Jeanne Shaheen,117,2020,0.895314,Federal,Senate
-S001181,Jeanne Shaheen,118,2022,0.559302,Federal,Senate
+S001181,Jeanne Shaheen,111,2009,0.171873,Federal,Senate
+S001181,Jeanne Shaheen,112,2011,0.197461,Federal,Senate
+S001181,Jeanne Shaheen,113,2013,2.50819,Federal,Senate
+S001181,Jeanne Shaheen,114,2015,1.175814,Federal,Senate
+S001181,Jeanne Shaheen,115,2017,1.247966,Federal,Senate
+S001181,Jeanne Shaheen,116,2019,1.244952,Federal,Senate
+S001181,Jeanne Shaheen,117,2021,0.895314,Federal,Senate
+S001181,Jeanne Shaheen,118,2023,0.559302,Federal,Senate
 S001183,David Schweikert,112,2011,0.928465,Federal,House
 S001183,David Schweikert,113,2013,0.513694,Federal,House
 S001183,David Schweikert,114,2015,0.585735,Federal,House
@@ -7265,12 +7265,12 @@ S001183,David Schweikert,117,2021,0.368687,Federal,House
 S001183,David Schweikert,118,2023,1.29385,Federal,House
 S001184,Tim Scott,2009-2010,2009,0.114794,State,Lower
 S001184,Tim Scott,112,2011,0.887701,Federal,House
-S001184,Tim Scott,113,2012,0.040768,Federal,Senate
-S001184,Tim Scott,114,2014,0.303829,Federal,Senate
-S001184,Tim Scott,115,2016,0.606278,Federal,Senate
-S001184,Tim Scott,116,2018,1.004355,Federal,Senate
-S001184,Tim Scott,117,2020,0.474971,Federal,Senate
-S001184,Tim Scott,118,2022,0.316286,Federal,Senate
+S001184,Tim Scott,113,2013,0.040768,Federal,Senate
+S001184,Tim Scott,114,2015,0.303829,Federal,Senate
+S001184,Tim Scott,115,2017,0.606278,Federal,Senate
+S001184,Tim Scott,116,2019,1.004355,Federal,Senate
+S001184,Tim Scott,117,2021,0.474971,Federal,Senate
+S001184,Tim Scott,118,2023,0.316286,Federal,Senate
 S001187,Steve Stivers,2003-2004,2003,2.845246,State,Upper
 S001187,Steve Stivers,2005-2006,2005,1.849045,State,Upper
 S001187,Steve Stivers,2007-2008,2007,3.431768,State,Upper
@@ -7307,19 +7307,19 @@ S001191,Kyrsten Sinema,2011-2012,2011,0.386274,State,Upper
 S001191,Kyrsten Sinema,113,2013,0.255149,Federal,House
 S001191,Kyrsten Sinema,114,2015,1.138197,Federal,House
 S001191,Kyrsten Sinema,115,2017,0.711552,Federal,House
-S001191,Kyrsten Sinema,116,2018,1.219741,Federal,Senate
-S001191,Kyrsten Sinema,117,2020,0.939822,Federal,Senate
-S001191,Kyrsten Sinema,118,2022,0.975001,Federal,Senate
+S001191,Kyrsten Sinema,116,2019,1.219741,Federal,Senate
+S001191,Kyrsten Sinema,117,2021,0.939822,Federal,Senate
+S001191,Kyrsten Sinema,118,2023,0.975001,Federal,Senate
 S001194,Brian Schatz,1999-2000,1999,0.494891,State,Lower
 S001194,Brian Schatz,2001-2002,2001,0.469396,State,Lower
 S001194,Brian Schatz,2003-2004,2003,0.675454,State,Lower
 S001194,Brian Schatz,2005-2006,2005,0.815343,State,Lower
-S001194,Brian Schatz,113,2012,0.492563,Federal,Senate
-S001194,Brian Schatz,114,2014,0.866454,Federal,Senate
-S001194,Brian Schatz,115,2016,1.134345,Federal,Senate
-S001194,Brian Schatz,116,2018,0.803923,Federal,Senate
-S001194,Brian Schatz,117,2020,1.328131,Federal,Senate
-S001194,Brian Schatz,118,2022,0.556706,Federal,Senate
+S001194,Brian Schatz,113,2013,0.492563,Federal,Senate
+S001194,Brian Schatz,114,2015,0.866454,Federal,Senate
+S001194,Brian Schatz,115,2017,1.134345,Federal,Senate
+S001194,Brian Schatz,116,2019,0.803923,Federal,Senate
+S001194,Brian Schatz,117,2021,1.328131,Federal,Senate
+S001194,Brian Schatz,118,2023,0.556706,Federal,Senate
 S001195,Jason Smith,2005-2006,2005,0.222145,State,Lower
 S001195,Jason Smith,2007-2008,2007,0.576207,State,Lower
 S001195,Jason Smith,2009-2010,2009,3.108031,State,Lower
@@ -7377,7 +7377,7 @@ S001227,Eric Schmitt,2009-2010,2009,1.20152,State,Upper
 S001227,Eric Schmitt,2011-2012,2011,0.427637,State,Upper
 S001227,Eric Schmitt,2013-2014,2013,1.624592,State,Upper
 S001227,Eric Schmitt,2015-2016,2015,1.759849,State,Upper
-S001227,Eric Schmitt,118,2022,0.492937,Federal,Senate
+S001227,Eric Schmitt,118,2023,0.492937,Federal,Senate
 S001230,Suhas Subramanyam,2020-2021,2020,0.914178,State,Lower
 S001230,Suhas Subramanyam,2022-2023,2022,0.598396,State,Lower
 S001230,Suhas Subramanyam,2024-2025,2024,0.425167,State,Upper
@@ -7385,8 +7385,8 @@ T000024,Jim Talent,103,1993,0.141218,Federal,House
 T000024,Jim Talent,104,1995,0.793238,Federal,House
 T000024,Jim Talent,105,1997,1.810258,Federal,House
 T000024,Jim Talent,106,1999,5.553485,Federal,House
-T000024,Jim Talent,108,2002,0.458225,Federal,Senate
-T000024,Jim Talent,109,2004,0.810478,Federal,Senate
+T000024,Jim Talent,108,2003,0.458225,Federal,Senate
+T000024,Jim Talent,109,2005,0.810478,Federal,Senate
 T000034,Robin Tallon,98,1983,0.068215,Federal,House
 T000034,Robin Tallon,99,1985,0.195289,Federal,House
 T000034,Robin Tallon,100,1987,0.096111,Federal,House
@@ -7452,13 +7452,13 @@ T000113,Frank Tejeda,105,1997,0.0,Federal,House
 T000162,Craig Thomas,101,1989,0.561843,Federal,House
 T000162,Craig Thomas,102,1991,1.65684,Federal,House
 T000162,Craig Thomas,103,1993,1.61036,Federal,House
-T000162,Craig Thomas,104,1994,0.675278,Federal,Senate
-T000162,Craig Thomas,105,1996,1.602503,Federal,Senate
-T000162,Craig Thomas,106,1998,1.128354,Federal,Senate
-T000162,Craig Thomas,107,2000,0.44153,Federal,Senate
-T000162,Craig Thomas,108,2002,0.787961,Federal,Senate
-T000162,Craig Thomas,109,2004,1.297427,Federal,Senate
-T000162,Craig Thomas,110,2006,0.530395,Federal,Senate
+T000162,Craig Thomas,104,1995,0.675278,Federal,Senate
+T000162,Craig Thomas,105,1997,1.602503,Federal,Senate
+T000162,Craig Thomas,106,1999,1.128354,Federal,Senate
+T000162,Craig Thomas,107,2001,0.44153,Federal,Senate
+T000162,Craig Thomas,108,2003,0.787961,Federal,Senate
+T000162,Craig Thomas,109,2005,1.297427,Federal,Senate
+T000162,Craig Thomas,110,2007,0.530395,Federal,Senate
 T000165,Tom Tiffany,2011-2012,2011,0.895838,State,Lower
 T000165,Tom Tiffany,2013-2014,2013,1.231453,State,Upper
 T000165,Tom Tiffany,2015-2016,2015,1.496848,State,Upper
@@ -7490,21 +7490,21 @@ T000253,Karen Thurman,104,1995,0.329822,Federal,House
 T000253,Karen Thurman,105,1997,0.239499,Federal,House
 T000253,Karen Thurman,106,1999,0.411422,Federal,House
 T000253,Karen Thurman,107,2001,0.15607,Federal,House
-T000254,Strom Thurmond,93,1972,0.651599,Federal,Senate
-T000254,Strom Thurmond,94,1974,0.738772,Federal,Senate
-T000254,Strom Thurmond,95,1976,1.560719,Federal,Senate
-T000254,Strom Thurmond,96,1978,0.870884,Federal,Senate
-T000254,Strom Thurmond,97,1980,5.723097,Federal,Senate
-T000254,Strom Thurmond,98,1982,4.778716,Federal,Senate
-T000254,Strom Thurmond,99,1984,3.85882,Federal,Senate
-T000254,Strom Thurmond,100,1986,1.614437,Federal,Senate
-T000254,Strom Thurmond,101,1988,1.584475,Federal,Senate
-T000254,Strom Thurmond,102,1990,1.536228,Federal,Senate
-T000254,Strom Thurmond,103,1992,0.569921,Federal,Senate
-T000254,Strom Thurmond,104,1994,2.550941,Federal,Senate
-T000254,Strom Thurmond,105,1996,2.061372,Federal,Senate
-T000254,Strom Thurmond,106,1998,0.275956,Federal,Senate
-T000254,Strom Thurmond,107,2000,0.663436,Federal,Senate
+T000254,Strom Thurmond,93,1973,0.651599,Federal,Senate
+T000254,Strom Thurmond,94,1975,0.738772,Federal,Senate
+T000254,Strom Thurmond,95,1977,1.560719,Federal,Senate
+T000254,Strom Thurmond,96,1979,0.870884,Federal,Senate
+T000254,Strom Thurmond,97,1981,5.723097,Federal,Senate
+T000254,Strom Thurmond,98,1983,4.778716,Federal,Senate
+T000254,Strom Thurmond,99,1985,3.85882,Federal,Senate
+T000254,Strom Thurmond,100,1987,1.614437,Federal,Senate
+T000254,Strom Thurmond,101,1989,1.584475,Federal,Senate
+T000254,Strom Thurmond,102,1991,1.536228,Federal,Senate
+T000254,Strom Thurmond,103,1993,0.569921,Federal,Senate
+T000254,Strom Thurmond,104,1995,2.550941,Federal,Senate
+T000254,Strom Thurmond,105,1997,2.061372,Federal,Senate
+T000254,Strom Thurmond,106,1999,0.275956,Federal,Senate
+T000254,Strom Thurmond,107,2001,0.663436,Federal,Senate
 T000260,Todd Tiahrt,104,1995,0.095654,Federal,House
 T000260,Todd Tiahrt,105,1997,0.257293,Federal,House
 T000260,Todd Tiahrt,106,1999,0.046263,Federal,House
@@ -7568,15 +7568,15 @@ T000464,Jon Tester,1999-2000,1999,0.894474,State,Upper
 T000464,Jon Tester,2001-2002,2001,1.506644,State,Upper
 T000464,Jon Tester,2003-2004,2003,0.909766,State,Upper
 T000464,Jon Tester,2005-2006,2005,1.232144,State,Upper
-T000464,Jon Tester,110,2006,0.317476,Federal,Senate
-T000464,Jon Tester,111,2008,0.40734,Federal,Senate
-T000464,Jon Tester,112,2010,2.105831,Federal,Senate
-T000464,Jon Tester,113,2012,2.408563,Federal,Senate
-T000464,Jon Tester,114,2014,1.742103,Federal,Senate
-T000464,Jon Tester,115,2016,1.724449,Federal,Senate
-T000464,Jon Tester,116,2018,1.773146,Federal,Senate
-T000464,Jon Tester,117,2020,2.610917,Federal,Senate
-T000464,Jon Tester,118,2022,2.466437,Federal,Senate
+T000464,Jon Tester,110,2007,0.317476,Federal,Senate
+T000464,Jon Tester,111,2009,0.40734,Federal,Senate
+T000464,Jon Tester,112,2011,2.105831,Federal,Senate
+T000464,Jon Tester,113,2013,2.408563,Federal,Senate
+T000464,Jon Tester,114,2015,1.742103,Federal,Senate
+T000464,Jon Tester,115,2017,1.724449,Federal,Senate
+T000464,Jon Tester,116,2019,1.773146,Federal,Senate
+T000464,Jon Tester,117,2021,2.610917,Federal,Senate
+T000464,Jon Tester,118,2023,2.466437,Federal,Senate
 T000468,Dina Titus,1995-1996,1995,3.154988,State,Upper
 T000468,Dina Titus,1997-1998,1997,3.036116,State,Upper
 T000468,Dina Titus,1999-2000,1999,2.239102,State,Upper
@@ -7632,11 +7632,11 @@ T000476,Thom Tillis,2007-2008,2007,0.477663,State,Lower
 T000476,Thom Tillis,2009-2010,2009,1.090943,State,Lower
 T000476,Thom Tillis,2011-2012,2011,0.0,State,Lower
 T000476,Thom Tillis,2013-2014,2013,0.338342,State,Lower
-T000476,Thom Tillis,114,2014,0.371702,Federal,Senate
-T000476,Thom Tillis,115,2016,0.569442,Federal,Senate
-T000476,Thom Tillis,116,2018,0.737398,Federal,Senate
-T000476,Thom Tillis,117,2020,0.793543,Federal,Senate
-T000476,Thom Tillis,118,2022,0.47249,Federal,Senate
+T000476,Thom Tillis,114,2015,0.371702,Federal,Senate
+T000476,Thom Tillis,115,2017,0.569442,Federal,Senate
+T000476,Thom Tillis,116,2019,0.737398,Federal,Senate
+T000476,Thom Tillis,117,2021,0.793543,Federal,Senate
+T000476,Thom Tillis,118,2023,0.47249,Federal,Senate
 T000477,Scott Taylor,2014-2015,2014,0.783418,State,Lower
 T000477,Scott Taylor,2016-2017,2016,0.431428,State,Lower
 T000477,Scott Taylor,115,2017,1.367009,Federal,House
@@ -7693,9 +7693,9 @@ U000038,Mark Udall,107,2001,1.93668,Federal,House
 U000038,Mark Udall,108,2003,1.294716,Federal,House
 U000038,Mark Udall,109,2005,2.76781,Federal,House
 U000038,Mark Udall,110,2007,2.934508,Federal,House
-U000038,Mark Udall,111,2008,0.775644,Federal,Senate
-U000038,Mark Udall,112,2010,1.160748,Federal,Senate
-U000038,Mark Udall,113,2012,0.651815,Federal,Senate
+U000038,Mark Udall,111,2009,0.775644,Federal,Senate
+U000038,Mark Udall,112,2011,1.160748,Federal,Senate
+U000038,Mark Udall,113,2013,0.651815,Federal,Senate
 V000006,Tim Valentine,98,1983,0.040929,Federal,House
 V000006,Tim Valentine,99,1985,0.117743,Federal,House
 V000006,Tim Valentine,100,1987,0.031003,Federal,House
@@ -7738,22 +7738,22 @@ V000112,Harold Volkmer,101,1989,0.857534,Federal,House
 V000112,Harold Volkmer,102,1991,0.765588,Federal,House
 V000112,Harold Volkmer,103,1993,0.455303,Federal,House
 V000112,Harold Volkmer,104,1995,0.114784,Federal,House
-V000126,George Voinovich,106,1998,1.189892,Federal,Senate
-V000126,George Voinovich,107,2000,0.870884,Federal,Senate
-V000126,George Voinovich,108,2002,1.975173,Federal,Senate
-V000126,George Voinovich,109,2004,0.676438,Federal,Senate
-V000126,George Voinovich,110,2006,1.541378,Federal,Senate
-V000126,George Voinovich,111,2008,0.988584,Federal,Senate
+V000126,George Voinovich,106,1999,1.189892,Federal,Senate
+V000126,George Voinovich,107,2001,0.870884,Federal,Senate
+V000126,George Voinovich,108,2003,1.975173,Federal,Senate
+V000126,George Voinovich,109,2005,0.676438,Federal,Senate
+V000126,George Voinovich,110,2007,1.541378,Federal,Senate
+V000126,George Voinovich,111,2009,0.988584,Federal,Senate
 V000127,David Vitter,1996-1999,1996,0.69047,State,Lower
 V000127,David Vitter,106,1999,0.457686,Federal,House
 V000127,David Vitter,107,2001,0.280926,Federal,House
 V000127,David Vitter,108,2003,0.72397,Federal,House
-V000127,David Vitter,109,2004,0.71654,Federal,Senate
-V000127,David Vitter,110,2006,0.501908,Federal,Senate
-V000127,David Vitter,111,2008,1.179832,Federal,Senate
-V000127,David Vitter,112,2010,1.502057,Federal,Senate
-V000127,David Vitter,113,2012,0.608556,Federal,Senate
-V000127,David Vitter,114,2014,2.376406,Federal,Senate
+V000127,David Vitter,109,2005,0.71654,Federal,Senate
+V000127,David Vitter,110,2007,0.501908,Federal,Senate
+V000127,David Vitter,111,2009,1.179832,Federal,Senate
+V000127,David Vitter,112,2011,1.502057,Federal,Senate
+V000127,David Vitter,113,2013,0.608556,Federal,Senate
+V000127,David Vitter,114,2015,2.376406,Federal,Senate
 V000128,Chris Van Hollen,1995-1998,1995,0.638563,State,Upper
 V000128,Chris Van Hollen,1999-2002,1999,1.25594,State,Upper
 V000128,Chris Van Hollen,108,2003,0.126179,Federal,House
@@ -7763,10 +7763,10 @@ V000128,Chris Van Hollen,111,2009,1.61189,Federal,House
 V000128,Chris Van Hollen,112,2011,0.147631,Federal,House
 V000128,Chris Van Hollen,113,2013,0.243704,Federal,House
 V000128,Chris Van Hollen,114,2015,0.205983,Federal,House
-V000128,Chris Van Hollen,115,2016,0.195038,Federal,Senate
-V000128,Chris Van Hollen,116,2018,0.788606,Federal,Senate
-V000128,Chris Van Hollen,117,2020,0.60043,Federal,Senate
-V000128,Chris Van Hollen,118,2022,0.430814,Federal,Senate
+V000128,Chris Van Hollen,115,2017,0.195038,Federal,Senate
+V000128,Chris Van Hollen,116,2019,0.788606,Federal,Senate
+V000128,Chris Van Hollen,117,2021,0.60043,Federal,Senate
+V000128,Chris Van Hollen,118,2023,0.430814,Federal,Senate
 V000129,David Valadao,2011-2012,2011,0.389789,State,Lower
 V000129,David Valadao,113,2013,0.578016,Federal,House
 V000129,David Valadao,114,2015,1.277934,Federal,House
@@ -7807,15 +7807,15 @@ V000133,Jeff Van Drew,117,2021,0.504758,Federal,House
 V000133,Jeff Van Drew,118,2023,1.120499,Federal,House
 W000038,Alton Waldon,99,1985,0.015369,Federal,House
 W000038,Alton Waldon,1999-2000,1999,0.06724,State,Upper
-W000092,Malcolm Wallop,95,1976,0.105341,Federal,Senate
-W000092,Malcolm Wallop,96,1978,0.223469,Federal,Senate
-W000092,Malcolm Wallop,97,1980,1.239511,Federal,Senate
-W000092,Malcolm Wallop,98,1982,0.757573,Federal,Senate
-W000092,Malcolm Wallop,99,1984,1.034411,Federal,Senate
-W000092,Malcolm Wallop,100,1986,0.306872,Federal,Senate
-W000092,Malcolm Wallop,101,1988,0.469196,Federal,Senate
-W000092,Malcolm Wallop,102,1990,0.278299,Federal,Senate
-W000092,Malcolm Wallop,103,1992,0.291097,Federal,Senate
+W000092,Malcolm Wallop,95,1977,0.105341,Federal,Senate
+W000092,Malcolm Wallop,96,1979,0.223469,Federal,Senate
+W000092,Malcolm Wallop,97,1981,1.239511,Federal,Senate
+W000092,Malcolm Wallop,98,1983,0.757573,Federal,Senate
+W000092,Malcolm Wallop,99,1985,1.034411,Federal,Senate
+W000092,Malcolm Wallop,100,1987,0.306872,Federal,Senate
+W000092,Malcolm Wallop,101,1989,0.469196,Federal,Senate
+W000092,Malcolm Wallop,102,1991,0.278299,Federal,Senate
+W000092,Malcolm Wallop,103,1993,0.291097,Federal,Senate
 W000139,Mike Ward,104,1995,0.038261,Federal,House
 W000177,Craig Washington,101,1989,0.043026,Federal,House
 W000177,Craig Washington,1989-1990,1989,0.566201,State,Upper
@@ -7881,14 +7881,14 @@ W000215,Henry Waxman,110,2007,4.712117,Federal,House
 W000215,Henry Waxman,111,2009,4.172421,Federal,House
 W000215,Henry Waxman,112,2011,0.110435,Federal,House
 W000215,Henry Waxman,113,2013,0.109667,Federal,House
-W000253,Lowell Weicker,93,1972,0.123617,Federal,Senate
-W000253,Lowell Weicker,94,1974,0.466546,Federal,Senate
-W000253,Lowell Weicker,95,1976,0.15934,Federal,Senate
-W000253,Lowell Weicker,96,1978,0.225453,Federal,Senate
-W000253,Lowell Weicker,97,1980,0.805038,Federal,Senate
-W000253,Lowell Weicker,98,1982,1.605276,Federal,Senate
-W000253,Lowell Weicker,99,1984,2.914315,Federal,Senate
-W000253,Lowell Weicker,100,1986,0.601124,Federal,Senate
+W000253,Lowell Weicker,93,1973,0.123617,Federal,Senate
+W000253,Lowell Weicker,94,1975,0.466546,Federal,Senate
+W000253,Lowell Weicker,95,1977,0.15934,Federal,Senate
+W000253,Lowell Weicker,96,1979,0.225453,Federal,Senate
+W000253,Lowell Weicker,97,1981,0.805038,Federal,Senate
+W000253,Lowell Weicker,98,1983,1.605276,Federal,Senate
+W000253,Lowell Weicker,99,1985,2.914315,Federal,Senate
+W000253,Lowell Weicker,100,1987,0.601124,Federal,Senate
 W000273,Jerry Weller,104,1995,0.586316,Federal,House
 W000273,Jerry Weller,105,1997,0.500122,Federal,House
 W000273,Jerry Weller,106,1999,1.72787,Federal,House
@@ -7950,16 +7950,16 @@ W000437,Roger Wicker,106,1999,0.177576,Federal,House
 W000437,Roger Wicker,107,2001,1.302693,Federal,House
 W000437,Roger Wicker,108,2003,0.813177,Federal,House
 W000437,Roger Wicker,109,2005,0.126154,Federal,House
-W000437,Roger Wicker,110,2006,0.049128,Federal,Senate
 W000437,Roger Wicker,110,2007,0.012534,Federal,House
-W000437,Roger Wicker,111,2008,0.150988,Federal,Senate
-W000437,Roger Wicker,112,2010,0.638387,Federal,Senate
-W000437,Roger Wicker,113,2012,0.367777,Federal,Senate
-W000437,Roger Wicker,114,2014,2.196809,Federal,Senate
-W000437,Roger Wicker,115,2016,2.176018,Federal,Senate
-W000437,Roger Wicker,116,2018,3.558171,Federal,Senate
-W000437,Roger Wicker,117,2020,1.461194,Federal,Senate
-W000437,Roger Wicker,118,2022,0.718151,Federal,Senate
+W000437,Roger Wicker,110,2007,0.049128,Federal,Senate
+W000437,Roger Wicker,111,2009,0.150988,Federal,Senate
+W000437,Roger Wicker,112,2011,0.638387,Federal,Senate
+W000437,Roger Wicker,113,2013,0.367777,Federal,Senate
+W000437,Roger Wicker,114,2015,2.196809,Federal,Senate
+W000437,Roger Wicker,115,2017,2.176018,Federal,Senate
+W000437,Roger Wicker,116,2019,3.558171,Federal,Senate
+W000437,Roger Wicker,117,2021,1.461194,Federal,Senate
+W000437,Roger Wicker,118,2023,0.718151,Federal,Senate
 W000520,Pat Williams,96,1979,0.400148,Federal,House
 W000520,Pat Williams,97,1981,0.378847,Federal,House
 W000520,Pat Williams,98,1983,0.955363,Federal,House
@@ -7981,10 +7981,10 @@ W000570,Charlie Wilson,101,1989,0.504646,Federal,House
 W000570,Charlie Wilson,102,1991,0.365377,Federal,House
 W000570,Charlie Wilson,103,1993,0.338344,Federal,House
 W000570,Charlie Wilson,104,1995,0.436322,Federal,House
-W000607,Pete Wilson,98,1982,0.581762,Federal,Senate
-W000607,Pete Wilson,99,1984,0.694875,Federal,Senate
-W000607,Pete Wilson,100,1986,0.218616,Federal,Senate
-W000607,Pete Wilson,101,1988,0.199385,Federal,Senate
+W000607,Pete Wilson,98,1983,0.581762,Federal,Senate
+W000607,Pete Wilson,99,1985,0.694875,Federal,Senate
+W000607,Pete Wilson,100,1987,0.218616,Federal,Senate
+W000607,Pete Wilson,101,1989,0.199385,Federal,Senate
 W000654,Bob Wise,98,1983,0.139159,Federal,House
 W000654,Bob Wise,99,1985,0.233611,Federal,House
 W000654,Bob Wise,100,1987,0.194019,Federal,House
@@ -8112,7 +8112,7 @@ W000800,Peter Welch,114,2015,0.247179,Federal,House
 W000800,Peter Welch,115,2017,0.593004,Federal,House
 W000800,Peter Welch,116,2019,1.066514,Federal,House
 W000800,Peter Welch,117,2021,0.263959,Federal,House
-W000800,Peter Welch,118,2022,0.427443,Federal,Senate
+W000800,Peter Welch,118,2023,0.427443,Federal,Senate
 W000801,Charlie Wilson,1997-1998,1997,0.024083,State,Lower
 W000801,Charlie Wilson,1999-2000,1999,0.484009,State,Lower
 W000801,Charlie Wilson,2001-2002,2001,0.059942,State,Lower
@@ -8263,10 +8263,10 @@ Y000033,Don Young,114,2015,2.977624,Federal,House
 Y000033,Don Young,115,2017,5.935343,Federal,House
 Y000033,Don Young,116,2019,2.028656,Federal,House
 Y000033,Don Young,117,2021,3.886677,Federal,House
-Y000047,Milton Young,93,1972,0.118672,Federal,Senate
-Y000047,Milton Young,94,1974,0.240671,Federal,Senate
-Y000047,Milton Young,95,1976,0.099681,Federal,Senate
-Y000047,Milton Young,96,1978,0.082996,Federal,Senate
+Y000047,Milton Young,93,1973,0.118672,Federal,Senate
+Y000047,Milton Young,94,1975,0.240671,Federal,Senate
+Y000047,Milton Young,95,1977,0.099681,Federal,Senate
+Y000047,Milton Young,96,1979,0.082996,Federal,Senate
 Y000051,Robert A. Young,95,1977,0.066208,Federal,House
 Y000051,Robert A. Young,96,1979,0.206065,Federal,House
 Y000051,Robert A. Young,97,1981,0.117994,Federal,House
