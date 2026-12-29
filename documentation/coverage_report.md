@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-11-19 by `replication/coverage_report.py` from the built tables (1,043 people). State service is counted in person-years from 1969 (Table 1's state legislative years, ranges inclusive), federal service in person-Congresses from the 91st (1969). A state person-year counts as covered when the person has a row dated that year, a row from a session that names that year, or a row in the other year of the same two-year session.
+Generated 2026-12-29 by `replication/coverage_report.py` from the built tables (1,043 people). State service is counted in person-years from 1969 (Table 1's state legislative years, ranges inclusive), federal service in person-Congresses from the 91st (1969). A state person-year counts as covered when the person has a row dated that year, a row from a session that names that year, or a row in the other year of the same two-year session.
 
 ## State service (Tables 3 and 4)
 

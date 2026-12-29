@@ -61,7 +61,7 @@ found, but it names no occupation (57 people); `Not found` = no biography
 (5 people).)
 
 How `occupation` was coded: keyword rules on each clause of a biography, with
-112 people's entries corrected by hand in
+118 people's entries corrected by hand in
 `replication/data/reference/occupation_review.csv`; the clause behind every
 category is in `replication/data/processed/occupations_by_bioguide.csv`.
 - A degree alone is not an occupation. Admission to the bar or practising law
@@ -69,8 +69,10 @@ category is in `replication/data/processed/occupations_by_bioguide.csv`.
   `None stated`.
 - `Business` includes finance, insurance, real estate and consulting.
   `Science/engineering` includes economists and planners. `Law
-  enforcement/military` means a career (police, firefighter, special agent,
-  retired officer); other service is in `veteran`. `Other` is mostly
+  enforcement/military` covers police, firefighters, probation officers and
+  federal agents, plus the military only as an occupation: 20 or more years
+  full time, or listed as the member's profession. All other service,
+  including long Reserve and National Guard careers, is only in `veteran`. `Other` is mostly
   legislative, campaign and agency staff and nonprofit work, plus clergy,
   social workers, lobbyists, pilots, artists and athletes.
 - Elected offices, unpaid board seats and memberships are not counted, nor is

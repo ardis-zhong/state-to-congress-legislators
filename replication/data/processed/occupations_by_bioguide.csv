@@ -49,7 +49,7 @@ B000363,Law; Education; Science/engineering; Other,2,"Law: admitted to the bar i
 B000371,Law,5,Law: practiced law in Jacksonville prior to election to Congress (CDIR-1981-04-01)
 B000403,Business; Education; Science/engineering; Other,18,"Business: residential and commercial development consultant in surrounding States (CDIR-1981-04-01) | Education: associate professor at University of Nebraska and Kansas State University (CDIR-1983-03-31) | Science/engineering: urban planner, United States Department of Housing and Urban Development, 1965-1966 (BIODIR-2005) | Other: division director, Nebraska Department of Economic Development, 1967-68 (CDIR-1981-04-01)"
 B000410,Law,21,"Law: admitted to the Bar of the State of California, 1966 (CDIR-1987-04-15)"
-B000431,Law; Law enforcement/military,7,"Law: lawyer by profession (CDIR-1981-04-01) | Law enforcement/military: retired lieutenant colonel, United States Army (BIODIR-2005)"
+B000431,Law,7,Law: lawyer by profession (CDIR-1981-04-01)
 B000462,Law,3,Law: attorney (CDIR-1989-04-18)
 B000490,Law,27,Law: attorney (CDIR-1993-06-25)
 B000517,Labor/trades,2,"Labor/trades: president, Local 1332, International Longshoremen's Association, 1973-1991 (BIODIR-2005)"
@@ -63,7 +63,7 @@ B000619,None stated,14,
 B000639,Law,6,Law: lawyer (CDIR-1981-04-01)
 B000644,Business,12,Business: stockbroker (CDIR-1983-03-31)
 B000648,Law; Other,2,"Law: practiced law (CDIR-1983-03-31) | Other: director, Marin County Housing Authority (CDIR-1983-03-31)"
-B000652,Agriculture,17,Agriculture: farmer (BIODIR-2005)
+B000652,Agriculture; Law enforcement/military,17,"Agriculture: farmer (BIODIR-2005) | Law enforcement/military: reviewed: U.S. Army, 1956-76"
 B000657,Law,21,"Law: lawyer, private practice (BIODIR-2005)"
 B000668,Law; Business; Agriculture,3,Law: attorney (CDIR-2022-10-26) | Business: farmer and owner / operator of commercial real estate business (CDIR-2022-10-26) | Agriculture: farmer and owner / operator of commercial real estate business (CDIR-2022-10-26)
 B000716,Business; Agriculture,16,"Business: partner and general manager, F.A. Boyd and Sons, Inc., family farm corporation (CDIR-1997-06-04) | Agriculture: partner and general manager, F.A. Boyd and Sons, Inc., family farm corporation (CDIR-1997-06-04)"
@@ -200,7 +200,7 @@ C001084,Law; Education,7,"Law: public defender, Washington, DC, 1986-87 (CDIR-20
 C001085,Other,1,"Other: minister of service, Sacred Heart Church (CDIR-2011-12-01)"
 C001091,Law; Education,8,Law: attorney (CDIR-2014-02-18) | Education: law instructor (CDIR-2014-02-18)
 C001093,Law; Business,5,Law: lawyer (CDIR-2014-02-18) | Business: business owner (CDIR-2014-02-18)
-C001094,Education,5,Education: professor (CDIR-2014-02-18)
+C001094,Education; Law enforcement/military,5,"Education: professor (CDIR-2014-02-18) | Law enforcement/military: reviewed: U.S. Marine Corps, 1966-92"
 C001097,Business,6,Business: businessman (CDIR-2014-02-18)
 C001101,Law,8,"Law: admitted to the Massachusetts Bar, 1997 (CDIR-2014-02-18)"
 C001103,Business; Health,5,Business: small business owner (CDIR-2016-02-12) | Health: pharmacist (CDIR-2016-02-12)
@@ -681,7 +681,7 @@ M001206,None stated,4,
 M001209,Law; Other,1,"Law: associate, law firm Dorsey & Whitney in Salt Lake City, working in securities law (CDIR-2020-07-22) | Other: Senior Advisor to Salt Lake City Mayor Ralph Becker, 2008-12 (CDIR-2020-07-22)"
 M001210,Health,2,"Health: Division Chief of Urology, Department of Surgery, East Carolina University School of Medicine, Greenville, NC (CDIR-2020-07-22)"
 M001212,Business,3,"Business: founder and operator, Barry Moore Industries (CDIR-2022-10-26)"
-M001215,Education; Health; Other,3,"Education: assistant professor, University of Michigan, 1991- 94 (CDIR-2022-10-26) | Health: ophthalmologist (CDIR-2022-10-26) | Other: director, Iowa Department of Public Health, 2010-13 (CDIR-2022-10-26)"
+M001215,Education; Health; Law enforcement/military; Other,3,"Education: assistant professor, University of Michigan, 1991- 94 (CDIR-2022-10-26) | Health: ophthalmologist (CDIR-2022-10-26) | Law enforcement/military: reviewed: lists ""United States Army"" as professional | Other: director, Iowa Department of Public Health, 2010-13 (CDIR-2022-10-26)"
 M001217,Law; Business; Other,2,"Law: lawyer, private practice (CDIR-2024-04-25) | Business: business executive (CDIR-2024-04-25) | Other: campaign staff (CDIR-2024-04-25)"
 M001220,Law; Other,2,"Law: staff, Office of the Kentucky Attorney General, 2008–10 (CDIR-2024-04-25) | Other: staff, U.S. Representative Ben Chandler, 2004 (CDIR-2024-04-25)"
 M001221,None stated,1,
@@ -768,7 +768,7 @@ P000594,None stated,6,
 P000595,Business; Education,10,"Business: Assistant Vice President, Merrill Lynch, 1980-89 (CDIR-2009-12-01) | Education: former instructor, Oakland University and Wayne State University (CDIR-2016-02-12)"
 P000597,Business; Agriculture,10,Business: businesswoman (CDIR-2009-12-01) | Agriculture: farmer (CDIR-2009-12-01)
 P000599,Business,9,Business: Realtor (CDIR-2018-07-27)
-P000601,Business,7,Business: accountant (CDIR-2011-12-01)
+P000601,Business; Law enforcement/military,7,"Business: accountant (CDIR-2011-12-01) | Law enforcement/military: reviewed: lists ""military"" as professional"
 P000605,Business,8,Business: Small Business Owner at Hydrotech Mechanical Services (CDIR-2014-02-18)
 P000606,Business; Other,4,Business: reviewed: founder of Pittenger Land Investments | Other: former Assistant to the President of Campus Crusade for Christ (CDIR-2014-02-18)
 P000607,Business,6,"Business: small business owner, 1986- present (CDIR-2014-02-18)"
@@ -819,7 +819,7 @@ R000590,Business; Other,1,"Business: public affairs consultant (CDIR-2011-12-01)
 R000593,Law,5,"Law: attorney, Holland & Knight (CDIR-2011-12-01)"
 R000595,Law; Education,8,"Law: attorney, Broad and Cassel (CDIR-2011-12-01) | Education: lecturer at Florida International University's Metropolitan Center, 2009-10 (CDIR-2011-12-01)"
 R000603,Education; Other,7,"Education: Assistant to the Dean and Director of Commodity Relations, College of Agriculture and Life Sciences, NC State University (CDIR-2016-02-12) | Other: Legislative Assistant, Office of U.S. Senator Jesse Helms (CDIR-2016-02-12)"
-R000604,Business; Other,3,Business: owner and founder of Two Rivers Arms (CDIR-2016-02-12) | Other: author (CDIR-2016-02-12)
+R000604,Business; Law enforcement/military; Other,3,"Business: owner and founder of Two Rivers Arms (CDIR-2016-02-12) | Law enforcement/military: reviewed: U.S. Army, 1985-2006 | Other: author (CDIR-2016-02-12)"
 R000605,None stated,7,
 R000606,Law; Education,6,"Law: Assistant Attorney General, Commonwealth of Massachusetts, 1987-89 (CDIR-2018-07-27) | Education: teaching fellow, Harvard University Government Department, 1985-87 (CDIR-2018-07-27)"
 R000610,Law,4,"Law: lawyer, Brennan, Robins & Daley, P.C., Pittsburgh, PA (CDIR-2020-07-22)"
