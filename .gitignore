@@ -137,3 +137,6 @@ datasets/*/table5_federal_bill_text.*
 
 # Excel lock files
 ~$*
+
+# CongressData (Michigan State; 447 MB; download from ippsr.msu.edu/congressdata)
+/congressdata_cache

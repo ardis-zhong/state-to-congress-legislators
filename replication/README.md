@@ -5,7 +5,7 @@ Run every command from the **repo root**.
 
 ```
 replication/
-  build_tables.py      -- the one script that writes the 7 tables into datasets/
+  build_tables.py      -- the one script that writes the 8 tables into datasets/
   scripts/             -- pipeline steps that fetch and prepare the inputs
     population/        -- who is in the dataset (Bioguide IDs, career years, party, gender)
     federal/           -- Congress.gov: sponsored bills, status, bill text
@@ -41,11 +41,15 @@ python3 replication/scripts/population/fetch_legislator_party_gender.py
 python3 replication/scripts/population/fetch_race_lists.py
 python3 replication/scripts/population/fetch_congressional_directory.py   # ~1.9 GB into cdir_cache/
 python3 replication/scripts/population/extract_veterans.py
+python3 replication/scripts/population/extract_occupations.py
 ```
 
 `fetch_congressional_directory.py` uses an api.data.gov key (the same key as
 Congress.gov). Veteran status is flagged with keyword rules; cases the rules
-flag for review are decided in `replication/data/reference/veteran_review.csv`.
+flag for review are decided in `replication/data/reference/veteran_review.csv`. Occupations are
+coded the same way from the same biographies, with corrections in
+`replication/data/reference/occupation_review.csv`. Set `CDIR_CACHE` to read
+the Directory files from another folder.
 
 **1b. Legislative effectiveness scores (Table 3; no API key needed)**
 
@@ -56,6 +60,16 @@ python3 replication/scripts/effectiveness/match_sles.py
 
 `match_sles.py` links CEL's state scores to Bioguide IDs; cases it can't
 settle by rule are decided in `replication/data/reference/sles_review.csv`.
+
+**1c. House district measures (Table 8; no API key needed)**
+
+Download `congress.fst` (447 MB) from https://ippsr.msu.edu/congressdata into
+`congressdata_cache/`, then:
+
+```
+Rscript replication/scripts/district/extract_congressdata.R        # needs the R package fst
+python3 replication/scripts/district/build_district_measures.py
+```
 
 **2. Federal (Congress.gov)**
 
@@ -145,9 +159,10 @@ Check each script's own header for options before running it.
 | Table | Built from |
 |---|---|
 | 1. State-to-federal legislators | step 1 (`person_level.csv`) |
-| 2. Demographics | step 1 (party, gender, race lists, Congressional Directory veteran status) |
+| 2. Demographics | step 1 (party, gender, race lists, veteran status and occupation from member biographies) |
 | 3. Effectiveness scores | step 1b (Center for Effective Lawmaking LES and SLES) |
 | 4. State bill text | step 3 |
 | 5. Federal bill text | step 2 (bill-text fetch) |
 | 6. State bill topics | step 3 (`passed`) and step 3b (`topic`, ModernBERT predictions) |
 | 7. Federal bill topics | step 2 (all federal steps except the bill-text fetch) |
+| 8. Legislative context | step 1b (majority, chairs, seniority, vote share) and step 1c (district measures) |

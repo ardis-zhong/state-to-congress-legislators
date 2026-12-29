@@ -11,21 +11,22 @@ The repo has three parts:
 
 | Folder | What it is |
 |---|---|
-| [`datasets/`](datasets/) | **The finished data: 7 tables.** Start here if you want to use the data. |
+| [`datasets/`](datasets/) | **The finished data: 8 tables.** Start here if you want to use the data. |
 | [`replication/`](replication/) | Everything needed to reproduce the tables: the build script, the pipeline scripts, and the input data they read. |
 | [`documentation/`](documentation/) | Records of how the data was checked: completeness-check evidence and early API probes. Not needed to use or rebuild the data. |
 
-## The 7 tables
+## The 8 tables
 
 | # | Table | One row per |
 |---|---|---|
 | 1 | Legislators who moved from state to federal office | legislator |
-| 2 | Legislator demographics | legislator |
+| 2 | Legislator demographics and occupation | legislator |
 | 3 | Legislative effectiveness scores (state and federal) | legislator × session |
 | 4 | State bill text | bill |
 | 5 | Federal bill text | bill |
 | 6 | State bill topics and passage | bill |
 | 7 | Federal bill topics and passage | bill |
+| 8 | Legislative context: majority status, chairs, seniority, vote share, House district | legislator × session |
 
 Column definitions, sources, and build status for each table are in
 [`datasets/README.md`](datasets/README.md). Tables 4 and 5 (full bill text)
@@ -36,7 +37,7 @@ until that version is published, Dataverse shows version 2.0 (December 7, 2026).
 
 **Status:** Tables 1–5 and 7 are final as of the November 18–19, 2026 data
 freeze; Table 6 (state bill topics and passage status, built December 2026 from
-the same freeze) is built. Bill texts were repaired and 190 missing texts added on
+the same freeze) is built. Table 2's occupation column and Table 8 were added on December 29, 2026. Bill texts were repaired and 190 missing texts added on
 December 19, 2026 (Tables 4–6), and the topics were relabeled on December 20, 2026
 by a model that reads each bill's whole text (ModernBERT; earlier versions used
 RoBERTa on the first 512 tokens). The topics were checked against 400 hand-coded state

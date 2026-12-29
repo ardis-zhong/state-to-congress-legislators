@@ -1,6 +1,6 @@
 # Datasets
 
-The 7 final tables. Every table is keyed on `bioguide_id` (the U.S.
+The 8 final tables. Every table is keyed on `bioguide_id` (the U.S.
 Congress Bioguide ID) and is provided in two formats: CSV files in
 [`csv/`](csv/) and Stata files in [`dta/`](dta/). The two folders hold the
 same tables.
@@ -26,6 +26,7 @@ of that date.
 | 5 | `table5_federal_bill_text` | Built: 119,077 bills, 1,008 people (1989 on; enacted measures from 1969); on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
 | 6 | `table6_state_bill_topics` | Built: 86,584 rows, 85,069 bills, 509 people (as Table 4); also on [Dataverse](https://doi.org/10.7910/DVN/GBGZCI) |
 | 7 | `table7_federal_bill_topics` | Built: 174,058 bills and resolutions, 1,041 people (1969 on) |
+| 8 | `table8_legislative_context` | Built: 8,299 rows, one for each Table 3 score |
 
 ## Columns
 
@@ -51,7 +52,34 @@ Congress, 1774–2005*, also via GovInfo),
 `party` (most recent party in Congress, from the congress-legislators records),
 `race` (`Black`, `Hispanic`, `Asian or Pacific Islander`, or a combination,
 from the Office of the House Historian's official lists; everyone else is
-`Not on House Historian lists`)
+`Not on House Historian lists`),
+`occupation` (work before entering Congress, from the same biographies as
+`veteran`: `Law`, `Business`, `Education`, `Health`, `Agriculture`,
+`Journalism`, `Law enforcement/military`, `Labor/trades`,
+`Science/engineering`, `Other`. People can have several, joined with `; `, in
+that fixed order, so the first is not the main one. `None stated` = biography
+found, but it names no occupation (68 people); `Not found` = no biography
+(5 people).)
+
+How `occupation` was coded: keyword rules on each clause of a biography, with
+94 people's entries corrected by hand in
+`replication/data/reference/occupation_review.csv`; the clause behind every
+category is in `replication/data/processed/occupations_by_bioguide.csv`.
+- A degree alone is not an occupation. Admission to the bar or practising law
+  counts as `Law`, so a member whose biography lists only a J.D. is
+  `None stated`.
+- `Business` includes finance, insurance, real estate and consulting.
+  `Science/engineering` includes economists and planners. `Law
+  enforcement/military` means a career (police, firefighter, special agent,
+  retired officer); other service is in `veteran`. `Other` is mostly
+  legislative, campaign and agency staff and nonprofit work, plus clergy,
+  social workers, lobbyists, pilots, artists and athletes.
+- Elected offices, unpaid board seats and memberships are not counted, nor is
+  work that began after the person entered Congress.
+- Biographies are written by the members, so a short one can leave out an
+  occupation. Compared with the occupation codes in CongressData for members
+  serving up to the 1990s, 202 of 217 codes for law, business, education and
+  agriculture agree.
 
 **Table 3: Legislative effectiveness scores**
 One row per score. `bioguide_id`, `name`,
@@ -615,6 +643,56 @@ A bill normally has one sponsor, but Congress.gov lists two to five sponsors
 for H.R. 1, 3, 7, 8, 9, 10, and 11 of the 104th Congress (the January 1995
 "Contract with America" bills), so those 7 bills appear once per sponsor in
 the population (19 rows here, 19 in Table 5).
+
+**Table 8: Legislative context**
+One row for each Table 3 score, with the same `bioguide_id`, `name`,
+`session`, `year`, `level` and `chamber`, so the two tables join one to one.
+- `state`, `district`: the seat held (`At large` for one-district states;
+  blank for U.S. senators)
+- `majority_party` (1 = in the majority party), `committee_chair` (1 = chaired
+  a committee), `seniority` (terms served in the chamber, counting this one):
+  from CEL's federal and state files. 47 state rows have no chair information.
+- `subcommittee_chair`, `vote_share` (percent of the vote in the member's most
+  recent election): federal rows only, from CEL. `vote_share` is not a margin
+  of victory. 135 federal rows are blank: 133 with no value from CEL, and two that
+  contradict the election result (John Boehner and Shelley Moore Capito, 112th
+  Congress).
+- `district_population`, `district_land_sqmi`, `district_density` (people per
+  square mile), `district_pct_urban`, `district_median_income` (household, in
+  the dollars of `district_income_year`, not adjusted for inflation),
+  `district_pct_bachelors` (adults 25 and over), `district_pct_white`,
+  `district_pct_black`, `district_pct_hispanic`: U.S. House districts, 93rd–117th
+  Congress.
+
+**District values are only given when they were measured on the district map the
+member served under.** District lines change after each census and sometimes in
+between, and values from an old map would describe a different district. Cells are
+blank for:
+- the 118th Congress (the source stops before the 2022 maps);
+- income, percent white and percent Hispanic before the 98th Congress;
+- California, New York and Texas in the 93rd–97th Congresses, where the sources
+  disagree about which 1970s map they measured;
+- some measures after a mid-decade redrawing (listed in
+  `replication/data/reference/mid_decade_district_maps.csv`);
+- land area and density for some states whose districts don't add up to the state.
+
+Most values are a decennial census or a one-year survey applied to several
+Congresses on the same map; the 117th uses 2019 values. Definitions change
+slightly between sources, so compare districts within a Congress rather than
+following one district over time. `replication/scripts/district/build_district_measures.py`
+gives the source of each measure. State legislative districts and state election
+results are not included.
+
+District values come from CongressData, which combines other researchers' files.
+Please cite it and the underlying sources: Grossmann, Matt, Caleb Lucas, and Benjamin
+Yoel. 2025. "Introducing CongressData and Correlates of State Policy." *Scientific Data*
+12(1): 1185. Hunt, Charles R. 2022. *Home Field Advantage: Roots, Reelection, and
+Representation in the Modern Congress*. Ann Arbor: University of Michigan Press.
+Foster-Molina, Ella. 2017. "Historical Congressional Legislation and District Demographics
+1972-2014." Harvard Dataverse, V2. U.S. Census Bureau, American Community Survey 1-year
+estimates. The list of mid-decade redrawings follows Jeffrey B. Lewis and co-authors'
+*Digital Boundary Definitions of United States Congressional Districts* (UCLA). Cite
+CEL for the other columns, as for Table 3.
 
 ## Validation
 

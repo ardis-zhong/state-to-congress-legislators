@@ -55,7 +55,7 @@ import zipfile
 
 import biographical_directory  # same folder: the 2005 Biographical Directory parser
 
-CACHE_DIR = "cdir_cache"
+CACHE_DIR = os.environ.get("CDIR_CACHE", "cdir_cache")  # set CDIR_CACHE to use a copy elsewhere
 PERSON_LEVEL = "replication/data/population/person_level.csv"
 LEGISLATOR_FILES = ["legislators-current.json", "legislators-historical.json"]
 OUT = "replication/data/processed/veterans_by_bioguide.csv"

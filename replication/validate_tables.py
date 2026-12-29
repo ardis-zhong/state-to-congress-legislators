@@ -63,7 +63,7 @@ TYPE_TEXT = {"HR": r"H\.\s?R\.", "S": r"S\.", "HRES": r"H\.\s?RES\.", "SRES": r"
              "HCONRES": r"H\.\s?CON\.\s?RES\.", "SCONRES": r"S\.\s?CON\.\s?RES\."}
 KEYS = {1: ["bioguide_id"], 2: ["bioguide_id"], 3: ["bioguide_id", "session", "level", "chamber"],
         4: ["bioguide_id", "bill_id"], 5: ["bioguide_id", "bill_id"], 6: ["bioguide_id", "bill_id"],
-        7: ["bioguide_id", "bill_id"]}
+        7: ["bioguide_id", "bill_id"], 8: ["bioguide_id", "session", "level", "chamber"]}
 ALLOWED = {
     1: {"federal_chamber": {"House", "Senate", "Both"}},
     2: {"gender": {"Male", "Female"}, "veteran": {"Yes", "No", "Not found"}},
@@ -96,6 +96,7 @@ ALLOWED = {
         "measure_type": {"bill", "constitutional_amendment", "joint_resolution", "concurrent_resolution",
                          "simple_resolution", "memorial"}},
     7: {"passed": {"Yes", "No"}, "source": {"Congress.gov", "Congressional Bills Project"}},
+    8: {"level": {"Federal", "State"}, "chamber": {"House", "Senate", "Upper", "Lower"}},
 }
 
 problems = []
@@ -158,6 +159,8 @@ def main():
         dup = df[df.duplicated(KEYS[n], keep=False)]
         report(n, f"unique on {'+'.join(KEYS[n])}", len(dup), len(df), dup[KEYS[n]].head().values.tolist())
         required = [c for c in cols if c not in ("topic", "bill_name", "committees")]   # committees blank = no referral record
+        if n == 8:   # the other columns are blank where the source has no usable value
+            required = cols[:7]
         blank = df[(df[required] == "").any(axis=1)]
         report(n, "no blank required cells", len(blank), len(df),
                [(r.bioguide_id, [c for c in required if r[c] == ""]) for _, r in blank.head().iterrows()])
@@ -181,6 +184,15 @@ def main():
             report(n, ".dta matches the CSV (rows and values)", int(not same_shape) + mism,
                    len(df), [] if same_shape else [f"{len(d)} vs {len(df)} rows"])
 
+        if n == 2:   # occupation: one or more categories, or one of the two "no information" values
+            from_rules = {"Law", "Business", "Education", "Health", "Agriculture", "Journalism", "Law enforcement/military",
+                          "Labor/trades", "Science/engineering", "Other"}
+            bad = [v for v in df.occupation if v not in ("None stated", "Not found")
+                   and (not set(v.split("; ")) <= from_rules or len(set(v.split("; "))) != len(v.split("; ")))]
+            report(n, "occupation uses the listed categories, each once", len(bad), len(df), bad[:5])
+            bad = df[(df.occupation == "Not found") & (df.veteran != "Not found")]
+            report(n, "occupation 'Not found' only where no biography exists", len(bad), len(df), bad.bioguide_id.head().tolist())
+
         if n == 3:
             les = pd.to_numeric(df.les, errors="coerce")
             report(n, "scores are numbers >= 0", int((les.isna() | (les < 0)).sum()), len(df))
@@ -200,6 +212,33 @@ def main():
             for r in df.sample(min(10, len(df))).itertuples():
                 sample.append([3, r.bioguide_id, r.name, f"{r.level} {r.chamber} {r.session}", r.les,
                                "https://thelawmakers.org/data-download"])
+
+        if n == 8:
+            num = df[cols[8:]].apply(pd.to_numeric, errors="coerce")
+            text = ((df[cols[8:]] != "") & num.isna()).any(axis=1)
+            report(n, "measures are numbers or blank", int(text.sum()), len(df))
+            limits = {"majority_party": (0, 1), "committee_chair": (0, 1), "subcommittee_chair": (0, 1),
+                      "seniority": (1, 35), "vote_share": (20, 100), "district_population": (300000, 1200000),
+                      "district_land_sqmi": (5, 600000), "district_pct_urban": (0, 100),
+                      "district_median_income": (5000, 200000), "district_income_year": (1979, 2019),
+                      "district_pct_bachelors": (2, 80), "district_pct_white": (0, 100),
+                      "district_pct_black": (0, 100), "district_pct_hispanic": (0, 100)}
+            for c, (lo, hi) in limits.items():
+                off = num[c].notna() & ~num[c].between(lo, hi)
+                report(n, f"{c} between {lo} and {hi}", int(off.sum()), int(num[c].notna().sum()),
+                       df[off][["bioguide_id", "session", c]].head().values.tolist())
+            for c in ("majority_party", "committee_chair", "subcommittee_chair"):
+                off = num[c].notna() & ~num[c].isin([0, 1])
+                report(n, f"{c} is 0 or 1", int(off.sum()), len(df))
+            fed = df.level == "Federal"
+            off = fed & (num[["majority_party", "committee_chair", "seniority"]].isna().any(axis=1))
+            report(n, "every federal row has majority, chair and seniority", int(off.sum()), int(fed.sum()))
+            off = (df.chamber != "House") & (df[[c for c in cols if c.startswith("district_")]] != "").any(axis=1)
+            report(n, "district measures only for U.S. House members", int(off.sum()), len(df))
+            t3, _ = load(3)
+            if t3 is not None:
+                same = (t3[KEYS[3]].values == df[KEYS[8]].values).all() if len(t3) == len(df) else False
+                report(n, "rows match Table 3 one to one", int(not same), 1)
 
         if n in (5, 7):
             bad, badyear = [], []

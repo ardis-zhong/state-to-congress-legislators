@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the 7 final tables in datasets/ from the ingredient files in
+Build the 8 final tables in datasets/ from the ingredient files in
 replication/data/. This is the ONE script that produces the deliverables;
 everything under replication/scripts/ produces ingredients for it.
 
@@ -39,7 +39,7 @@ TABLES = {
     1: ("table1_state_to_federal",
         ["bioguide_id", "name", "state", "state_leg_years", "federal_years", "federal_chamber"]),
     2: ("table2_demographics",
-        ["bioguide_id", "name", "gender", "veteran", "party", "race"]),
+        ["bioguide_id", "name", "gender", "veteran", "party", "race", "occupation"]),
     3: ("table3_effectiveness_scores",  # one row per score; year = first calendar year it covers
         ["bioguide_id", "name", "session", "year", "les", "level", "chamber"]),
     4: ("table4_state_bill_text",
@@ -52,6 +52,12 @@ TABLES = {
          "topic_prob", "topic2", "passed"]),
     7: ("table7_federal_bill_topics",
         ["bioguide_id", "name", "bill_id", "bill_name", "congress", "year", "topic", "passed", "source", "committees"]),
+    8: ("table8_legislative_context",  # same rows as Table 3; blank = the source has no usable value
+        ["bioguide_id", "name", "session", "year", "level", "chamber", "state", "district",
+         "majority_party", "committee_chair", "subcommittee_chair", "seniority", "vote_share",
+         "district_population", "district_land_sqmi", "district_density", "district_pct_urban",
+         "district_median_income", "district_income_year", "district_pct_bachelors", "district_pct_white",
+         "district_pct_black", "district_pct_hispanic"]),
 }
 
 
@@ -119,6 +125,7 @@ def build_table1():
 DEMOGRAPHICS = "replication/data/processed/legislator_demographics.csv"
 RACE = "replication/data/processed/race_by_bioguide.csv"
 VETERANS = "replication/data/processed/veterans_by_bioguide.csv"
+OCCUPATIONS = "replication/data/processed/occupations_by_bioguide.csv"
 GENDER = {"M": "Male", "F": "Female"}
 
 
@@ -128,8 +135,9 @@ def build_table2():
     race: Office of the House Historian lists of Black, Hispanic, and Asian and Pacific
           Islander members; anyone on none of them is "Not on House Historian lists".
     veteran: any military service per Congressional Directory biographies
-             (Yes / No / Not found -- "Not found" = no biography located)."""
-    for path in (DEMOGRAPHICS, RACE, VETERANS):
+             (Yes / No / Not found -- "Not found" = no biography located).
+    occupation: work before Congress per the same biographies; categories joined with "; "."""
+    for path in (DEMOGRAPHICS, RACE, VETERANS, OCCUPATIONS):
         if not os.path.exists(path):
             raise Pending(f"{path} missing; see replication/README.md step 1")
 
@@ -140,14 +148,16 @@ def build_table2():
     demo = by_id(DEMOGRAPHICS, "BioguideId")
     race = by_id(RACE, "bioguide_id")
     vets = by_id(VETERANS, "bioguide_id")
+    jobs = by_id(OCCUPATIONS, "bioguide_id")
     rows = []
     for p in load_person_level():
         bg = p["BioguideId"]
-        if bg not in demo or bg not in vets:
-            raise Pending(f"{bg} ({p['Name']}) missing from demographics or veteran file; rerun step 1")
+        if bg not in demo or bg not in vets or bg not in jobs:
+            raise Pending(f"{bg} ({p['Name']}) missing from the demographics, veteran or occupation file; rerun step 1")
         rows.append([bg, p["Name"], GENDER[demo[bg]["Gender"]], vets[bg]["veteran"],
                      demo[bg]["MostRecentParty"],
-                     race[bg]["race"] if bg in race else "Not on House Historian lists"])
+                     race[bg]["race"] if bg in race else "Not on House Historian lists",
+                     jobs[bg]["occupation"]])
     return rows
 
 
@@ -192,6 +202,88 @@ def build_table3():
                          int(r.term[:4]), None if pd.isna(r.sles) else round(float(r.sles), 6), "State",
                          "Upper" if r.chamber == "upper" else "Lower"])
     rows.sort(key=lambda r: (r[0], r[3], r[5], r[6]))
+    return rows
+
+
+DISTRICTS = "replication/data/processed/district_measures.csv"
+DISTRICT_MEASURES = ["population", "land_sqmi", "density", "pct_urban", "median_income", "income_year",
+                     "pct_bachelors", "pct_white", "pct_black", "pct_hispanic"]
+
+
+def number(x):
+    """A CEL cell as a number; its '.', 'NA' and empty cells as None."""
+    try:
+        x = float(x)
+    except (TypeError, ValueError):
+        return None
+    return None if x != x else x
+
+
+def seat_in(terms, congress, chamber):
+    """(state, district) held in a Congress; the longest-held one if there were two. 0 = at large."""
+    start, end = datetime.date(1787 + 2 * congress, 1, 3), datetime.date(1789 + 2 * congress, 1, 3)
+    best = None
+    for t in terms:
+        if t["type"] != {"House": "rep", "Senate": "sen"}[chamber]:
+            continue
+        days = (min(end, datetime.date.fromisoformat(t["end"]))
+                - max(start, datetime.date.fromisoformat(t["start"]))).days
+        if days > 0 and (best is None or days > best[0]):
+            best = (days, t["state"], t.get("district"))
+    return best[1:] if best else (None, None)
+
+
+# CEL vote shares that contradict the election result (checked against CongressData's two-party margins): left blank
+VOTE_SHARE_WRONG = {("B000589", 112), ("C001047", 112)}   # Boehner (99) and Capito (56, her 2008 share)
+
+
+def build_table8():
+    """The circumstances of each Table 3 score (decided 2026-12-29); one row per Table 3 row.
+    majority_party, committee_chair, seniority (terms served, counting this one): Center for Effective
+        Lawmaking (CEL), federal and state files. subcommittee_chair and vote_share (percent of the vote
+        in the election that brought the member to this Congress; for senators, their last election):
+        CEL's federal files only.
+    district_*: U.S. House districts only, 93rd-117th Congress; see build_district_measures.py for
+        sources and for why some are blank. State and federal district come from the official term records."""
+    for path in (CEL_HOUSE, CEL_SENATE, CEL_STATES, SLES_MATCHES, DISTRICTS):
+        if not os.path.exists(path):
+            raise Pending(f"{path} missing; run replication/scripts/effectiveness/ and district/ scripts first")
+    import pandas as pd
+
+    people = {p["BioguideId"]: p["Name"] for p in load_person_level()}
+    terms = load_terms()
+    with open(DISTRICTS, newline="", encoding="utf-8") as f:
+        districts = {(int(d["congress"]), d["state"], int(d["district"])): d for d in csv.DictReader(f)}
+    rows = []
+    for path, chamber in ((CEL_HOUSE, "House"), (CEL_SENATE, "Senate")):
+        cel = pd.read_stata(path, convert_categoricals=False)
+        for r in cel[cel.bioguide_id.isin(people)].itertuples():
+            c = int(r.congress)
+            state, cd = seat_in(terms[r.bioguide_id], c, chamber)
+            d = districts.get((c, state, cd or 1), {}) if chamber == "House" else {}
+            d = {k: number(d.get(k)) for k in DISTRICT_MEASURES}
+            if d["population"] and d["land_sqmi"]:
+                d["density"] = round(d["population"] / d["land_sqmi"], 1)
+            rows.append([r.bioguide_id, people[r.bioguide_id], str(c), 1787 + 2 * c, "Federal", chamber, state,
+                         "" if chamber == "Senate" else ("At large" if cd == 0 else str(cd)),
+                         number(r.majority), number(r.chair), number(r.subchr), number(r.seniority),
+                         None if (r.bioguide_id, c) in VOTE_SHARE_WRONG else number(r.votepct)] + [d[k] for k in DISTRICT_MEASURES])
+
+    sles = pd.read_stata(CEL_STATES, convert_categoricals=False)
+    with open(SLES_MATCHES, newline="", encoding="utf-8") as f:
+        matches = [m for m in csv.DictReader(f) if m["status"] == "matched"]
+    for m in matches:
+        ids = [int(i) for i in m["sles_ids"].split(";")]
+        mine = sles[sles.sles_id.isin(ids) & sles.state.isin(m["state"].split(";"))
+                    & ~sles.term.isin(m.get("exclude_terms", "").split(";"))]  # as in Table 3
+        for r in mine.itertuples():
+            district = str(r.district).strip()
+            rows.append([m["bioguide_id"], people[m["bioguide_id"]], r.term.replace("_", "-"), int(r.term[:4]),
+                         "State", "Upper" if r.chamber == "upper" else "Lower", r.state,
+                         "" if district in (".", "NA", "nan") else district,
+                         number(r.in_majority), number(r.comm_chair), None, number(r.seniority), None]
+                        + [None] * len(DISTRICT_MEASURES))
+    rows.sort(key=lambda r: (r[0], r[3], r[4], r[5]))
     return rows
 
 
@@ -882,7 +974,7 @@ def build_table7():
 
 
 BUILDERS = {1: build_table1, 2: build_table2, 3: build_table3, 4: build_table4,
-            5: build_table5, 6: build_table6, 7: build_table7}
+            5: build_table5, 6: build_table6, 7: build_table7, 8: build_table8}
 
 
 # Windows-1252 punctuation that some sources deliver as C1 control characters.

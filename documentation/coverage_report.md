@@ -270,5 +270,5 @@ Known causes: CEL's LES starts with the 93rd Congress (1973) and has not scored 
 
 ## Demographics (Table 2)
 
-Veteran status: No 687, Yes 351, Not found 5. 'Not found' = no Congressional Directory or Biographical Directory biography in the editions used.
+Veteran status: No 691, Yes 347, Not found 5. 'Not found' = no Congressional Directory or Biographical Directory biography in the editions used.
 
