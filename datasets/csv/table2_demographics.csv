@@ -12,7 +12,7 @@ A000214,Douglas Applegate,Male,No,Democrat,Not on House Historian lists,Business
 A000215,Bill Archer,Male,Yes,Republican,Not on House Historian lists,Law; Business
 A000219,William L. Armstrong,Male,Yes,Republican,Not on House Historian lists,Business; Journalism
 A000221,John Ashbrook,Male,Yes,Republican,Not on House Historian lists,Law; Journalism
-A000226,Chester Atkins,Male,No,Democrat,Not on House Historian lists,None stated
+A000226,Chester Atkins,Male,No,Democrat,Not on House Historian lists,Other
 A000337,Les AuCoin,Male,Yes,Democrat,Not on House Historian lists,Journalism
 A000358,W. Akin,Male,Yes,Republican,Not on House Historian lists,Business; Education; Science/engineering
 A000361,Rodney Alexander,Male,Yes,Republican,Not on House Historian lists,Business
@@ -29,7 +29,7 @@ B000024,Robert Badham,Male,Yes,Republican,Not on House Historian lists,Business
 B000029,Skip Bafalis,Male,Yes,Republican,Not on House Historian lists,Business
 B000047,Wendell Bailey,Male,No,Republican,Not on House Historian lists,Business
 B000072,Richard Baker,Male,No,Republican,Not on House Historian lists,Business
-B000078,Bill Baker,Male,No,Republican,Not on House Historian lists,Business; Agriculture; Other
+B000078,Bill Baker,Male,Yes,Republican,Not on House Historian lists,Business; Agriculture; Other
 B000081,John Baldacci,Male,No,Democrat,Not on House Historian lists,Business
 B000083,Alvin Baldus,Male,Yes,Democrat,Not on House Historian lists,Business
 B000104,Cass Ballenger,Male,Yes,Republican,Not on House Historian lists,Business
@@ -57,7 +57,7 @@ B000518,Rod Blagojevich,Male,No,Democrat,Not on House Historian lists,Law
 B000574,Earl Blumenauer,Male,No,Democrat,Not on House Historian lists,Education; Other
 B000576,Peter Blute,Male,No,Republican,Not on House Historian lists,Business
 B000589,John Boehner,Male,No,Republican,Not on House Historian lists,Business
-B000600,Edward Boland,Male,No,Democrat,Not on House Historian lists,None stated
+B000600,Edward Boland,Male,Yes,Democrat,Not on House Historian lists,None stated
 B000615,William Boner,Male,No,Democrat,Not on House Historian lists,Law; Business; Education; Other
 B000619,David Bonior,Male,Yes,Democrat,Not on House Historian lists,None stated
 B000639,David Boren,Male,Yes,Democrat,Not on House Historian lists,Law
@@ -77,7 +77,7 @@ B000880,Jack Brooks,Male,Yes,Democrat,Not on House Historian lists,Law; Agricult
 B000890,William Broomfield,Male,Yes,Republican,Not on House Historian lists,Business
 B000897,Glen Browder,Male,No,Democrat,Not on House Historian lists,Business; Education
 B000911,Corrine Brown,Female,No,Democrat,Black,Business; Education
-B000918,George E. Brown Jr.,Male,No,Democrat,Not on House Historian lists,Business
+B000918,George E. Brown Jr.,Male,Yes,Democrat,Not on House Historian lists,Business
 B000919,Hank Brown,Male,Yes,Republican,Not on House Historian lists,Law; Business
 B000944,Sherrod Brown,Male,No,Democrat,Not on House Historian lists,Education
 B000971,Terry L. Bruce,Male,No,Democrat,Not on House Historian lists,Law
@@ -99,7 +99,7 @@ B001230,Tammy Baldwin,Female,No,Democrat,Not on House Historian lists,Law
 B001231,Shelley Berkley,Female,No,Democrat,Not on House Historian lists,Law; Business; Other
 B001232,Judy Biggert,Female,No,Republican,Not on House Historian lists,Law
 B001234,Joe Baca,Male,Yes,Democrat,Hispanic,Business
-B001235,Henry Brown,Male,No,Republican,Not on House Historian lists,Business
+B001235,Henry Brown,Male,Yes,Republican,Not on House Historian lists,Business
 B001238,Frank Ballance,Male,Yes,Democrat,Black,Law; Education
 B001239,Gresham Barrett,Male,Yes,Republican,Not on House Historian lists,Business
 B001243,Marsha Blackburn,Female,No,Republican,Not on House Historian lists,Business; Other
@@ -111,8 +111,8 @@ B001254,Dan Boren,Male,No,Democrat,Not on House Historian lists,Business; Educat
 B001256,Michele Bachmann,Female,No,Republican,Not on House Historian lists,Law
 B001257,Gus Bilirakis,Male,No,Republican,Not on House Historian lists,Education; Other
 B001261,John Barrasso,Male,No,Republican,Not on House Historian lists,Health
-B001263,John Boccieri,Male,Yes,Democrat,Not on House Historian lists,None stated
-B001268,Scott Brown,Male,Yes,Republican,Not on House Historian lists,None stated
+B001263,John Boccieri,Male,Yes,Democrat,Not on House Historian lists,Law enforcement/military
+B001268,Scott Brown,Male,Yes,Republican,Not on House Historian lists,Law
 B001270,Karen Bass,Female,No,Democrat,Black,Health; Other
 B001272,Rick Berg,Male,No,Republican,Not on House Historian lists,Business
 B001273,Diane Black,Female,No,Republican,Not on House Historian lists,Health; Other
@@ -153,21 +153,21 @@ C000191,Julia Carson,Female,No,Democrat,Black,Business; Labor/trades; Other
 C000243,Michael N. Castle,Male,No,Republican,Not on House Historian lists,Law
 C000261,John Cavanaugh,Male,Yes,Democrat,Not on House Historian lists,Law
 C000269,John Chafee,Male,Yes,Republican,Not on House Historian lists,Law
-C000293,Rod Chandler,Male,No,Republican,Not on House Historian lists,Business; Journalism
+C000293,Rod Chandler,Male,Yes,Republican,Not on House Historian lists,Business; Journalism
 C000321,Bill Chappell,Male,Yes,Democrat,Not on House Historian lists,Law
 C000322,Eugene Chappie,Male,Yes,Republican,Not on House Historian lists,Agriculture
 C000356,Lawton Chiles,Male,Yes,Democrat,Not on House Historian lists,Law; Business
 C000371,Shirley Chisholm,Female,No,Democrat,Black,Education; Other
-C000462,James McClure Clarke,Male,Yes,Democrat,Not on House Historian lists,Law; Education; Agriculture; Journalism; Other
+C000462,James McClure Clarke,Male,Yes,Democrat,Not on House Historian lists,Education; Agriculture; Journalism; Other
 C000512,James Cleveland,Male,Yes,Republican,Not on House Historian lists,Law; Business
 C000556,Howard Coble,Male,Yes,Republican,Not on House Historian lists,Law; Business
 C000618,E. Thomas Coleman,Male,No,Republican,Not on House Historian lists,Law
 C000621,Ronald D. Coleman,Male,Yes,Democrat,Not on House Historian lists,Law; Education; Other
 C000633,Barbara-Rose Collins,Female,No,Democrat,Black,None stated
-C000640,Mac Collins,Male,No,Republican,Not on House Historian lists,Business
+C000640,Mac Collins,Male,Yes,Republican,Not on House Historian lists,Business
 C000666,Barber Conable,Male,Yes,Republican,Not on House Historian lists,Law
 C000670,Gary Condit,Male,No,Democrat,Not on House Historian lists,None stated
-C000709,Silvio Conte,Male,No,Republican,Not on House Historian lists,Law; Labor/trades
+C000709,Silvio Conte,Male,Yes,Republican,Not on House Historian lists,Law; Labor/trades
 C000737,Wes Cooley,Male,Yes,Republican,Not on House Historian lists,Business; Agriculture
 C000807,Lawrence Coughlin,Male,Yes,Republican,Not on House Historian lists,Law; Business
 C000813,Paul Coverdell,Male,Yes,Republican,Not on House Historian lists,Business; Other
@@ -215,7 +215,7 @@ C001130,Jasmine Crockett,Female,No,Democrat,Black,Law
 C001134,Yadira Caraveo,Female,No,Democrat,Hispanic,Health; Labor/trades; Other
 C001136,Herb Conaway,Male,Yes,Democrat,Black,Other
 D000032,Byron Donalds,Male,No,Republican,Black,Business
-D000038,"W.C. ""Dan"" Daniel",Male,No,Democrat,Not on House Historian lists,Business
+D000038,"W.C. ""Dan"" Daniel",Male,Yes,Democrat,Not on House Historian lists,Business
 D000043,George Danielson,Male,Yes,Democrat,Not on House Historian lists,Law; Law enforcement/military
 D000044,William Dannemeyer,Male,Yes,Republican,Not on House Historian lists,Law
 D000046,Pat Danner,Female,No,Democrat,Not on House Historian lists,Business; Other
@@ -224,7 +224,7 @@ D000106,Jack Davis,Male,Yes,Republican,Not on House Historian lists,Business
 D000114,James Davis,Male,No,Democrat,Not on House Historian lists,Law
 D000131,Bob Davis,Male,No,Republican,Not on House Historian lists,Business
 D000168,Nathan Deal,Male,Yes,Republican,Not on House Historian lists,Law
-D000183,Joel Deckard,Male,No,Republican,Not on House Historian lists,Journalism
+D000183,Joel Deckard,Male,Yes,Republican,Not on House Historian lists,Journalism
 D000197,Diana DeGette,Female,No,Democrat,Not on House Historian lists,Law
 D000203,Kika de la Garza,Male,Yes,Democrat,Hispanic,Law
 D000210,Bill Delahunt,Male,Yes,Democrat,Not on House Historian lists,Law
@@ -256,7 +256,7 @@ D000600,Mario Diaz-Balart,Male,No,Republican,Hispanic,Business; Other
 D000604,Charlie Dent,Male,No,Republican,Not on House Historian lists,Business; Education
 D000605,Thelma Drake,Female,No,Republican,Not on House Historian lists,Business
 D000606,David Davis,Male,No,Republican,Not on House Historian lists,Business; Health
-D000609,Steve Driehaus,Male,No,Democrat,Not on House Historian lists,None stated
+D000609,Steve Driehaus,Male,No,Democrat,Not on House Historian lists,Other
 D000610,Ted Deutch,Male,No,Democrat,Not on House Historian lists,Law
 D000611,Charles Djou,Male,Not found,Republican,Asian or Pacific Islander,Not found
 D000612,Jeff Denham,Male,Yes,Republican,Not on House Historian lists,Business
@@ -283,7 +283,7 @@ E000233,Billy Lee Evans,Male,No,Democrat,Not on House Historian lists,Law
 E000236,Daniel J. Evans,Male,Yes,Republican,Not on House Historian lists,Business; Education; Science/engineering
 E000246,Chuck Edwards,Male,No,Republican,Not on House Historian lists,Business
 E000259,T. Cooper Evans,Male,Yes,Republican,Not on House Historian lists,Business; Agriculture; Science/engineering; Other
-E000282,Tom Ewing,Male,No,Republican,Not on House Historian lists,Law; Business; Agriculture
+E000282,Tom Ewing,Male,Yes,Republican,Not on House Historian lists,Law; Business; Agriculture
 E000285,Mike Enzi,Male,Yes,Republican,Not on House Historian lists,Business; Science/engineering
 E000288,Keith Ellison,Male,No,Democrat,Black,Law; Other
 E000293,Elizabeth Esty,Female,No,Democrat,Not on House Historian lists,Law; Education
@@ -312,7 +312,7 @@ F000261,Harold Ford Sr.,Male,No,Democrat,Black,Business
 F000268,Wendell Ford,Male,Yes,Democrat,Not on House Historian lists,Business; Other
 F000270,William D. Ford,Male,Yes,Democrat,Not on House Historian lists,Law
 F000286,Edwin B. Forsythe,Male,No,Republican,Not on House Historian lists,None stated
-F000319,L. H. Fountain,Male,No,Democrat,Not on House Historian lists,Law; Other
+F000319,L. H. Fountain,Male,Yes,Democrat,Not on House Historian lists,Law; Other
 F000332,Jon Fox,Male,Yes,Republican,Not on House Historian lists,Law; Other
 F000339,Barney Frank,Male,No,Democrat,Not on House Historian lists,Law; Education; Other
 F000349,Bob Franks,Male,No,Republican,Not on House Historian lists,None stated
@@ -320,8 +320,8 @@ F000372,Rodney Frelinghuysen,Male,Yes,Republican,Not on House Historian lists,Ot
 F000380,Bill Frenzel,Male,Yes,Republican,Not on House Historian lists,Business
 F000387,Dan Frisa,Male,No,Republican,Not on House Historian lists,Business
 F000430,Don Fuqua,Male,Yes,Democrat,Not on House Historian lists,Agriculture
-F000438,Sheila Frahm,Female,No,Republican,Not on House Historian lists,None stated
-F000441,Ernie Fletcher,Male,No,Republican,Not on House Historian lists,Health
+F000438,Sheila Frahm,Female,No,Republican,Not on House Historian lists,Other
+F000441,Ernie Fletcher,Male,Yes,Republican,Not on House Historian lists,Health
 F000442,Peter Fitzgerald,Male,No,Republican,Not on House Historian lists,Law
 F000445,J. Randy Forbes,Male,No,Republican,Not on House Historian lists,Law
 F000446,Randy Feenstra,Male,No,Republican,Not on House Historian lists,Business; Education; Other
@@ -331,7 +331,7 @@ F000450,Virginia Foxx,Female,No,Republican,Not on House Historian lists,Educatio
 F000453,Mary Fallin,Female,No,Republican,Not on House Historian lists,Business
 F000462,Lois Frankel,Female,No,Democrat,Not on House Historian lists,Law
 F000463,Deb Fischer,Female,No,Republican,Not on House Historian lists,Agriculture
-F000464,John Faso,Male,No,Republican,Not on House Historian lists,Law
+F000464,John Faso,Male,No,Republican,Not on House Historian lists,Law; Other
 F000467,Abby Finkenauer,Female,No,Democrat,Not on House Historian lists,Other
 F000469,Russ Fulcher,Male,No,Republican,Not on House Historian lists,Business; Labor/trades
 F000470,Michelle Fischbach,Female,No,Republican,Not on House Historian lists,None stated
@@ -345,7 +345,7 @@ F000483,Laura Friedman,Female,No,Democrat,Not on House Historian lists,Business;
 F000484,Randy Fine,Male,No,Republican,Not on House Historian lists,Business
 G000025,Dean A. Gallo,Male,No,Republican,Not on House Historian lists,Business
 G000047,Robert Garcia,Male,Yes,Democrat,Hispanic,Science/engineering
-G000105,Joseph M. Gaydos,Male,No,Democrat,Not on House Historian lists,Law
+G000105,Joseph M. Gaydos,Male,Yes,Democrat,Not on House Historian lists,Law
 G000120,Sam Gejdenson,Male,No,Democrat,Not on House Historian lists,Business; Agriculture
 G000121,George Gekas,Male,Yes,Republican,Not on House Historian lists,Law
 G000152,Jim Gibbons,Male,Yes,Republican,Not on House Historian lists,Law; Science/engineering; Other
@@ -394,7 +394,7 @@ G000585,Jimmy Gomez,Male,No,Democrat,Hispanic,Other
 G000586,"Jesus ""Chuy"" Garcia",Male,No,Democrat,Hispanic,Other
 G000587,Sylvia Garcia,Female,No,Democrat,Hispanic,Law; Other
 G000589,Lance Gooden,Male,No,Republican,Not on House Historian lists,Business
-G000590,Mark Green,Male,Yes,Republican,Not on House Historian lists,Business; Health
+G000590,Mark Green,Male,Yes,Republican,Not on House Historian lists,Business; Health; Law enforcement/military
 G000592,Jared Golden,Male,Yes,Democrat,Not on House Historian lists,Other
 G000597,Andrew Garbarino,Male,No,Republican,Not on House Historian lists,Law; Business
 G000601,Craig Goldman,Male,No,Republican,Not on House Historian lists,Business; Other
@@ -406,7 +406,7 @@ H000067,Ralph Hall,Male,Yes,Republican,Not on House Historian lists,Law; Busines
 H000074,Tony Hall,Male,No,Democrat,Not on House Historian lists,Business; Other
 H000144,Kent Hance,Male,No,Democrat,Not on House Historian lists,Law; Education
 H000172,James V. Hansen,Male,Yes,Republican,Not on House Historian lists,Business
-H000302,Thomas F. Hartnett,Male,No,Republican,Not on House Historian lists,Business
+H000302,Thomas F. Hartnett,Male,Yes,Republican,Not on House Historian lists,Business
 H000323,Dennis Hastert,Male,No,Republican,Not on House Historian lists,Business; Education
 H000329,Doc Hastings,Male,Yes,Republican,Not on House Historian lists,Business
 H000340,Charles Hatcher,Male,Yes,Democrat,Not on House Historian lists,Law
@@ -425,7 +425,7 @@ H000652,Peter Hoagland,Male,Yes,Democrat,Not on House Historian lists,Law
 H000666,David Hobson,Male,Yes,Republican,Not on House Historian lists,Law; Business
 H000670,George Hochbrueckner,Male,Yes,Democrat,Not on House Historian lists,Science/engineering
 H000722,Harold C. Hollenbeck,Male,No,Republican,Not on House Historian lists,Law
-H000725,Fritz Hollings,Male,No,Democrat,Not on House Historian lists,Law
+H000725,Fritz Hollings,Male,Yes,Democrat,Not on House Historian lists,Law
 H000762,Darlene Hooley,Female,No,Democrat,Not on House Historian lists,Education
 H000776,Larry Hopkins,Male,Yes,Republican,Not on House Historian lists,Business
 H000874,Steny Hoyer,Male,No,Democrat,Not on House Historian lists,Law
@@ -475,7 +475,7 @@ I000026,Jay Inslee,Male,No,Democrat,Not on House Historian lists,Law
 I000047,Ernest Istook,Male,No,Republican,Not on House Historian lists,Law; Journalism
 I000055,Johnny Isakson,Male,No,Republican,Not on House Historian lists,Business
 J000020,Chris Jacobs,Male,No,Republican,Not on House Historian lists,Business
-J000033,Andrew Jacobs Jr.,Male,Yes,Democrat,Not on House Historian lists,Law
+J000033,Andrew Jacobs Jr.,Male,Yes,Democrat,Not on House Historian lists,Law; Law enforcement/military
 J000070,William J. Jefferson,Male,Yes,Democrat,Black,Law; Other
 J000072,Jim Jeffords,Male,Yes,Independent,Not on House Historian lists,Law
 J000082,Bill Jenkins,Male,Yes,Republican,Not on House Historian lists,Law; Agriculture
@@ -486,7 +486,7 @@ J000120,Don Johnson Jr.,Male,Yes,Democrat,Not on House Historian lists,Law
 J000126,Eddie Bernice Johnson,Female,No,Democrat,Black,Business; Health
 J000135,Harold Johnson,Male,No,Democrat,Not on House Historian lists,Business; Labor/trades
 J000163,Nancy Johnson,Female,No,Republican,Not on House Historian lists,Education
-J000174,Sam Johnson,Male,Yes,Republican,Not on House Historian lists,Business
+J000174,Sam Johnson,Male,Yes,Republican,Not on House Historian lists,Business; Law enforcement/military
 J000177,Tim Johnson,Male,No,Democrat,Not on House Historian lists,Law
 J000187,Harry Johnston,Male,Yes,Democrat,Not on House Historian lists,Law
 J000189,J. Bennett Johnston,Male,Yes,Democrat,Not on House Historian lists,Law
@@ -542,11 +542,11 @@ K000402,Tim Kennedy,Male,No,Democrat,Not on House Historian lists,Health
 K000403,Mike Kennedy,Male,No,Republican,Not on House Historian lists,Law; Health
 L000020,Robert J. Lagomarsino,Male,Yes,Republican,Not on House Historian lists,Law
 L000045,H. Martin Lancaster,Male,Yes,Democrat,Not on House Historian lists,Law
-L000116,Delbert Latta,Male,No,Republican,Not on House Historian lists,Law
+L000116,Delbert Latta,Male,Yes,Republican,Not on House Historian lists,Law
 L000167,Buddy Leach,Male,Yes,Democrat,Not on House Historian lists,Law
 L000187,Raymond Lederer,Male,No,Democrat,Not on House Historian lists,Law enforcement/military; Science/engineering; Other
 L000192,Gary A. Lee,Male,Yes,Republican,Not on House Historian lists,Business; Education
-L000225,Richard H. Lehman,Male,No,Democrat,Not on House Historian lists,Other
+L000225,Richard H. Lehman,Male,Yes,Democrat,Not on House Historian lists,Other
 L000237,Mickey Leland,Male,No,Democrat,Black,Business
 L000243,Norman F. Lent,Male,Yes,Republican-Conservative,Not on House Historian lists,Law
 L000263,Sander Levin,Male,No,Democrat,Not on House Historian lists,Law
@@ -558,7 +558,7 @@ L000295,Tom Lewis,Male,Yes,Republican,Not on House Historian lists,Business
 L000304,Joe Lieberman,Male,No,Independent,Not on House Historian lists,Law; Other
 L000321,John Linder,Male,Yes,Republican,Not on House Historian lists,Business; Health
 L000491,Frank D. Lucas,Male,No,Republican,Not on House Historian lists,Agriculture
-L000509,"Donald E. ""Buz"" Lukens",Male,Yes,Republican,Not on House Historian lists,None stated
+L000509,"Donald E. ""Buz"" Lukens",Male,Yes,Republican,Not on House Historian lists,Other
 L000521,William Luther,Male,No,Democrat,Not on House Historian lists,Law
 L000550,Mary Landrieu,Female,No,Democrat,Not on House Historian lists,Business
 L000551,Barbara Lee,Female,No,Democrat,Black,Other
@@ -581,7 +581,7 @@ L000583,Barry Loudermilk,Male,Yes,Republican,Not on House Historian lists,Busine
 L000585,Darin LaHood,Male,No,Republican,Not on House Historian lists,Law; Education
 L000586,Al Lawson,Male,No,Democrat,Black,Business
 L000589,Debbie Lesko,Female,No,Republican,Not on House Historian lists,Business
-L000599,Mike Lawler,Male,No,Republican,Not on House Historian lists,Business
+L000599,Mike Lawler,Male,No,Republican,Not on House Historian lists,Business; Other
 L000602,Summer Lee,Female,No,Democrat,Black,Other
 L000606,George Latimer,Male,No,Democrat,Not on House Historian lists,Business
 M000023,Buddy MacKay,Male,Yes,Democrat,Not on House Historian lists,Law
@@ -593,7 +593,7 @@ M000174,David Martin,Male,Yes,Republican,Not on House Historian lists,Law
 M000194,Nancy Mace,Female,No,Republican,Not on House Historian lists,Business
 M000195,Lynn M. Martin,Female,No,Republican,Not on House Historian lists,Education
 M000206,Matthew G. Martinez,Male,Yes,Republican,Hispanic,Business
-M000241,Charles Mathias,Male,No,Republican,Not on House Historian lists,Law
+M000241,Charles Mathias,Male,Yes,Republican,Not on House Historian lists,Law
 M000250,Spark Matsunaga,Male,Yes,Democrat,Asian or Pacific Islander,Law; Other
 M000260,Jim Mattox,Male,No,Democrat,Not on House Historian lists,Law
 M000291,Romano Mazzoli,Male,Yes,Democrat,Not on House Historian lists,Law; Education
@@ -661,7 +661,7 @@ M001158,Kenny Marchant,Male,No,Republican,Not on House Historian lists,Business
 M001159,Cathy McMorris Rodgers,Female,No,Republican,Not on House Historian lists,Business
 M001160,Gwen Moore,Female,No,Democrat,Black,Other
 M001161,Charlie Melancon,Male,No,Democrat,Not on House Historian lists,Business
-M001165,Kevin McCarthy,Male,No,Republican,Not on House Historian lists,None stated
+M001165,Kevin McCarthy,Male,No,Republican,Not on House Historian lists,Other
 M001166,Jerry McNerney,Male,No,Democrat,Not on House Historian lists,Business; Science/engineering
 M001167,Harry Mitchell,Male,No,Democrat,Not on House Historian lists,Education
 M001169,Chris Murphy,Male,No,Democrat,Not on House Historian lists,Law
@@ -710,7 +710,7 @@ N000171,Sam Nunn,Male,Yes,Democrat,Not on House Historian lists,Law; Agriculture
 N000179,Grace Napolitano,Female,No,Democrat,Hispanic,Business
 N000184,Kristi Noem,Female,No,Republican,Not on House Historian lists,Agriculture
 N000186,Alan Nunnelee,Male,No,Republican,Not on House Historian lists,None stated
-N000187,Gloria Negrete McLeod,Female,No,Democrat,Hispanic,None stated
+N000187,Gloria Negrete McLeod,Female,No,Democrat,Hispanic,Education
 N000188,Donald Norcross,Male,No,Democrat,Not on House Historian lists,Labor/trades
 N000189,Dan Newhouse,Male,No,Republican,Not on House Historian lists,Agriculture; Other
 N000190,Ralph Norman,Male,No,Republican,Not on House Historian lists,Business
@@ -726,7 +726,7 @@ O000159,Major Owens,Male,No,Democrat,Black,Education; Other
 O000163,Mike Oxley,Male,No,Republican,Not on House Historian lists,Law; Law enforcement/military
 O000166,Butch Otter,Male,Yes,Republican,Not on House Historian lists,Business
 O000167,Barack Obama,Male,No,Democrat,Black,Law; Education
-O000171,Tom O'Halleran,Male,Yes,Democrat,Not on House Historian lists,Business; Law enforcement/military
+O000171,Tom O'Halleran,Male,No,Democrat,Not on House Historian lists,Business; Law enforcement/military
 O000173,Ilhan Omar,Female,No,Democrat,Black,Education; Other
 O000176,Johnny Olszewski,Male,No,Democrat,Not on House Historian lists,Business; Education
 O000177,Bob Onder,Male,No,Republican,Not on House Historian lists,Business; Health
@@ -781,7 +781,7 @@ Q000013,Jimmy Quillen,Male,Yes,Republican,Not on House Historian lists,Business;
 R000012,Tom Railsback,Male,Yes,Republican,Not on House Historian lists,Law
 R000033,Jim Ramstad,Male,Yes,Republican,Not on House Historian lists,Law; Education; Other
 R000053,Charles Rangel,Male,Yes,Democrat,Black,Law
-R000067,William R. Ratchford,Male,No,Democrat,Not on House Historian lists,Law; Education
+R000067,William R. Ratchford,Male,Yes,Democrat,Not on House Historian lists,Law; Education
 R000072,Arthur Ravenel Jr.,Male,Yes,Republican,Not on House Historian lists,Business; Agriculture
 R000103,Matt Rosendale,Male,No,Republican,Not on House Historian lists,Business; Agriculture
 R000122,Jack Reed,Male,Yes,Democrat,Not on House Historian lists,Law; Education
@@ -805,7 +805,7 @@ R000486,Lucille Roybal-Allard,Female,No,Democrat,Hispanic,Business
 R000487,Ed Royce,Male,No,Republican,Not on House Historian lists,Business
 R000510,Harold L. Runnels,Male,Yes,Democrat,Not on House Historian lists,Business
 R000568,Ciro Rodriguez,Male,No,Democrat,Hispanic,Business; Education; Other
-R000569,Thomas Reynolds,Male,No,Republican,Not on House Historian lists,None stated
+R000569,Thomas Reynolds,Male,Yes,Republican,Not on House Historian lists,None stated
 R000571,Denny Rehberg,Male,No,Republican,Not on House Historian lists,Agriculture; Other
 R000572,Mike Rogers,Male,Yes,Republican,Not on House Historian lists,Business; Law enforcement/military
 R000573,Mike Ross,Male,No,Democrat,Not on House Historian lists,Business; Other
@@ -837,7 +837,7 @@ S000066,Bill Sarpalius,Male,No,Democrat,Not on House Historian lists,Education; 
 S000070,David E. Satterfield III,Male,Yes,Democrat,Not on House Historian lists,Law
 S000094,Thomas Sawyer,Male,No,Democrat,Not on House Historian lists,Education
 S000097,Jim Saxton,Male,Yes,Republican,Not on House Historian lists,Business; Education
-S000109,Daniel Schaefer,Male,No,Republican,Not on House Historian lists,Business
+S000109,Daniel Schaefer,Male,Yes,Republican,Not on House Historian lists,Business
 S000112,Bob Schaffer,Male,No,Republican,Not on House Historian lists,Other
 S000143,Bill Schuette,Male,No,Republican,Not on House Historian lists,Law; Other
 S000146,Richard Schulze,Male,Yes,Republican,Not on House Historian lists,Business
@@ -854,7 +854,7 @@ S000407,Gerald Sikorski,Male,No,Democrat,Not on House Historian lists,Law
 S000409,Mark Siljander,Male,No,Republican,Not on House Historian lists,Business
 S000423,Paul Simon,Male,Yes,Democrat,Not on House Historian lists,Education; Journalism; Law enforcement/military; Other
 S000429,Alan Simpson,Male,Yes,Republican,Not on House Historian lists,Law
-S000453,Norman Sisisky,Male,Yes,Democrat,Not on House Historian lists,None stated
+S000453,Norman Sisisky,Male,Yes,Democrat,Not on House Historian lists,Business
 S000462,David Skaggs,Male,Yes,Democrat,Not on House Historian lists,Law; Other
 S000463,Joe Skeen,Male,Yes,Republican,Not on House Historian lists,Agriculture; Science/engineering
 S000465,Ike Skelton,Male,No,Democrat,Not on House Historian lists,Law
@@ -867,7 +867,7 @@ S000583,Lamar Smith,Male,No,Republican,Not on House Historian lists,Law; Agricul
 S000586,Lawrence J. Smith,Male,No,Democrat,Not on House Historian lists,Law
 S000587,Linda Smith,Female,No,Republican,Not on House Historian lists,Business
 S000597,Nick Smith,Male,Yes,Republican,Not on House Historian lists,Other
-S000601,Peter P. Smith,Male,No,Republican,Not on House Historian lists,Law; Business; Education; Other
+S000601,Peter P. Smith,Male,No,Republican,Not on House Historian lists,Business; Education; Other
 S000607,"Robert F. ""Bob"" Smith",Male,No,Republican,Not on House Historian lists,Business; Agriculture
 S000662,Vincent Snowbarger,Male,No,Republican,Not on House Historian lists,Law; Education
 S000663,Olympia Snowe,Female,No,Republican,Not on House Historian lists,Business
@@ -891,10 +891,10 @@ S001045,Bart Stupak,Male,No,Democrat,Not on House Historian lists,Law; Law enfor
 S001142,Gordon Smith,Male,No,Republican,Not on House Historian lists,Law; Business
 S001144,Chris Shays,Male,No,Republican,Not on House Historian lists,Business; Education; Other
 S001145,Janice Schakowsky,Female,No,Democrat,Not on House Historian lists,Other
-S001147,Ronnie Shows,Male,No,Democrat,Not on House Historian lists,None stated
+S001147,Ronnie Shows,Male,No,Democrat,Not on House Historian lists,Education; Agriculture
 S001148,Mike Simpson,Male,No,Republican,Not on House Historian lists,Health
 S001150,Adam Schiff,Male,No,Democrat,Not on House Historian lists,Law
-S001151,Ed Schrock,Male,Yes,Republican,Not on House Historian lists,Business
+S001151,Ed Schrock,Male,Yes,Republican,Not on House Historian lists,Business; Law enforcement/military
 S001152,Rob Simmons,Male,Yes,Republican,Not on House Historian lists,Education; Law enforcement/military; Other
 S001153,Hilda Solis,Female,No,Democrat,Hispanic,Other
 S001155,John Sullivan,Male,No,Republican,Not on House Historian lists,Business
@@ -902,7 +902,7 @@ S001157,David Scott,Male,No,Democrat,Black,Business
 S001158,John Salazar,Male,Yes,Democrat,Hispanic,Business; Agriculture
 S001161,John Schwarz,Male,No,Republican,Not on House Historian lists,Law enforcement/military
 S001162,Allyson Schwartz,Female,No,Democrat,Not on House Historian lists,Other
-S001164,Jean Schmidt,Female,No,Republican,Not on House Historian lists,None stated
+S001164,Jean Schmidt,Female,No,Republican,Not on House Historian lists,Other
 S001165,Albio Sires,Male,No,Democrat,Hispanic,Business; Education
 S001167,Bill Sali,Male,No,Republican,Not on House Historian lists,Law; Agriculture; Other
 S001172,Adrian Smith,Male,No,Republican,Not on House Historian lists,Business; Education; Other
@@ -987,7 +987,7 @@ W000038,Alton Waldon,Male,Yes,Democrat,Black,Law
 W000092,Malcolm Wallop,Male,Yes,Republican,Not on House Historian lists,Business; Agriculture
 W000139,Mike Ward,Male,No,Democrat,Not on House Historian lists,Law; Business; Other
 W000177,Craig Washington,Male,No,Democrat,Black,None stated
-W000180,Harold Washington,Male,Yes,Democrat,Black,Law
+W000180,Harold Washington,Male,Yes,Democrat,Black,Law; Education
 W000187,Maxine Waters,Female,No,Democrat,Black,Education; Other
 W000194,Wes Watkins,Male,Yes,Republican,Not on House Historian lists,Business; Education; Other
 W000207,Melvin Watt,Male,No,Democrat,Black,Law
@@ -1001,7 +1001,7 @@ W000390,Richard C. White,Male,Yes,Democrat,Not on House Historian lists,Law
 W000413,Ed Whitfield,Male,Yes,Republican,Not on House Historian lists,Law; Business
 W000426,Robert Whittaker,Male,No,Republican,Not on House Historian lists,Health
 W000428,Jamie Whitten,Male,No,Democrat,Not on House Historian lists,Law; Education
-W000437,Roger Wicker,Male,Yes,Republican,Not on House Historian lists,Law
+W000437,Roger Wicker,Male,Yes,Republican,Not on House Historian lists,Law; Other
 W000520,Pat Williams,Male,Yes,Democrat,Not on House Historian lists,Education; Other
 W000570,Charlie Wilson,Male,Yes,Democrat,Not on House Historian lists,Business
 W000571,Charles H. Wilson,Male,Yes,Democrat,Not on House Historian lists,Business
@@ -1027,18 +1027,18 @@ W000808,Frederica Wilson,Female,No,Democrat,Black,Education; Other
 W000813,Jackie Walorski,Female,No,Republican,Not on House Historian lists,None stated
 W000814,Randy Weber,Male,No,Republican,Not on House Historian lists,Business
 W000820,Mimi Walters,Female,No,Republican,Not on House Historian lists,None stated
-W000821,Bruce Westerman,Male,Yes,Republican,Not on House Historian lists,Science/engineering
+W000821,Bruce Westerman,Male,No,Republican,Not on House Historian lists,Science/engineering
 W000822,Bonnie Watson Coleman,Female,No,Democrat,Black,Other
 W000825,Jennifer Wexton,Female,No,Democrat,Not on House Historian lists,Law
 W000832,Aisha Wahab,Female,Not found,Democrat,Not on House Historian lists,Not found
 Y000014,Gus Yatron,Male,No,Democrat,Not on House Historian lists,Business
-Y000031,C. Young,Male,No,Republican,Not on House Historian lists,None stated
+Y000031,C. Young,Male,Yes,Republican,Not on House Historian lists,None stated
 Y000033,Don Young,Male,Yes,Republican,Not on House Historian lists,Education
 Y000047,Milton Young,Male,No,Republican,Not on House Historian lists,Agriculture
 Y000051,Robert A. Young,Male,Yes,Democrat,Not on House Historian lists,Labor/trades
 Y000063,Kevin Yoder,Male,No,Republican,Not on House Historian lists,Law
 Y000066,David Young,Male,No,Republican,Not on House Historian lists,Other
-Z000001,Clement Zablocki,Male,No,Democrat,Not on House Historian lists,Education
+Z000001,Clement Zablocki,Male,Yes,Democrat,Not on House Historian lists,Education
 Z000008,Dick Zimmer,Male,No,Republican,Not on House Historian lists,Law
 Z000017,Lee Zeldin,Male,No,Republican,Not on House Historian lists,None stated
-Z000018,Ryan Zinke,Male,Yes,Republican,Not on House Historian lists,Business
+Z000018,Ryan Zinke,Male,Yes,Republican,Not on House Historian lists,Business; Law enforcement/military

@@ -12,7 +12,7 @@ A000214,Business,6,Business: engaged in real estate business (CDIR-1981-04-01)
 A000215,Law; Business,10,Law: attorney and businessman (CDIR-1981-04-01) | Business: attorney and businessman (CDIR-1981-04-01)
 A000219,Business; Journalism,5,"Business: banker (BIODIR-2005) | Journalism: president, Radio Station KOSI, Aurora, Colo (CDIR-1981-04-01)"
 A000221,Law; Journalism,2,Law: practicing attorney and publisher of the Johnstown Independent and three other weekly newspapers (CDIR-1981-04-01) | Journalism: practicing attorney and publisher of the Johnstown Independent and three other weekly newspapers (CDIR-1981-04-01)
-A000226,None stated,4,
+A000226,Other,4,"Other: reviewed: founder and codirector, Brandeis Institute for State and Local Government"
 A000337,Journalism,1,Journalism: worked as a newsman and public information director (BIODIR-2005)
 A000358,Business; Education; Science/engineering,13,"Business: engineer and businessman (CDIR-2001-12-07) | Education: taught International Marketing, undergraduate level (CDIR-2001-12-07) | Science/engineering: engineer and businessman (CDIR-2001-12-07)"
 A000361,Business,11,"Business: businessman, with a background in the insurance and construction industries (CDIR-2003-07-11)"
@@ -111,8 +111,8 @@ B001254,Business; Education; Other,6,"Business: vice-president, Robbins Energy C
 B001256,Law,5,Law: federal tax litigation attorney (CDIR-2007-08-09)
 B001257,Education; Other,12,"Education: taught government classes, St. Petersburg College (CDIR-2007-08-09) | Other: staffer, U.S. Representative Don Sundquist (CDIR-2024-04-25)"
 B001261,Health,12,"Health: President, National Association of Physician Broadcasters, 1988-89 (CDIR-2007-08-09)"
-B001263,None stated,1,
-B001268,None stated,1,
+B001263,Law enforcement/military,1,"Law enforcement/military: reviewed: lists ""United States Air Force"" as profession; C-130 pilot, 1994 on"
+B001268,Law,1,"Law: reviewed: JAG Corps officer, Army National Guard, 1979 on"
 B001270,Health; Other,7,"Health: physician assistant, Los Angeles County General Hospital (CDIR-2011-12-01) | Other: founded and served as Executive Director of the nonprofit organization Community Coalition, Los Angeles (CDIR-2011-12-01)"
 B001272,Business,1,"Business: cofounder, Goldmark Schlossman Commercial Real Estate Services, 1981- 2011 (CDIR-2011-12-01)"
 B001273,Health; Other,5,Health: nurse (CDIR-2011-12-01) | Other: nonprofit community organization fundraiser (CDIR-2011-12-01)
@@ -158,7 +158,7 @@ C000321,Law,3,"Law: Marion County prosecuting attorney, 1950-54 (CDIR-1983-03-31
 C000322,Agriculture,3,Agriculture: rancher (CDIR-1981-04-01)
 C000356,Law; Business,4,"Law: admitted to the Florida bar in 1955 and commenced practice in Lakeland (BIODIR-2005) | Business: businessman, banker, and industrial developer (BIODIR-2005)"
 C000371,Education; Other,2,"Education: nursery school teacher, 1946-1953 (BIODIR-2005) | Other: director, Hamilton-Madison Child Care Center, New York City, 1953-1959 (BIODIR-2005)"
-C000462,Law; Education; Agriculture; Journalism; Other,3,"Law: lawyer (CDIR-1983-03-31) | Education: Assistant to President Warren Wilson College, 1969-81 (CDIR-1983-03-31) | Agriculture: employee Farmer Federation Cooperative, 1939-42 and 1945-1959 (CDIR-1983-03-31) | Journalism: Associate Editor Asheville Citizen Times, 1960-69 (CDIR-1983-03-31) | Other: Assistant to President Warren Wilson College, 1969-81 (CDIR-1983-03-31)"
+C000462,Education; Agriculture; Journalism; Other,3,"Education: Assistant to President Warren Wilson College, 1969-81 (CDIR-1983-03-31) | Agriculture: employee Farmer Federation Cooperative, 1939-42 and 1945-1959 (CDIR-1983-03-31) | Journalism: Associate Editor Asheville Citizen Times, 1960-69 (CDIR-1983-03-31) | Other: Assistant to President Warren Wilson College, 1969-81 (CDIR-1983-03-31)"
 C000512,Law; Business,1,"Law: was admitted to the bar in 1948 and began the practice of law in Concord and New London, N.H., in January 1949 (BIODIR-2005) | Business: organizer, incorporator, officer, and director of New London Trust Co (BIODIR-2005)"
 C000556,Law; Business,22,"Law: attorney (CDIR-1985-04-05) | Business: field claim representative and superintendent, auto insurance, 1961-67 (CDIR-1985-04-05)"
 C000618,Law,6,Law: admitted to the Missouri Bar and commenced practice in 1969 (CDIR-1981-04-01)
@@ -256,7 +256,7 @@ D000600,Business; Other,19,"Business: President, Gordon Diaz-Balart and Partners
 D000604,Business; Education,8,"Business: sales representative, P.A. Peters, Inc (CDIR-2005-07-11) | Education: reviewed: development officer at Lehigh University"
 D000605,Business,4,Business: realtor (CDIR-2005-07-11)
 D000606,Business; Health,2,"Business: President and founder, Shared Health Services, Inc (CDIR-2007-08-09) | Health: respiratory therapist (CDIR-2007-08-09)"
-D000609,None stated,1,
+D000609,Other,1,"Other: reviewed: Peace Corps volunteer, 1988-90, listed as professional"
 D000610,Law,6,"Law: admitted to the Florida bar, 1991 (CDIR-2011-12-01)"
 D000611,Not found,0,
 D000612,Business,5,Business: business owner (CDIR-2011-12-01)
@@ -320,7 +320,7 @@ F000372,Other,21,"Other: Morris County state and federal aid coordinator and adm
 F000380,Business,6,"Business: ex-president, Minneapolis Terminal Warehouse Co (CDIR-1981-04-01)"
 F000387,Business,2,Business: owns a direct mail consulting business (CDIR-1995-05-05)
 F000430,Agriculture,3,Agriculture: engaged in operation of general farm and dairy (BIODIR-2005)
-F000438,None stated,1,
+F000438,Other,1,"Other: reviewed: appointed Kansas secretary of administration, 1995"
 F000441,Health,9,Health: physician (CDIR-1999-06-15)
 F000442,Law,10,Law: corporate attorney (CDIR-1999-06-15)
 F000445,Law,15,Law: Attorney (CDIR-2001-12-07)
@@ -331,7 +331,7 @@ F000450,Education; Agriculture,14,"Education: professor, Caldwell Community Coll
 F000453,Business,3,Business: hotel management (CDIR-2007-08-09)
 F000462,Law,8,Law: assistant public defender (CDIR-2024-04-25)
 F000463,Agriculture,8,Agriculture: rancher (CDIR-2014-02-18)
-F000464,Law,2,"Law: lawyer, private practice (CDIR-2018-07-27)"
+F000464,Law; Other,2,"Law: lawyer, private practice (CDIR-2018-07-27) | Other: reviewed: staff, U.S. House Committee on Government Operations, 1979-81"
 F000467,Other,1,"Other: legislative assistant in the Iowa House of Representatives for Representative Todd Taylor, 2012-13 (CDIR-2020-07-22)"
 F000469,Business; Labor/trades,4,Business: realtor (CDIR-2020-07-22) | Labor/trades: started at Micron Technology as a production-line worker and advanced to director of sales and marketing for the manufacturing division (he conducted business in all 50 states and worked on-site in 36 countries) (CDIR-2020-07-22)
 F000470,None stated,3,
@@ -394,7 +394,7 @@ G000585,Other,6,"Other: political representative, American Federation of State, 
 G000586,Other,2,"Other: reviewed: founder of Enlace Chicago, a nonprofit, 1999-2009"
 G000587,Law; Other,4,Law: lawyer (CDIR-2020-07-22) | Other: social worker (CDIR-2020-07-22)
 G000589,Business,4,Business: insurance (CDIR-2020-07-22)
-G000590,Business; Health,3,"Business: president, Emergency Services Network, a hospital staffing company, 2006-08 (CDIR-2020-07-22) | Health: flight surgeon, 160th Special Operations Aviation Regiment (tour of duty in the Afghanistan War and two tours of duty in the Iraq War) (CDIR-2020-07-22)"
+G000590,Business; Health; Law enforcement/military,3,"Business: president, Emergency Services Network, a hospital staffing company, 2006-08 (CDIR-2020-07-22) | Health: flight surgeon, 160th Special Operations Aviation Regiment (tour of duty in the Afghanistan War and two tours of duty in the Iraq War) (CDIR-2020-07-22) | Law enforcement/military: reviewed: infantry officer, U.S. Army, 1986-2006; retired as major"
 G000592,Other,4,"Other: staff, U.S. Senator Susan Collins of Maine, 2013 (CDIR-2020-07-22)"
 G000597,Law; Business,3,"Law: lawyer, private practice (CDIR-2022-10-26) | Business: business owner (CDIR-2022-10-26)"
 G000601,Business; Other,1,"Business: business owner (CDIR-2026-02-20) | Other: staff, presidential campaign of Senator John Sidney McCain III (CDIR-2026-02-20)"
@@ -475,7 +475,7 @@ I000026,Law,17,Law: attorney (CDIR-1993-06-25)
 I000047,Law; Journalism,15,"Law: attorney (CDIR-1993-06-25) | Journalism: reporter, WKY, KOMA, 1972-77 (CDIR-1993-06-25)"
 I000055,Business,20,Business: real estate executive (CDIR-1999-06-15)
 J000020,Business,2,"Business: founder and owner, Avalon Development real estate development company, 2002 (CDIR-2020-07-22)"
-J000033,Law,5,"Law: practicing lawyer 1958-65, 1973-74 (CDIR-1983-03-31)"
+J000033,Law; Law enforcement/military,5,"Law: practicing lawyer 1958-65, 1973-74 (CDIR-1983-03-31) | Law enforcement/military: reviewed: police officer, Marion County, 1954-58"
 J000070,Law; Other,17,"Law: admitted to the bar, New Orleans, LA, 1972 (CDIR-1993-06-25) | Other: legislative assistant to United States Senator J. Bennett Johnston of Louisiana, 1973-1975 (BIODIR-2005)"
 J000072,Law,19,"Law: admitted to the bar, 1962, and began practice in Rutland (CDIR-1981-04-01)"
 J000082,Law; Agriculture,13,"Law: admitted to the Rogersville bar, 1962 (CDIR-1997-06-04) | Agriculture: farmer (CDIR-1997-06-04)"
@@ -486,7 +486,7 @@ J000120,Law,2,Law: attorney (CDIR-1993-06-25)
 J000126,Business; Health,25,"Business: proprietor, Eddie Bernice Johnson and Associates consulting and airport concession management (CDIR-1993-06-25) | Health: chief psychiatric nurse and psychotherapist, Veterans Administration Hospital, Dallas, TX (CDIR-2020-07-22)"
 J000135,Business; Labor/trades,1,Business: supervisor of Pacific Fruit Express Co (BIODIR-2005) | Labor/trades: district chairman of Brotherhood of Railway Clerks (BIODIR-2005)
 J000163,Education,18,Education: teacher (BIODIR-2005)
-J000174,Business,23,"Business: opened homebuilding company, 1979 (CDIR-2001-12-07)"
+J000174,Business; Law enforcement/military,23,"Business: opened homebuilding company, 1979 (CDIR-2001-12-07) | Law enforcement/military: reviewed: served in the Air Force 29 years; retired as colonel, 1979"
 J000177,Law,21,"Law: began private law practice in Vermillion, 1975 (CDIR-1989-04-18)"
 J000187,Law,4,Law: attorney (CDIR-1989-04-18)
 J000189,Law,7,Law: attorney (CDIR-1981-04-01)
@@ -558,7 +558,7 @@ L000295,Business,5,"Business: corporate executive, Pratt & Whitney Aircraft, 195
 L000304,Law; Other,19,"Law: Connecticut's 21st Attorney General, 1983 (CDIR-1989-04-18) | Other: author (BIODIR-2005)"
 L000321,Business; Health,18,"Business: president, Linder Financial Corporation (CDIR-1997-06-04) | Health: former dentist (CDIR-1993-06-25)"
 L000491,Agriculture,26,Agriculture: rancher and farmer (CDIR-1995-05-05)
-L000509,None stated,2,
+L000509,Other,2,"Other: reviewed: minority counsel, House Rules Committee, 1961 (congressional staff)"
 L000521,Law,8,Law: admitted to the State bar in 1970 (CDIR-1995-05-05)
 L000550,Business,18,"Business: real estate broker, specializing in townhouse development (CDIR-1997-06-04)"
 L000551,Other,23,Other: congressional aide and public servant (CDIR-1999-06-15)
@@ -581,7 +581,7 @@ L000583,Business; Other,7,"Business: former small business owner, Innovative Net
 L000585,Law; Education,7,"Law: Assistant United States Attorney, 2001- 06 (CDIR-2016-02-12) | Education: adjunct professor, University of Nevada, 2001–05 (CDIR-2024-04-25)"
 L000586,Business,4,"Business: insurance executive, Northwestern Mutual (CDIR-2018-07-27)"
 L000589,Business,5,Business: business owner (CDIR-2024-04-25)
-L000599,Business,2,Business: business owner (CDIR-2024-04-25)
+L000599,Business; Other,2,"Business: business owner (CDIR-2024-04-25) | Other: reviewed: executive director, New York Republican State Committee"
 L000602,Other,2,Other: field manager (CDIR-2024-04-25)
 L000606,Business,1,Business: business executive (CDIR-2026-02-20)
 M000023,Law,3,Law: admitted to Florida Bar in 1961 and commenced practice in Daytona Beach (CDIR-1983-03-31)
@@ -661,7 +661,7 @@ M001158,Business,11,Business: real estate developer (CDIR-2005-07-11)
 M001159,Business,11,Business: family orchard business (CDIR-2018-07-27)
 M001160,Other,14,Other: Program and Planning Analyst for the State of Wisconsin Services (CDIR-2005-07-11)
 M001161,Business,5,Business: businessman (CDIR-2005-07-11)
-M001165,None stated,10,
+M001165,Other,10,"Other: reviewed: worked up to district director for a member of Congress, 1987-2002"
 M001166,Business; Science/engineering,10,Business: entrepreneur (CDIR-2007-08-09) | Science/engineering: wind engineer (CDIR-2007-08-09)
 M001167,Education,3,"Education: taught American government and economics, Tempe High School, 1964-92 (CDIR-2007-08-09)"
 M001169,Law,12,"Law: lawyer, private practice (CDIR-2014-02-18)"
@@ -710,7 +710,7 @@ N000171,Law; Agriculture,7,Law: attorney (CDIR-1981-04-01) | Agriculture: farmer
 N000179,Business,23,"Business: Transportation Coordinator, Ford Motor Company (CDIR-1999-06-15)"
 N000184,Agriculture,5,Agriculture: farmer (CDIR-2011-12-01)
 N000186,None stated,2,
-N000187,None stated,1,
+N000187,Education,1,Education: reviewed: instructional aide
 N000188,Labor/trades,7,"Labor/trades: electrician at IBEW Local 351, 1979-93 (CDIR-2016-02-12)"
 N000189,Agriculture; Other,7,"Agriculture: farmer (CDIR-2024-04-25) | Other: director, Washington State Department of Agriculture, 2009–13 (CDIR-2024-04-25)"
 N000190,Business,6,Business: real estate developer (CDIR-2018-07-27)
@@ -854,7 +854,7 @@ S000407,Law,5,Law: attorney (CDIR-1983-03-31)
 S000409,Business,3,Business: real estate broker (BIODIR-2005)
 S000423,Education; Journalism; Law enforcement/military; Other,7,"Education: taught at Sangamon State University, Springfield, Ill., 1972-73, and at John F. Kennedy Institute of Politics, Harvard University, 1973 (CDIR-1981-04-01) | Journalism: expanded newspaper business to chain of 14 weeklies, sold in 1966 to devote full time to writing and public service (CDIR-1981-04-01) | Law enforcement/military: U.S. Army Counter Intelligence Corps, 1951-53, assigned as a special agent in Europe along the Iron Curtain (CDIR-1981-04-01) | Other: author (BIODIR-2005)"
 S000429,Law,7,Law: lawyer (CDIR-1981-04-01)
-S000453,None stated,7,
+S000453,Business,7,"Business: reviewed: former owner and president, Pepsi-Cola Bottling Co. of Petersburg"
 S000462,Law; Other,6,"Law: attorney (CDIR-1987-04-15) | Other: aide to former Congressman Timothy Wirth, 1975-77 (CDIR-1987-04-15)"
 S000463,Agriculture; Science/engineering,13,"Agriculture: soil and water engineer, Zuni and Ramah Navajo Indians, 1951, returning to the family sheep ranching operation in Lincoln County, N. Mex., which was purchased from his grandmother (CDIR-1981-04-01) | Science/engineering: soil and water engineer, Zuni and Ramah Navajo Indians, 1951, returning to the family sheep ranching operation in Lincoln County, N. Mex., which was purchased from his grandmother (CDIR-1981-04-01)"
 S000465,Law,23,Law: lawyer (CDIR-1981-04-01)
@@ -867,7 +867,7 @@ S000583,Law; Agriculture; Journalism,24,"Law: admitted to the State Bar of Texas
 S000586,Law,4,"Law: admitted to the New York bar, 1964 and commenced practice in New York City (BIODIR-2005)"
 S000587,Business,3,Business: reviewed: manager of seven tax preparation offices
 S000597,Other,13,"Other: assistant deputy administrator and director of energy, United States Department of Agriculture, 1972-1974 (BIODIR-2005)"
-S000601,Law; Business; Education; Other,2,"Law: law clerk to E. Barrett Prettyman, late Chief Judge U.S. Court of Appeals for D.C. Circuit, 1953-54 (CDIR-1989-04-18) | Business: president, Hunger Mountain Associates, 1980-82 (CDIR-1989-04-18) | Education: educator (CDIR-1989-04-18) | Other: director, Office of External Programs, Vermont State Colleges, 1975-76 (CDIR-1989-04-18)"
+S000601,Business; Education; Other,2,"Business: president, Hunger Mountain Associates, 1980-82 (CDIR-1989-04-18) | Education: educator (CDIR-1989-04-18) | Other: director, Office of External Programs, Vermont State Colleges, 1975-76 (CDIR-1989-04-18)"
 S000607,Business; Agriculture,6,Business: rancher and businessman (CDIR-1997-06-04) | Agriculture: rancher-owner (CDIR-1983-03-31)
 S000662,Law; Education,2,"Law: attorney, admitted to Kansas bar in 1977 (CDIR-1997-06-04) | Education: instructor, MidAmerica Nazarene College, 1973-1977 (BIODIR-2005)"
 S000663,Business,24,Business: businesswoman (CDIR-1981-04-01)
@@ -891,10 +891,10 @@ S001045,Law; Law enforcement/military,18,"Law: attorney (CDIR-1993-06-25) | Law 
 S001142,Law; Business,15,"Law: served as law clerk to Justice H. Vernon Payne of the New Mexico Supreme Court and practiced law in Arizona (CDIR-1997-06-04) | Business: president/owner of Smith Frozen Foods, Inc. since 1981 (CDIR-1997-06-04)"
 S001144,Business; Education; Other,18,"Business: business consultant (CDIR-1989-04-18) | Education: college instructor (CDIR-1989-04-18) | Other: executive aide, Trumbull First Selectman, 1971-72 (CDIR-1989-04-18)"
 S001145,Other,24,"Other: executive director, Illinois State Council of Senior Citizens, 1985-90 (CDIR-1999-06-15)"
-S001147,None stated,5,
+S001147,Education; Agriculture,5,"Education: reviewed: ""teacher, coach, elected official, and farmer"" | Agriculture: reviewed: ""teacher, coach, elected official, and farmer"""
 S001148,Health,24,"Health: dentist, private practice (CDIR-1999-06-15)"
 S001150,Law,21,Law: Attorney (CDIR-2001-12-07)
-S001151,Business,7,Business: investment broker (CDIR-2001-12-07)
+S001151,Business; Law enforcement/military,7,"Business: investment broker (CDIR-2001-12-07) | Law enforcement/military: reviewed: U.S. Navy, 1964-88; retired as captain"
 S001152,Education; Law enforcement/military; Other,9,"Education: professor (BIODIR-2005) | Law enforcement/military: CIA, 1969-79 (CDIR-2001-12-07) | Other: staff of Senator John H. Chafee (R- RI), 1979-81 (CDIR-2001-12-07)"
 S001153,Other,11,"Other: management analyst, U.S. Office of Management and Budget (CDIR-2001-12-07)"
 S001155,Business,12,"Business: Real Estate, McGraw, Davison, Stewart (CDIR-2005-07-11)"
@@ -902,7 +902,7 @@ S001157,Business,18,Business: businessman (CDIR-2003-07-11)
 S001158,Business; Agriculture,5,Business: business owner (CDIR-2005-07-11) | Agriculture: farmer (CDIR-2005-07-11)
 S001161,Law enforcement/military,2,"Law enforcement/military: served in the Central Intelligence Agency, 1968-1970 (CDIR-2005-07-11)"
 S001162,Other,7,"Other: executive director of the Elizabeth BlackwellCenter, 1977-1988 (CDIR-2005-07-11)"
-S001164,None stated,4,
+S001164,Other,4,"Other: reviewed: president, Right to Life of Greater Cincinnati, 2004-05, listed as professional"
 S001165,Business; Education,10,"Business: businessman, teacher (CDIR-2007-08-09) | Education: businessman, teacher (CDIR-2007-08-09)"
 S001167,Law; Agriculture; Other,2,"Law: attorney, professional musician, a farmer and a Caterpillar machinery salesman (CDIR-2007-08-09) | Agriculture: attorney, professional musician, a farmer and a Caterpillar machinery salesman (CDIR-2007-08-09) | Other: attorney, professional musician, a farmer and a Caterpillar machinery salesman (CDIR-2007-08-09)"
 S001172,Business; Education; Other,12,"Business: business owner (CDIR-2007-08-09) | Education: teacher (CDIR-2007-08-09) | Other: research assistant, University of Nebraska Foundation, 1992–93 (CDIR-2024-04-25)"
@@ -987,7 +987,7 @@ W000038,Law,1,"Law: counsel, Office of Mental Retardation and Developmental Disa
 W000092,Business; Agriculture,6,Business: rancher and businessman (CDIR-1981-04-01) | Agriculture: rancher and businessman (CDIR-1981-04-01)
 W000139,Law; Business; Other,2,"Law: special assistant to County Judge/Executive, Jefferson County, KY, 1985-89 (CDIR-1995-05-05) | Business: general manager, The Batchelder Co./P&C Media, 1990-1994 (CDIR-1995-05-05) | Other: special assistant to County Judge/Executive, Jefferson County, KY, 1985-89 (CDIR-1995-05-05)"
 W000177,None stated,2,
-W000180,Law,3,"Law: admitted to the Illinois Bar, 1953, and commenced practice in Chicago (CDIR-1981-04-01)"
+W000180,Law; Education,3,"Law: admitted to the Illinois Bar, 1953, and commenced practice in Chicago (CDIR-1981-04-01) | Education: reviewed: former lecturer in urban politics, Roosevelt University"
 W000187,Education; Other,27,"Education: teacher (CDIR-2024-04-25) | Other: chief deputy, staff of Los Angeles city councilman David S. Cunningham, Jr., 1973 (CDIR-2024-04-25)"
 W000194,Business; Education; Other,11,"Business: engaged in residential construction business starting in 1968 (CDIR-1981-04-01) | Education: assistant director of admis-sions, Oklahoma State University, 1963-66 (CDIR-1981-04-01) | Other: executive director, Kiamichi Economic Development District of Oklahoma, 1966-68 (CDIR-1981-04-01)"
 W000207,Law,19,Law: attorney (CDIR-1993-06-25)
@@ -1001,7 +1001,7 @@ W000390,Law,2,Law: engaged in the practice of law since 1949 (CDIR-1981-04-01)
 W000413,Law; Business,20,"Law: attorney, private practice, 1970-79 (CDIR-1995-05-05) | Business: vice president, CSX Corp., 1979-1990 (CDIR-1995-05-05)"
 W000426,Health,5,Health: optometrist (CDIR-1981-04-01)
 W000428,Law; Education,7,"Law: attended both literary and law departments of the University of Mississippi and has since practiced law at Charleston, Miss (CDIR-1981-04-01) | Education: served 1 year as school principal (CDIR-1981-04-01)"
-W000437,Law,26,Law: attorney-at-law (CDIR-1995-05-05)
+W000437,Law; Other,26,"Law: attorney-at-law (CDIR-1995-05-05) | Other: reviewed: staffer, U.S. House Rules Committee, 1980-82"
 W000520,Education; Other,8,"Education: educator (CDIR-1981-04-01) | Other: executive director, Hubert Humphrey Presidential campaign, Montana, 1968 (CDIR-1981-04-01)"
 W000570,Business,7,Business: engaged in the lumber business (BIODIR-2005)
 W000571,Business,1,"Business: employee of a bank, 1935-1942 (BIODIR-2005)"
@@ -1041,4 +1041,4 @@ Y000066,Other,3,"Other: legislative aide, U.S. Senator Hank Brown, 1993 (CDIR-20
 Z000001,Education,3,Education: taught high school in Milwaukee (CDIR-1981-04-01)
 Z000008,Law,3,"Law: general attorney, Johnson & Johnson, New Brunswick, NJ, 1975-90 (CDIR-1993-06-25)"
 Z000017,None stated,5,
-Z000018,Business,3,Business: business executive (CDIR-2024-04-25)
+Z000018,Business; Law enforcement/military,3,"Business: business executive (CDIR-2024-04-25) | Law enforcement/military: reviewed: U.S. Navy SEAL officer, 1986-2008; retired as commander"

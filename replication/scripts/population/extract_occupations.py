@@ -39,12 +39,6 @@ OUT = "replication/data/processed/occupations_by_bioguide.csv"
 BIODIR = "BIODIR-2005"
 REVIEW = "replication/data/reference/occupation_review.csv"
 
-# Where a biography stops: the office listing, the district description of the 1979-1995 editions, or
-# (when two biographies ran together in the scan) the next district heading.
-LISTING = re.compile(r"Office Listings|Congressional Office\b|https?://|\bChief of Staff\s?[.\u2014-]\s?[.\u2014-]|"
-                     r"Administrative Assistant\s?[.\u2014-]\s?[.\u2014-]|Legislative Director\s?[.\u2014-]\s?[.\u2014-]|"
-                     r"\b(?:FIRST|SECOND|THIRD|[A-Z]+(?:TH|ST|ND|RD)|AT LARGE)\s+(?:CONGRESSIONAL\s+)?DISTRICT\b|"
-                     r"\bPopulation \((?:19|20)\d\d\)|\bZIP Codes?\b|\bCount(?:y|ies):\s")
 TO_CONGRESS = re.compile(r"^(?:was |subsequently )?(?:elected|appointed)\b[^;]*\b(?:Congress|United States (?:Senate|House))", re.I)
 NEVER_ELECTED = re.compile(r"unsuccessful|was not|candidate|nominat", re.I)
 # Labels that open a run of clauses about something other than work, until the next label.
@@ -165,9 +159,7 @@ def join_hyphens(text):
 def clauses(bio, entry=9999, chronological=False):
     """The clauses about the person's own work before Congress."""
     text = re.sub(r"\[\[?Page[^\]]*\]\]?|\b\d+ (Biographical )?Congressional Directory [A-Z ]{4,}|\b[A-Z ]{4,} Biographical(?: \d+)?\b", " ", bio)
-    cut = LISTING.search(text, 60)
-    text = text.replace("\u2019", "'")
-    text = join_hyphens(text[:cut.start()] if cut else text)
+    text = join_hyphens(text[:ev.end_of_bio(text)].replace("\u2019", "'"))
     m = re.search(r";", text)
     text = text[m.start() + 1:] if m else text   # the heading and birthplace
     skipping = False

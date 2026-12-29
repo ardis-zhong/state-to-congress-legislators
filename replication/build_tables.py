@@ -233,8 +233,9 @@ def seat_in(terms, congress, chamber):
     return best[1:] if best else (None, None)
 
 
-# CEL vote shares that contradict the election result (checked against CongressData's two-party margins): left blank
-VOTE_SHARE_WRONG = {("B000589", 112), ("C001047", 112)}   # Boehner (99) and Capito (56, her 2008 share)
+# CEL vote shares that contradict the election result: left blank. Boehner 99 (two-party margin implies 68),
+# Capito 56 and Cubin 55 (each repeats an earlier election; Cubin won 48.3 percent in 2006)
+VOTE_SHARE_WRONG = {("B000589", 112), ("C001047", 112), ("C000962", 110)}
 
 
 def build_table8():

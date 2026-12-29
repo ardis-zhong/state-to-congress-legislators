@@ -14,7 +14,7 @@ METHOD -- keyword rules only, no model in the loop:
      Town" heading, cut into state sections, and matched to the member who,
      per the official congress-legislators term records, served that state
      in that Congress and has that last name (first name / Jr. as tiebreaks).
-  2. Cut each biography into clauses at ";" and look for military service:
+  2. Stop at the end of the person's own biography (end_of_bio), then cut it into clauses at ";" and look for military service:
      a service branch (Army, Navy, Marine Corps, Air Force, Coast Guard,
      National Guard, Reserve) next to a service word (served, enlisted,
      rank, discharged, ...), a war plus "served", "military service", or
@@ -24,12 +24,14 @@ METHOD -- keyword rules only, no model in the loop:
      removed first.
   3. A person is a veteran if any of their biographies, in any edition,
      has a matching clause; that clause is kept as evidence.
-  4. Members with no Directory biography in any edition (their service since
-     1979 ended before the 1981 edition, or they never submitted one) are
-     looked up in the 2005 Biographical Directory of the United States Congress
+  4. Members whose Directory biographies name no service, and those with no
+     Directory biography (their service since 1979 ended before the 1981
+     edition, or they never submitted one), are looked up in the 2005
+     Biographical Directory of the United States Congress
      (fetch_biographical_directory.py; matched on last name, state, birth year
      and first name), with extra rules for its bare "United States Army,
-     1944-1945" style. Added 2026-10-14 at Ardis's request.
+     1944-1945" style. Added 2026-10-14; widened from "no
+     biography" to "no service named" on 2026-12-29.
   5. A Yes supported only by text editions while every ID-tagged biography is
      silent is flagged for review; the decision for each flagged case is
      recorded in replication/data/reference/veteran_review.csv and applied here.
@@ -122,6 +124,28 @@ DIRECTORY_2005_EXTRA = [
     re.compile(r"^\s*(the )?[A-Z][a-z]+( [A-Z][a-z]+)? (Army |Air )?National Guard\b"),
     re.compile(r"\bserved in the Armed Forces\b|\(AUS\)|\bUSAR\b|\bArmy of the United States\b", re.I),
 ]
+
+
+# Where a biography stops: the office listing, the district description of the 1979-1995 editions, or
+# (when two biographies ran together in the scan) the next district heading.
+LISTING = re.compile(r"Office Listings|Congressional Office\b|https?://|\bChief of Staff\s?[.\u2014-]\s?[.\u2014-]|"
+                     r"Administrative Assistant\s?[.\u2014-]\s?[.\u2014-]|Legislative Director\s?[.\u2014-]\s?[.\u2014-]|"
+                     r"\b(?:FIRST|SECOND|THIRD|[A-Z]+(?:TH|ST|ND|RD)|AT LARGE)\s+(?:CONGRESSIONAL\s+)?DISTRICT\b|"
+                     r"\bPopulation \((?:19|20)\d\d\)|\bZIP Codes?\b|\bCount(?:y|ies):\s")
+# A biography's heading ("NAME, Democrat, of Hamburg, NY"; 2005 volume "NAME, First, a Representative from"),
+# and the state headings between delegations. The first heading is the person's own; the text stops at a
+# different one, because some editions run two biographies together.
+HEADING = re.compile(r",\s*(?:[A-Z][a-z]+[- ])*(?:Democrat|Republican|Independent|Conservative)[\w-]*(?:,? \([^)]*\))?,\s*(?:of|from)\b|"
+                     r"\b[A-Z][A-Z'\u2019\u00b4]{2,}, [A-Z][^;]{0,60}, (?:\([^)]*\), )?an? (?:Senator|Representative|Delegate|Resident)\b")
+STATE_HEADING = re.compile(r"\(Population,? (?:19|20)\d\d|\bSENATORS\b|\bREPRESENTATIVES\b")
+
+
+def end_of_bio(text):
+    """Where the person's own biography stops in the text."""
+    own = HEADING.search(text)
+    after = own.end() if own else 60
+    ends = [m.start() for m in (LISTING.search(text, 60), HEADING.search(text, after), STATE_HEADING.search(text, after)) if m]
+    return min(ends) if ends else len(text)
 
 
 def military_clause(bio, directory_2005=False):
@@ -327,7 +351,7 @@ def main():
         for bg, bio in bios:
             n += 1
             if bg in found:
-                clause, kind = military_clause(bio)
+                clause, kind = military_clause(bio[:end_of_bio(bio)])
                 # Guard against text from a neighbouring biography (OCR / missed headings):
                 # drop evidence dated before the person turned 16.
                 years = [int(y) for y in re.findall(r"\b(19\d\d|20[0-2]\d)\b", clause)]
@@ -337,19 +361,19 @@ def main():
                 found[bg].append((edition, (clause, kind), fname.endswith(".zip")))
         print(f"{edition}: {n} biographies matched")
 
-    # Members with no Directory biography at all (service since 1979 ended before the 1981
-    # edition, or they never submitted one): use the 2005 Biographical Directory instead.
-    no_bio = {bg for bg in population if not found[bg]}
-    if no_bio and glob.glob(biographical_directory.CACHE_GLOB):
-        bios = biographical_directory.match_biographies(people, no_bio)
+    # Members whose Directory biographies name no service, or who have none (service since 1979 ended
+    # before the 1981 edition, or never submitted): also read the 2005 Biographical Directory.
+    silent = {bg for bg in population if not any(c[0] for _, c, _ in found[bg])}
+    if glob.glob(biographical_directory.CACHE_GLOB):
+        no_bio = {bg for bg in silent if not found[bg]}
+        bios = biographical_directory.match_biographies(people, silent)
         for bg, bio in bios.items():
-            clause, kind = military_clause(bio, directory_2005=True)
+            clause, kind = military_clause(bio[:end_of_bio(bio)], directory_2005=True)
             found[bg].append(("BIOGRAPHICAL-DIRECTORY-2005", (clause, kind), True))
-        print(f"2005 Biographical Directory: {len(bios)} of {len(no_bio)} members without a "
-              f"Directory biography matched")
-    elif no_bio:
-        print("NOTE: bioguide2005_cache/ missing; run fetch_biographical_directory.py to cover "
-              f"{len(no_bio)} members without a Directory biography")
+        print(f"2005 Biographical Directory: read for {len(bios)} members, {len(no_bio & set(bios))} of them "
+              f"among the {len(no_bio)} without a Directory biography")
+    else:
+        print("NOTE: bioguide2005_cache/ missing; run fetch_biographical_directory.py")
 
     with open(REVIEW_DECISIONS, newline="", encoding="utf-8") as f:
         decisions = {r["bioguide_id"]: r for r in csv.DictReader(f)}

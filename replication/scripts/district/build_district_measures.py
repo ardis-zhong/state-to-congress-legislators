@@ -15,14 +15,15 @@ Maps: a new one after each census (93rd, 98th, 103rd, 108th, 113th, 118th Congre
 mid-decade redraws in replication/data/reference/mid_decade_district_maps.csv.
 
 MEASURES (source, and the Congress whose map it was measured on):
-    population    Hunt 93rd-108th; ACS 1-year estimates 109th-117th (Hunt for one-district states)
-    land_sqmi, pct_urban    Hunt (one value per decade: 93rd, 99th, 103rd, 108th, 113th maps).
+    population    Hunt 93rd-108th (the 1990 census for the whole of the 103rd-107th; the 2005 ACS for the
+                  108th); ACS 1-year estimates 109th-117th (Hunt for one-district states)
+    land_sqmi, pct_urban    Hunt (one value per decade: 93rd, 99th, 103rd, 109th, 113th maps).
                   land_sqmi is blank for a state and decade whose districts miss the state's land
                   area by more than 4%; pct_urban in the 1990s is the 1997 value.
     median_income (household, dollars of income_year)
                   Foster-Molina 98th-108th; ACS 109th-117th (Foster-Molina for one-district states)
     pct_bachelors (bachelor's degree or higher, adults 25+)
-                  Foster-Molina 93rd-113th; Hunt 114th-117th
+                  Foster-Molina 93rd-113th; Hunt 114th-117th (his 114th values follow the 115th map)
     pct_black     Hunt 93rd-97th; Foster-Molina 98th-108th; ACS 109th-117th
     pct_white (any ethnicity), pct_hispanic    Foster-Molina 98th-108th; ACS 109th-117th
 The 117th Congress uses the 2019 values (116th), because the source has no 2021 ACS.
@@ -35,6 +36,7 @@ USAGE (from the repo root): python3 replication/scripts/district/build_district_
 """
 
 import csv
+from statistics import median
 
 import pandas as pd
 
@@ -67,7 +69,8 @@ def year(congress):
 
 
 # Congress whose map each source measured, by decade
-HUNT_MAP = {93: 93, 98: 99, 103: 103, 108: 108, 113: 113}
+# (his 2000s values are the 2005 ACS, on the map used from the 109th: Texas 17 is the Waco district)
+HUNT_MAP = {93: 93, 98: 99, 103: 103, 108: 109, 113: 113}
 
 
 def foster_map(congress):
@@ -119,8 +122,8 @@ def measures(s, state, cd, congress, one_district):
     acs = min(congress, 116)
     acs_ok = congress >= 109 and (one_district or map_of(state, acs) == here)
 
-    def hunt(col):
-        return s.decade(col, state, cd, congress) if hunt_ok else None
+    def hunt(col, at=congress):
+        return s.decade(col, state, cd, at) if hunt_ok else None
 
     def foster(col, last=113):
         return s.get(col, state, cd, congress) if foster_ok and congress <= last else None
@@ -129,15 +132,30 @@ def measures(s, state, cd, congress, one_district):
         x = s.get(col, state, cd, acs) if acs_ok else None
         return None if x is None else x * scale
 
-    out["land_sqmi"] = hunt("cd_land_area")
+    def census_1990():
+        """Hunt's 1993 and 1995 rows are the 1990 census; later rows are scaled by state growth, for some
+        districts only. Districts drawn from one census are nearly equal, so a district more than 2% from
+        its state's median is an error, and a state where most are is blanked."""
+        first = here
+        if first > 104:
+            return None
+        pops = [x for x in (s.get("cd_total_pop", state, d, first) for d in range(1, 60)) if x]
+        x = s.get("cd_total_pop", state, cd, first)
+        mid = median(pops) if pops else 0
+        off = [abs(p / mid - 1) > 0.02 for p in pops]
+        return x if x and abs(x / mid - 1) <= 0.02 and sum(off) <= len(off) / 2 else None
+
+    out["land_sqmi"] = hunt("cd_land_area", HUNT_MAP[dec])
     if dec == 103:  # 1993 and 1995 are wrong; the 1997 value counts only where the map was still the 103rd's
         if one_district or (hunt_ok and map_of(state, 105) == here):
             out["pct_urban"] = s.decade("cd_pct_urban", state, cd, 105, among=[105, 106])
     else:
-        out["pct_urban"] = hunt("cd_pct_urban")
+        out["pct_urban"] = hunt("cd_pct_urban", HUNT_MAP[dec])
     if out["pct_urban"] is not None:
         out["pct_urban"] *= 100
     out["population"] = survey("totalpop") if congress >= 109 else hunt("cd_total_pop")
+    if dec == 103 and not one_district:
+        out["population"] = census_1990()
     if out["population"] is None and one_district:
         out["population"] = hunt("cd_total_pop")
     if congress >= 109:
@@ -150,7 +168,9 @@ def measures(s, state, cd, congress, one_district):
         out["income_year"] = None
     out["pct_bachelors"] = foster("prcntBA_foster")
     if congress >= 114:
-        x = s.get("cd_pct_educ_undergrad", state, cd, acs) if acs_ok else None
+        # the 114th's values were measured on the 115th's map (FL and NC jump by up to 16 points otherwise)
+        ok = acs_ok and (one_district or congress != 114 or map_of(state, 115) == here)
+        x = s.get("cd_pct_educ_undergrad", state, cd, acs) if ok else None
         out["pct_bachelors"] = None if x is None else x * 100
     for name, f_col, a_col in (("pct_white", "prcntWhiteAll_foster", "percent_white_pop"),
                                ("pct_black", "prcntBlack_foster", "percent_black_pop"),

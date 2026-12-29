@@ -43,12 +43,11 @@ One row per legislator. `bioguide_id`, `name`,
 `gender` (`Male`/`Female`, from the congress-legislators records),
 `veteran` (`Yes` = any military service, including Reserves and National
 Guard; `No` = biography found, no service mentioned; `Not found` = no
-biography available: 4 members who arrived after 2005 and whose time in
-Congress fell between Directory editions. Source: member biographies in the
-official Congressional Directory, every edition 1979–2026, via GovInfo; for
-the 50 members with no Directory biography (mostly those whose service since
-1979 ended before 1981), the *Biographical Directory of the United States
-Congress, 1774–2005*, also via GovInfo),
+biography available, 5 members. Source: member biographies in the official
+Congressional Directory, every edition 1979–2026, via GovInfo; for members
+whose Directory biographies mention no service, or who have none, the
+*Biographical Directory of the United States Congress, 1774–2005*, also via
+GovInfo. Members who arrived after 2005 have only the Directory),
 `party` (most recent party in Congress, from the congress-legislators records),
 `race` (`Black`, `Hispanic`, `Asian or Pacific Islander`, or a combination,
 from the Office of the House Historian's official lists; everyone else is
@@ -58,11 +57,11 @@ from the Office of the House Historian's official lists; everyone else is
 `Journalism`, `Law enforcement/military`, `Labor/trades`,
 `Science/engineering`, `Other`. People can have several, joined with `; `, in
 that fixed order, so the first is not the main one. `None stated` = biography
-found, but it names no occupation (68 people); `Not found` = no biography
+found, but it names no occupation (57 people); `Not found` = no biography
 (5 people).)
 
 How `occupation` was coded: keyword rules on each clause of a biography, with
-94 people's entries corrected by hand in
+112 people's entries corrected by hand in
 `replication/data/reference/occupation_review.csv`; the clause behind every
 category is in `replication/data/processed/occupations_by_bioguide.csv`.
 - A degree alone is not an occupation. Admission to the bar or practising law
@@ -654,9 +653,10 @@ One row for each Table 3 score, with the same `bioguide_id`, `name`,
   from CEL's federal and state files. 47 state rows have no chair information.
 - `subcommittee_chair`, `vote_share` (percent of the vote in the member's most
   recent election): federal rows only, from CEL. `vote_share` is not a margin
-  of victory. 135 federal rows are blank: 133 with no value from CEL, and two that
+  of victory. 136 federal rows are blank: 133 with no value from CEL, and three that
   contradict the election result (John Boehner and Shelley Moore Capito, 112th
-  Congress).
+  Congress; Barbara Cubin, 110th). George Gekas's 80 in the 99th could not be
+  confirmed; CongressData's margin for that race implies about 73.
 - `district_population`, `district_land_sqmi`, `district_density` (people per
   square mile), `district_pct_urban`, `district_median_income` (household, in
   the dollars of `district_income_year`, not adjusted for inflation),
@@ -672,14 +672,21 @@ blank for:
 - income, percent white and percent Hispanic before the 98th Congress;
 - California, New York and Texas in the 93rd–97th Congresses, where the sources
   disagree about which 1970s map they measured;
-- some measures after a mid-decade redrawing (listed in
-  `replication/data/reference/mid_decade_district_maps.csv`);
+- some measures before or after a mid-decade redrawing (listed in
+  `replication/data/reference/mid_decade_district_maps.csv`), including most
+  Texas values for the 108th and percent with a bachelor's degree in Florida,
+  North Carolina and Virginia for the 114th;
+- some 1990s populations, where the source's figure can't be right (districts
+  drawn from one census are nearly equal in size, and these were far off);
 - land area and density for some states whose districts don't add up to the state.
 
 Most values are a decennial census or a one-year survey applied to several
-Congresses on the same map; the 117th uses 2019 values. Definitions change
-slightly between sources, so compare districts within a Congress rather than
-following one district over time. `replication/scripts/district/build_district_measures.py`
+Congresses on the same map; the 117th uses 2019 values. Population for the
+103rd–107th is the 1990 census, and for the 108th–109th a 2005 survey that leaves
+out people in group quarters such as dormitories and prisons. Percent white
+rises sharply around the 111th in some heavily Hispanic districts because the
+Census Bureau changed its question. Compare districts within a Congress rather
+than following one district over time. `replication/scripts/district/build_district_measures.py`
 gives the source of each measure. State legislative districts and state election
 results are not included.
 

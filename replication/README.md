@@ -40,6 +40,7 @@ python3 replication/scripts/population/build_final_datasets.py
 python3 replication/scripts/population/fetch_legislator_party_gender.py
 python3 replication/scripts/population/fetch_race_lists.py
 python3 replication/scripts/population/fetch_congressional_directory.py   # ~1.9 GB into cdir_cache/
+python3 replication/scripts/population/fetch_biographical_directory.py   # 2005 volume, into bioguide2005_cache/
 python3 replication/scripts/population/extract_veterans.py
 python3 replication/scripts/population/extract_occupations.py
 ```
